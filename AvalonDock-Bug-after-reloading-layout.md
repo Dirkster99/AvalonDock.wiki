@@ -14,6 +14,8 @@ https://github.com/Dirkster99/AvalonDock/tree/b7cde7d2a2ef2a56f23f74cad762305113
 ## Drag the Toolwindow from the Right Side to the Left Side
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_4.png" />
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_5.png" />
+
+## Click the Auto-Hide Button
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_6.png" />
 
 The System shows an exception:
