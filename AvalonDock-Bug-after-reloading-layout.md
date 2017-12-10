@@ -2,17 +2,16 @@ The property `LeftSide`, `RightSide`, `TopSide`, `BottomSide `in the Layout prop
 
 https://github.com/Dirkster99/AvalonDock/tree/b7cde7d2a2ef2a56f23f74cad762305113686642
 
-## Start the Application and Save the Layout
-
+## Start the Application
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_1.png" />
 
-## Re-Load the Layout
-
+## Save the Layout
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_2.png" />
 
-## Drag the Toolwindow from the Right Side to the Left Side
-
+## Re-Load the Layout
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_3.png" />
+
+## Drag the Toolwindow from the Right Side to the Left Side
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_4.png" />
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_5.png" />
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/AvalonDockBug1/Step_6.png" />
