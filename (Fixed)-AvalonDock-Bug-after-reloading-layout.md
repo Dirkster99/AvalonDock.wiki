@@ -25,11 +25,12 @@ The System shows an exception:
 
 Exception Message: "Object reference not set to an instance of an object."
 
-   at Xceed.Wpf.AvalonDock.Layout.LayoutAnchorable.ToggleAutoHide() in C:\Users\NOP\Desktop\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Layout\LayoutAnchorable.cs:line 541
-   at Xceed.Wpf.AvalonDock.DockingManager._ExecuteAutoHideCommand(LayoutAnchorable _anchorable) in C:\Users\NOP\Desktop\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\DockingManager.cs:line 2556
-   at Xceed.Wpf.AvalonDock.Controls.LayoutAnchorableItem.ExecuteAutoHideCommand(Object parameter) in C:\Users\NOP\Desktop\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Controls\LayoutAnchorableItem.cs:line 219
-   at Xceed.Wpf.AvalonDock.Controls.LayoutAnchorableItem.<InitDefaultCommands>b__8_2(Object p) in C:\Users\NOP\Desktop\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Controls\LayoutAnchorableItem.cs:line 68
-   at Xceed.Wpf.AvalonDock.Commands.RelayCommand.Execute(Object parameter) in C:\Users\NOP\Desktop\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Commands\RelayCommand.cs:line 66
+
+   at Xceed.Wpf.AvalonDock.Layout.LayoutAnchorable.ToggleAutoHide() in C:\...\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Layout\LayoutAnchorable.cs:line 541
+   at Xceed.Wpf.AvalonDock.DockingManager._ExecuteAutoHideCommand(LayoutAnchorable _anchorable) in C:\...\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\DockingManager.cs:line 2556
+   at Xceed.Wpf.AvalonDock.Controls.LayoutAnchorableItem.ExecuteAutoHideCommand(Object parameter) in C:\...\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Controls\LayoutAnchorableItem.cs:line 219
+   at Xceed.Wpf.AvalonDock.Controls.LayoutAnchorableItem.<InitDefaultCommands>b__8_2(Object p) in C:\...\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Controls\LayoutAnchorableItem.cs:line 68
+   at Xceed.Wpf.AvalonDock.Commands.RelayCommand.Execute(Object parameter) in C:\...\AvalonDock-b7cde7d2a2ef2a56f23f74cad762305113686642\source\Components\Xceed.Wpf.AvalonDock\Commands\RelayCommand.cs:line 66
    at MS.Internal.Commands.CommandHelpers.CriticalExecuteCommandSource(ICommandSource commandSource, Boolean userInitiated)
    at System.Windows.Controls.Primitives.ButtonBase.OnClick()
    at System.Windows.Controls.Button.OnClick()
