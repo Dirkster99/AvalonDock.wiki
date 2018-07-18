@@ -1,3 +1,5 @@
+# AvalonDock 3.3
+
 The property `LeftSide`, `RightSide`, `TopSide`, `BottomSide `in the Layout property of the `DocumentManager `is null if the loaded data did not contain an element on that side. The following workflow can be used to verify the original problem in build:
 
 https://github.com/Dirkster99/AvalonDock/tree/b7cde7d2a2ef2a56f23f74cad762305113686642
