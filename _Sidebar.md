@@ -1,8 +1,16 @@
 # Visuals
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 
+# Interfaces
+- [ILayoutItem](ILayoutItem-(Interfaces))
+
 # Class Designs
 - [DropTarget](Drop-Target-Class-Diagram)
+- [LayoutElement](LayoutElement-Class-Diagram)
+- [LayoutGridControl](LayoutGridControl-Class-Diagram)
+- [LayoutItem](LayoutItem)
+- [OverlayArea](OverlayArea-Class-Diagram)
+- [Window](Window-Class-Diagram)
 
 # Bugs
 - [Reloading layout]((Fixed)-AvalonDock-Bug-after-reloading-layout)
