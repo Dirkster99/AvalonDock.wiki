@@ -1,2 +1,3 @@
 # Bugs
-- [(Fixed) AvalonDock Bug after reloading layout]((Fixed) AvalonDock Bug after reloading layout)
+- [Reloading layout]((Fixed)-AvalonDock-Bug-after-reloading-layout)
+- [Reloading tool window saved to top](AvalonDock-Bug2)
