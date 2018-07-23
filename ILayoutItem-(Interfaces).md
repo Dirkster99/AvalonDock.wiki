@@ -1,0 +1,1 @@
+![ILayoutItem Interfaces](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/ILayoutItem.png)
