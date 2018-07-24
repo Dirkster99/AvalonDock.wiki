@@ -9,4 +9,4 @@ The Screenshot on this page shows a colored representation of the:
 
 in AvalonDock.
 
-This class inherits from the ´System.Windows.Window´ class in .Net.
+This class inherits from the `System.Windows.Window` class in .Net.
