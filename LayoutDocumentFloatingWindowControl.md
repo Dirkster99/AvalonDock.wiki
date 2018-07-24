@@ -1,4 +1,4 @@
-The `LayoutDocumentFloatingWindowControl` class is used to visualize documents in AvalonDock.
+The `LayoutDocumentFloatingWindowControl` class is used to visualize **floating** documents in AvalonDock.
 
 The Screenshot on this page shows a colored representation of the:
 
