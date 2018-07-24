@@ -1,5 +1,6 @@
 # Visuals
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
+- [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
