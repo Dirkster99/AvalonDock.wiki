@@ -1,4 +1,3 @@
-# Window Class diagram
 
 This page shows the AvalonDock classes that derive from `System.Windows.Window`.
 - [LayoutDocumentFloatingWindowControl (UI)](LayoutDocumentFloatingWindowControl)
