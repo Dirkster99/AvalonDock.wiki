@@ -8,7 +8,7 @@ The Screenshots on this page show the docking buttons in various scenarios of th
 
 in AvalonDock.
 
-The definition of the OverlayWindow control includes the bitmap images listed for the Generic theme.
+The definition of the OverlayWindow control includes the bitmap images listed further below for the Generic theme.
 
 ![Document Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/DocumentDocButtons_Visual.png)
 
