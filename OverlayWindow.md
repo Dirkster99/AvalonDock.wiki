@@ -21,10 +21,10 @@ Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/ma
 
 |Name                        |Image                               |
 |----------------------------|------------------------------------|
-| DockBottom.PNG             |![DockBottom.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)                           |
-| DockLeft.PNG               |![DockLeft.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockLeft.PNG)                               |
 | DockPane.PNG               |![DockPane.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPane.PNG)                               |
 | DockPaneEmpty.png          |![DockPaneEmpty.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPaneEmpty.png)                     |
+| DockBottom.PNG             |![DockBottom.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)                           |
+| DockLeft.PNG               |![DockLeft.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockLeft.PNG)                               |
 | DockRight.PNG              |![DockRight.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockRight.PNG)                             |
 | DockTop.PNG                |![DockTop.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockTop.PNG)                                 |
 | InnerDockDocPaneBottom.png |![InnerDockDocPaneBottom.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneBottom.png)   |
