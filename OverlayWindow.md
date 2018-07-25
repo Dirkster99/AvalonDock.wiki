@@ -1,3 +1,15 @@
+The `OverlayWindow` class is used to visualize **floating** docking buttons in AvalonDock.
+
+The Screenshots on this page show the docking buttons in various scenarios of the:
+
+* [OverlayWindowl (Class Diagram)](Window-Class-Diagram)
+* [OverlayWindow (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/b6b8248cad226bc264855cdbd7e27b9c34303d71/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs)
+* [OverlayWindow (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/b567265c48b54a3abe6352d4f29b8ca6289c3e54/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml)
+
+in AvalonDock.
+
+The definition of the OverlayWindow control includes the bitmap images listed for the Generic theme.
+
 ![Document Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/DocumentDocButtons_Visual.png)
 
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_1_Visual.png)
