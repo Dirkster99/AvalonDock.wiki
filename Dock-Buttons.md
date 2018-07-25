@@ -5,20 +5,22 @@
 
 # Source Images
 
+
+
 ![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)
 
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockBottom.PNG)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockLeft.PNG)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockPane.PNG)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockPaneEmpty.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockRight.PNG)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesDockTop.PNG)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockDocPaneBottom.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockDocPaneLeft.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockDocPaneRight.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockDocPaneTop.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockPaneBottom.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockPaneInside.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockPaneLeft.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockPaneRight.png)
-![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/ImagesInnerDockPaneTop.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockLeft.PNG)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPane.PNG)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPaneEmpty.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockRight.PNG)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockTop.PNG)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneBottom.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneLeft.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneRight.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneTop.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneBottom.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneInside.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneLeft.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneRight.png)
+![](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneTop.png)
