@@ -2,7 +2,7 @@
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [NavigatorWindow](NavigatorWindow)
-- [OverlayWindow]([OverlayWindow])
+- [OverlayWindow](OverlayWindow)
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
