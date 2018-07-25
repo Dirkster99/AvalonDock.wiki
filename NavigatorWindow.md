@@ -1,4 +1,4 @@
-The `NavigatorWindow` class is used to visualize **floating** window for navigating between documents and toolwindows in AvalonDock.
+The `NavigatorWindow` class implements a **floating** window for navigating between documents and toolwindows in AvalonDock.
 The floating navigator window can be invoked with CTRL+TAB.
 
 The Screenshot on this page shows a colored representation of the:
