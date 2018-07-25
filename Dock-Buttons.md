@@ -5,6 +5,8 @@
 
 # Source Images
 
+Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/">source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/</a>
+
 |Name                        |Image                               |
 |----------------------------|------------------------------------|
 | DockBottom.PNG             |![DockBottom.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)                           |
