@@ -10,3 +10,6 @@ The Screenshot on this page shows a colored representation of the:
 in AvalonDock.
 
 This class inherits from the `System.Windows.Window` class in .Net.
+
+
+![NavigatorWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/NavigatorWindow.png)
