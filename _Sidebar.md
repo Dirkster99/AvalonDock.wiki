@@ -1,8 +1,8 @@
 # Visuals
-- [Dock Buttons]([DockButtons])
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [NavigatorWindow](NavigatorWindow)
+- [OverlayWindow]([OverlayWindow])
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
