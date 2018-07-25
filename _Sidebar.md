@@ -1,4 +1,5 @@
 # Visuals
+- [Dock Buttons]([DockButtons])
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [NavigatorWindow](NavigatorWindow)
