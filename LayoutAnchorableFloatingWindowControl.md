@@ -7,3 +7,5 @@ The `LayoutAnchorableFloatingWindowControl` class is used to visualize **floatin
 This class inherits from the **abstract** class [LayoutFloatingWindowControl](LayoutFloatingWindowControl) - which in turn inherits from **System.Windows.Window**.
 
 ![https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png)
+
+See also: [OverlayWindow control](OverlayWindow)
