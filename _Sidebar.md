@@ -7,6 +7,9 @@
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
 
+# Abstract Classes
+- [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
+
 # Class Designs
 - [DropTarget](Drop-Target-Class-Diagram)
 - [LayoutElement](LayoutElement-Class-Diagram)
