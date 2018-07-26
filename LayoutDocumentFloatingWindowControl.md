@@ -12,3 +12,4 @@ This class inherits from the **abstract** class [LayoutFloatingWindowControl](La
 
 ![https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutDocumentFloatingWindowControl.PNG](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutDocumentFloatingWindowControl.PNG)
 
+See also: [OverlayWindow control](OverlayWindow)
