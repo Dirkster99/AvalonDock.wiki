@@ -16,16 +16,16 @@ in AvalonDock.
    * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
    * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
 
+* Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
+* Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
+# Source Images
+
 The definition of the OverlayWindow control includes the bitmap images listed further below for the Generic theme.
 
 ![Document Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/DocumentDocButtons_Visual.png)
 
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_1_Visual.png)
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_2_Visual.png)
-
-* Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
-* Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
-# Source Images
 
 Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/">source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/</a>
 
