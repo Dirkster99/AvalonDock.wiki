@@ -8,6 +8,14 @@ The Screenshots on this page show the docking buttons in various scenarios of th
 
 in AvalonDock.
 
+# Visual Tree of OverlayWindow
+
+* **PART_DropTargetsContainer** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.canvas?view=netframework-4.5.2">Canvas</a>)
+   * **PART_PreviewBox** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.shapes.path?view=netframework-4.5.2">Path</a>)
+   * **PART_DockingManagerDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
+   * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
+   * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
+
 The definition of the OverlayWindow control includes the bitmap images listed further below for the Generic theme.
 
 ![Document Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/DocumentDocButtons_Visual.png)
