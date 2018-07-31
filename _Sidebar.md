@@ -7,6 +7,9 @@
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
 - [IOverlayWindow](IOverlayWindow)
+- [IOverlayWindowArea](IOverlayWindowArea)
+- [IOverlayWindowDropTarget](IOverlayWindowDropTarget)
+- [IOverlayWindowHost](IOverlayWindowHost)
 
 # Abstract Classes
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
