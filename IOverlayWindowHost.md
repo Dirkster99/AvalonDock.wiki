@@ -5,4 +5,4 @@ This interface is implemented by a class that can display an [OverlayWindow](Ove
 
 * See `IOverlayWindowHost` implementation in
     * [DockingManager](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs)
-    * [See LayoutAnchorableFloatingWindowControl](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs)
+    * [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
