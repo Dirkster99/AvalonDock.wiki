@@ -21,7 +21,7 @@ The definition of the OverlayWindow control includes the bitmap images listed fu
 ![Document Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/DocumentDocButtons_Visual.png)
 
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_1_Visual.png)
-![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_1_Visual.png)
+![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_2_Visual.png)
 
 # Source Images
 
