@@ -12,9 +12,9 @@ in AvalonDock.
 
 * **PART_DropTargetsContainer** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.canvas?view=netframework-4.5.2">Canvas</a>)
    * **PART_PreviewBox** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.shapes.path?view=netframework-4.5.2">Path</a>)
-   * **PART_DockingManagerDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
-   * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
-   * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Path</a>)
+   * **PART_DockingManagerDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
 
 The definition of the OverlayWindow control includes the bitmap images listed further below for the Generic theme.
 
