@@ -6,6 +6,7 @@
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
+- [IOverlayWindow](IOverlayWindow)
 
 # Abstract Classes
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
