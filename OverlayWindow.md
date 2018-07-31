@@ -20,7 +20,7 @@ in AvalonDock.
 * Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
 
 * See `IOverlayWindowHost` implementation in
-    * [DockingManager](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs)
+    * [DockingManager](DockingManager)
     * [See LayoutAnchorableFloatingWindowControl](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs)
 
 # Source Images
