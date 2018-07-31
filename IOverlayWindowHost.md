@@ -1,0 +1,2 @@
+* [IOverlayWindowHost (Class Diagram)](https://github.com/Dirkster99/AvalonDock/wiki/Window-Class-Diagram)
+* [IOverlayWindowHost (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/IOverlayWindowHost.cs)
