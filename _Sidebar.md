@@ -1,5 +1,5 @@
 # Demo Programs
-- [WinForms Demo Client]
+- [WinForms Demo Client](WinFormsDemoClient)
 
 # Visuals
 - [DockingManager](DockingManager)
