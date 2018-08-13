@@ -1,3 +1,6 @@
+# Demo Programs
+- [WinForms Demo Client]
+
 # Visuals
 - [DockingManager](DockingManager)
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
