@@ -1,5 +1,3 @@
-# Winforms Demo Client - Dark and Light Theme Samples
-
 This page contains screenshots from the [Winforms Demo client](https://github.com/Dirkster99/AvalonDock/tree/master/source/WinFormsTestApp) available in this repository.
 
 ## VS2013 Dark
