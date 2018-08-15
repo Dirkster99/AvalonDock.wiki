@@ -57,4 +57,4 @@ Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/ma
 ## PART_PreviewBox
 
 Is the drop target that is displayed before a document or tool window is dropped in a drop target.
-[!DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/DockDocument.png)
+![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/DockDocument.png)
