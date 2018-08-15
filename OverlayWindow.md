@@ -51,3 +51,10 @@ Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/ma
 | InnerDockPaneLeft.png      |![InnerDockPaneLeft.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneLeft.png)             |
 | InnerDockPaneRight.png     |![InnerDockPaneRight.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneRight.png)           |
 | InnerDockPaneTop.png       |![InnerDockPaneTop.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneTop.png)               |
+
+# Visual Parts
+
+## PART_PreviewBox
+
+Is the drop target that is displayed before a document or tool window is dropped in a drop target.
+[!DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/DockDocument.png)
