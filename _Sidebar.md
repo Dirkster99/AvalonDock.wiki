@@ -1,6 +1,6 @@
 # Demo Programs
-- [WinForms Demo Client](WinFormsDemoClient)
-- [WPF VS 2013 Demo Client](WPFVS2013DemoClient)
+- [WinForms Demo Client](WinForms-Demo-Client)
+- [WPF VS 2013 Demo Client](WPF-VS-2013-Dark-Light-Demo-Client)
 
 # Visuals
 - [DockingManager](DockingManager)
