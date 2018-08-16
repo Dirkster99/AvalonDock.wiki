@@ -12,10 +12,10 @@ in AvalonDock.
 
 * **PART_DropTargetsContainer** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.canvas?view=netframework-4.5.2">Canvas</a>)
    * **<a href="#PART_PreviewBox">PART_PreviewBox</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.shapes.path?view=netframework-4.5.2">Path</a>)
-   * **PART_DockingManagerDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
-   * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
-   * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
-   * **PART_DocumentPaneFullDropTargets**  (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **<a href="#PART_DockingManagerDropTargets">PART_DockingManagerDropTargets</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **<a href="#PART_AnchorablePaneDropTargets">PART_AnchorablePaneDropTargets</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **<a href="#PART_DocumentPaneDropTargets">PART_DocumentPaneDropTargets</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
+   * **<a href="#PART_DocumentPaneFullDropTargets">PART_DocumentPaneFullDropTargets</a>**  (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
 
 * Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
 * Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
