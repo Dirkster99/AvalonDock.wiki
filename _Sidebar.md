@@ -1,7 +1,8 @@
 # Demo Programs
 - [WinForms Demo Client](Winforms-Demo-Client---Dark-and-Light-Theme-Samples)
 - [WPF VS 2013 Demo Client](WPF-VS-2013-Dark-Light-Demo-Client)
-- [WPF MVVMTestApp](WPF-MVVMTestApp)
+- [WPF MVVM TestApp](WPF-MVVM-TestApp)
+- [TestApp](TestApp)
 
 # Visuals
 - [DockingManager](DockingManager)
