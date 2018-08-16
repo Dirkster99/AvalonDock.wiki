@@ -11,7 +11,7 @@ in AvalonDock.
 # Visual Tree of OverlayWindow
 
 * **PART_DropTargetsContainer** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.canvas?view=netframework-4.5.2">Canvas</a>)
-   * **PART_PreviewBox** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.shapes.path?view=netframework-4.5.2">Path</a>)
+   * **<a href="#PART_PreviewBox">PART_PreviewBox</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.shapes.path?view=netframework-4.5.2">Path</a>)
    * **PART_DockingManagerDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
    * **PART_AnchorablePaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
    * **PART_DocumentPaneDropTargets** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
@@ -55,7 +55,7 @@ Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/ma
 
 # Visual Parts
 
-## PART_PreviewBox
+<h2><a name="PART_PreviewBox">PART_PreviewBox</a></h2>
 
 Is the drop target rectangle that is displayed before a document or tool window is dropped into a drop target location.
 
