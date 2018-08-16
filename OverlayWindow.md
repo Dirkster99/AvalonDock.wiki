@@ -66,7 +66,7 @@ Is the drop target rectangle that is displayed before a document or tool window 
 
 <h2><a name="PART_DockingManagerDropTargets">PART_DockingManagerDropTargets</h2>
 
-Outmost Outter 4 overlay buttons that are displayed at border of MainWindow
+Outmost outter 4 overlay buttons that are displayed at border of MainWindow
 when user drags tool window over another tool window or document and the
 AvalonDock air space contains additional document(s) and tool windows (s).
 
