@@ -1,4 +1,4 @@
-All screenshots below are from the <a href="https://github.com/Dirkster99/MLib">MLib</a> based VS 2013 Dark (Accent Color Gold)/Light (Accent Color Blue) theme on Windows 10.
+All screenshots below are from the *WPF* <a href="https://github.com/Dirkster99/MLib">MLib</a> based <a href="https://github.com/Dirkster99/AvalonDock/tree/master/source/MLibTest">VS 2013 Dark</a> (Accent Color Gold)/Light (Accent Color Blue) theme on Windows 10.
 
 The demo program shows how you can change your accent color on Windows 10 and how AvalonDock will follow that color. There is no Accent Color setting on Windows 7, which is why the demo application only supports a blue accent color on Windows 7. Any application can of course use a <a href="https://github.com/Dirkster99/ColorPickerLib">color picker</a> to enable the definition of an accent color on any operating system, but this is currently not in the scope of the demo application.
 
