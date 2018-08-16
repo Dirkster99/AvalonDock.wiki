@@ -63,31 +63,32 @@ Is the drop target rectangle that is displayed before a document or tool window 
 
 ![DockToolWindow.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/DockToolWindow.png)
 
+
 <h2><a name="PART_DockingManagerDropTargets">PART_DockingManagerDropTargets</h2>
 
 Outmost Outter 4 overlay buttons that are displayed at border of MainWindow
 when user drags tool window over another tool window or document and the
 AvalonDock air space contains additional document(s) and tool windows (s).
 
-![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/PART_DockingManagerDropTargets_1.png)
+![PART_DockingManagerDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DockingManagerDropTargets_1.png)
 
-![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/PART_DockingManagerDropTargets_2.png)
+![PART_DockingManagerDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DockingManagerDropTargets_2.png)
 
 <h2><a name="PART_AnchorablePaneDropTargets">PART_AnchorablePaneDropTargets</h2>
 
 Is displayed as center cross with a max of 5 buttons when a toolwindow is
 dragged over another tool window
 
-![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/PART_AnchorablePaneDropTargets.png)
+![PART_AnchorablePaneDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_AnchorablePaneDropTargets.png)
 
 <h2><a name="PART_DocumentPaneDropTargets">PART_DocumentPaneDropTargets</h2>
 
 Is displayed as center cross (see red buttons in screenshot) when documents are dragged over the document container.
 
-![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/PART_DocumentPaneDropTargets.png)
+![PART_DocumentPaneDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DocumentPaneDropTargets.png)
 
 <h2><a name="PART_DocumentPaneFullDropTargets">PART_DocumentPaneFullDropTargets</h2>
 
 Is displayed as center cross (see red buttons in screenshot) when ToolWindows are dragged over the document container.
 
-![DockDocument.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/PART_DocumentPaneFullDropTargets.png)
+![PART_DocumentPaneFullDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DocumentPaneFullDropTargets.png)
