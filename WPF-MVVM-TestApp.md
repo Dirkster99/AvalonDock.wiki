@@ -1,0 +1,1 @@
+![MVVMTestApp](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/MVVMTestApp.png)
