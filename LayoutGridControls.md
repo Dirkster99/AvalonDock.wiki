@@ -15,4 +15,5 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 <br/>
 
 ## See Also
+* [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram)
 * <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPanel.cs">LayoutPanel (Class Definition)</a>
