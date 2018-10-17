@@ -6,11 +6,11 @@
 
 # Visuals
 - [DockingManager](DockingManager)
-- [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
+- [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
+- [LayoutGridControls](LayoutGridControls)
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
-- [LayoutGridControls](LayoutGridControls)
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
