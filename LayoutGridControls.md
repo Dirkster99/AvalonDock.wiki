@@ -12,3 +12,7 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 
 
 * <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml">LayoutAnchorableFloatingWindowControl (Visual Definition)</a>
+<br/>
+
+## See Also
+* <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutPanel.cs">LayoutPanel (Class Definition)</a>
