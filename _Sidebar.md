@@ -10,6 +10,7 @@
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
+- [LayoutGridControls](LayoutGridControls)
 
 # Interfaces
 - [ILayoutItem](ILayoutItem-(Interfaces))
