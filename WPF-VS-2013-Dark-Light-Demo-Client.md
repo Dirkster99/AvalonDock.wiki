@@ -47,4 +47,4 @@ The Docking Buttons are defined in XAML, which ensures a good looking image on a
 # Change Accent Color
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/ChangeAccentColor.png" width="800">
 
-Click the *OK* button to change the *Accent Color* of the demo appliaction at run-time.
+Click the ***OK*** button to change the ***Accent Color*** of the demo application at run-time.
