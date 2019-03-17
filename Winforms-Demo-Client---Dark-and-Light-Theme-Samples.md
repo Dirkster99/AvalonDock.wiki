@@ -20,3 +20,10 @@ This page contains screenshots from the [Winforms Demo client](https://github.co
 
 ## VS2010
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/VS2010.png">
+
+<img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/VS2010_1.png">
+
+## Aero
+<img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/Aero.png">
+
+<img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/Aero1.png">
