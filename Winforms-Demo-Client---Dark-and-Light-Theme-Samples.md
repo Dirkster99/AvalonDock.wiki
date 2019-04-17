@@ -24,6 +24,7 @@ This page contains screenshots from the [Winforms Demo client](https://github.co
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/VS2010_1.png">
 
 ## Aero
+<a name="Aero"/>
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/Aero.png">
 
 <img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Themes/Aero1.png">
