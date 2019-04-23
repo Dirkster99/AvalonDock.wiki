@@ -7,7 +7,6 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
 - Documents
   - LayoutDocumentPaneGroup
   - LayoutDocumentPane
-  - LayoutDocumentControl
 
 
 - [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DragService.cs)
