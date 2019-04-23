@@ -24,13 +24,13 @@
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 
 # Class Designs
+- [DragService](DragService)
 - [DropTarget](Drop-Target-Class-Diagram)
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
 - [LayoutItem](LayoutItem)
 - [OverlayArea](OverlayArea-Class-Diagram)
 - [Window](Window-Class-Diagram)
-- [DragService](DragService)
 
 # Bugs
 - [Reloading layout]((Fixed)-AvalonDock-Bug-after-reloading-layout)
