@@ -1,4 +1,4 @@
-The `OverlayWindow` class is used to visualize **floating** docking buttons in AvalonDock.
+The `OverlayWindow` class implements [IOverlayWindowHost](IOverlayWindowHost) and is used to visualize **floating** docking buttons in AvalonDock.
 
 The Screenshots on this page show the docking buttons in various scenarios of the:
 
@@ -20,7 +20,7 @@ in AvalonDock.
 * Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
 * Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
 
-* See `IOverlayWindowHost` implementation in
+* See [IOverlayWindowHost](IOverlayWindowHost) implementation in
     * [DockingManager](DockingManager)
     * [See LayoutAnchorableFloatingWindowControl](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs)
 
