@@ -2,4 +2,5 @@ A **LayoutAnchorable** is in AvalonDock an element that can be anchored into a f
 
 A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (less) flexible manner but only inside one collection called DocumentsPane.
 
-- [LayoutDocument (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocument.cs)
+- [LayoutAnchorable (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorable.cs)
+- [LayoutAnchorable (Class Diagram)](LayoutElement-Class-Diagram)
