@@ -1,11 +1,14 @@
 The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) manages the drag & drop behavior when the user drags a document or toolwindow ([LayoutAnchoreable](LayoutAnchoreable)) and drops it in an alternative position. This behavior is impolemented via the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) which can in turn contain other elements, such as:
 
-- LayoutAnchorablePaneGroup
-- LayoutAnchorablePane
-- LayoutAnchorable
-- LayoutDocumentPaneGroup
-- LayoutDocumentPane
-- LayoutDocument
+- Tool Windows (Anchoreables)
+  - LayoutAnchorablePaneGroup
+  - LayoutAnchorablePane
+  - LayoutAnchorable
+- Documents
+  - LayoutDocumentPaneGroup
+  - LayoutDocumentPane
+  - LayoutDocument
+
 
 - [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DragService.cs)
 
