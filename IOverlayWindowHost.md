@@ -15,6 +15,18 @@ Consider the screenshot below. The `IOverlayWindowHost` is in this case the `Doc
 Gets the DockingManager control that should be invoked to do the actual docking if docking into this `IOverlayWindowHost` should be performed.
 
 # Methods
+## HitTest
+`bool IOverlayWindowHost.HitTest(Point dragPoint)`
+
+Determines whether the given screen coordinates are part of the `IOverlayWindowHost` window or not.
+
+## ShowOverlayWindow
+`IOverlayWindow IOverlayWindowHost.ShowOverlayWindow(LayoutFloatingWindowControl dragWin)`
+
+Is invoked to actually show the [OverlayWindow](OverlayWindow) for a given [LayoutFloatingWindowControl](LayoutFloatingWindowControl) on an `IOverlayWindowHost` (where the `IOverlayWindowHost` is the drop target and the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) the dragged item).
+
+## HideOverlayWindow
+`void IOverlayWindowHost.HideOverlayWindow()`
 
 ## GetDropAreas
 `IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl dragWin)`
