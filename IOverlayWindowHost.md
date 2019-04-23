@@ -23,10 +23,12 @@ Determines whether the given screen coordinates are part of the `IOverlayWindowH
 ## ShowOverlayWindow
 `IOverlayWindow IOverlayWindowHost.ShowOverlayWindow(LayoutFloatingWindowControl dragWin)`
 
-Is invoked to actually show the [OverlayWindow](OverlayWindow) for a given [LayoutFloatingWindowControl](LayoutFloatingWindowControl) on an `IOverlayWindowHost` (where the `IOverlayWindowHost` is the drop target and the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) the dragged item).
+Is invoked by AvalonDock's DragService class to actually show the [OverlayWindow](OverlayWindow) for a given [LayoutFloatingWindowControl](LayoutFloatingWindowControl) on an `IOverlayWindowHost` (where the `IOverlayWindowHost` is the drop target and the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) the dragged item).
 
 ## HideOverlayWindow
 `void IOverlayWindowHost.HideOverlayWindow()`
+
+Is invoked by AvalonDock's DragService class to hide the [OverlayWindow](OverlayWindow) for this `IOverlayWindowHost`.
 
 ## GetDropAreas
 `IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl dragWin)`
