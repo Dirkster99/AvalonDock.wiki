@@ -5,7 +5,9 @@
 - [TestApp](TestApp)
 
 # Visuals
+- [LayoutAnchorable](LayoutAnchorable)
 - [DockingManager](DockingManager)
+- [LayoutDocument](LayoutDocument)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
