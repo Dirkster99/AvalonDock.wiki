@@ -5,10 +5,11 @@
 - [TestApp](TestApp)
 
 # Visuals
-- [LayoutAnchorable](LayoutAnchorable)
 - [DockingManager](DockingManager)
-- [LayoutDocument](LayoutDocument)
+- [DragService](DragService)
+- [LayoutAnchorable](LayoutAnchorable)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
+- [LayoutDocument](LayoutDocument)
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
 - [NavigatorWindow](NavigatorWindow)
@@ -26,7 +27,6 @@
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 
 # Class Designs
-- [DragService](DragService)
 - [DropTarget](Drop-Target-Class-Diagram)
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
