@@ -3,11 +3,11 @@
 
 This interface is implemented by a class that can display an [OverlayWindow](OverlayWindow), which in turn is used to arrange the docking layout of a document or tool window in AvalonDock.
 
-Consider the screenshot below. The `IOverlayWindowHost` is in this case the `DockingManager` and the Overlay Buttons are shown on the `DocumentsPane` withint the `DockingManager`. The method:
+Consider the screenshot below. The `IOverlayWindowHost` is in this case the `DockingManager` and the Overlay Buttons are shown on the `DocumentsPane` withint the `DockingManager`.
 
-`IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl draggingWindow)`
-
-is invoked to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
+* `IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl dragWin)`
+  is invoked to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl]
+  (LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Dark/DockDocument_1.png)
 
