@@ -1,4 +1,4 @@
-The `OverlayWindow` class implements [IOverlayWindowHost](IOverlayWindowHost) and is used to visualize **floating** docking buttons in AvalonDock.
+The `OverlayWindow` class implements [IOverlayWindow](IOverlayWindow) and is used to visualize **floating** docking buttons in AvalonDock.
 
 The Screenshots on this page show the docking buttons in various scenarios of the:
 
