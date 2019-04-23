@@ -33,7 +33,7 @@ Is invoked by AvalonDock's DragService class to hide the [OverlayWindow](Overlay
 ## GetDropAreas
 `IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl dragWin)`
 
-Is invoked by AvalonDock's DragService class to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
+Is invoked by AvalonDock's [DragService](DragService) class to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
 
 
 * See `IOverlayWindowHost` implementation in
