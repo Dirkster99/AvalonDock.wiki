@@ -20,7 +20,6 @@
 - [IOverlayWindowDropTarget](IOverlayWindowDropTarget)
 - [IOverlayWindowHost](IOverlayWindowHost)
 
-
 # Abstract Classes
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 
