@@ -23,17 +23,17 @@ Determines whether the given screen coordinates are part of the `IOverlayWindowH
 ## ShowOverlayWindow
 `IOverlayWindow IOverlayWindowHost.ShowOverlayWindow(LayoutFloatingWindowControl dragWin)`
 
-Is invoked by AvalonDock's [DragService](DragService) class to actually show the [OverlayWindow](OverlayWindow) for a given [LayoutFloatingWindowControl](LayoutFloatingWindowControl) on an `IOverlayWindowHost` (where the `IOverlayWindowHost` is the drop target and the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) the dragged item).
+Is invoked by the [DragService](DragService) of a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) to actually show the [OverlayWindow](OverlayWindow) for a given [LayoutFloatingWindowControl](LayoutFloatingWindowControl) on an `IOverlayWindowHost` (where the `IOverlayWindowHost` is the drop target and the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) the dragged item).
 
 ## HideOverlayWindow
 `void IOverlayWindowHost.HideOverlayWindow()`
 
-Is invoked by AvalonDock's [DragService](DragService) class to hide the [OverlayWindow](OverlayWindow) for this `IOverlayWindowHost`.
+Is invoked by the [DragService](DragService) of a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) to hide the [OverlayWindow](OverlayWindow) for this `IOverlayWindowHost`.
 
 ## GetDropAreas
 `IEnumerable<IDropArea> IOverlayWindowHost.GetDropAreas(LayoutFloatingWindowControl dragWin)`
 
-Is invoked by AvalonDock's [DragService](DragService) class to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
+Is invoked by the [DragService](DragService) of a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) to find and show all overlay buttons for a [LayoutAnchorableFloatingWindowControl (LayoutAnchorableFloatingWindowControl) when it is dragged over an [OverlayWindow](OverlayWindow).
 
 
 * See `IOverlayWindowHost` implementation in
