@@ -30,6 +30,7 @@
 - [LayoutItem](LayoutItem)
 - [OverlayArea](OverlayArea-Class-Diagram)
 - [Window](Window-Class-Diagram)
+- [DragService](DragService)
 
 # Bugs
 - [Reloading layout]((Fixed)-AvalonDock-Bug-after-reloading-layout)
