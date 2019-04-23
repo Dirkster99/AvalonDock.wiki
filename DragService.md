@@ -3,11 +3,11 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
 - Tool Windows (Anchoreables)
   - LayoutAnchorablePaneGroup
   - LayoutAnchorablePane
-  - LayoutAnchorable
+  - [LayoutAnchorable](LayoutAnchorable)
 - Documents
   - LayoutDocumentPaneGroup
   - LayoutDocumentPane
-  - LayoutDocument
+  - [LayoutDocument](LayoutDocument)
 
 - [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DragService.cs)
 
