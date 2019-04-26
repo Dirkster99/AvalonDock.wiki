@@ -38,7 +38,11 @@ that allow designers and developers to specify the template for the elements con
 
 ### Layout model classes
 
-The layout element classes are used within the layout model held in the Layout property of the DockingManager. The fundamental content-containing classes in AvalonDock are [[LayoutAnchorable]] and [[LayoutDocument]]; both of these classes derive from the [[LayoutContent]] class, which determines whether an element can close, float (be dragged and transformed into a floating window), etc.
+The layout element classes are used within the layout model held in the Layout property of the DockingManager. The fundamental content-containing classes in AvalonDock are:
+- [[LayoutAnchorable]] and
+- [[LayoutDocument]]
+
+both of these classes derive from the [[LayoutContent]] class, which determines whether an element can close, float (be dragged and transformed into a floating window), etc.
 
 An anchorable is typically the container of application controls and can be dragged away from its container pane (LayoutAnchorablePane) and re-positioned into another pane. Anchorables are always contained in a pane, which can be either a [[LayoutAnchorablePane]] or a [[LayoutDocumentPane]], whereas documents (class LayoutDocument) can only be contained in a LayoutDocumentPane. Anchorables can also be dragged to a border of the parent DockingManager, which causes them to appear above, below, to the left of, or to the right of all other anchorables or documents (except for autohide windows; see the LayoutAnchorSide / LayoutAnchorGroup section below for details). Anchorables can also be left in a floating state (LayoutAnchorableFloatingWindow). Unlike documents, anchorables can autohide, where their content collapses to one side of the docking manager and is represented only by a tab (see LayoutAnchorSide and LayoutAnchorGroup). 
 
