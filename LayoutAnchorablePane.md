@@ -1,4 +1,3 @@
-# LayoutAnchorablePane
 Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
 
 Represents a layout element that contains a collection of LayoutAnchorable obiects.
