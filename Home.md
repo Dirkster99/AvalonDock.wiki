@@ -2,7 +2,7 @@ This Wiki documents AvalonDock controls based on screenshots from their Generic 
 
 This information should be useful for implementing new features or finding and fixing bugs.
 
-Additional feedback on corrections, additions, suggestions is always welcome.
+Additional feedback on corrections, additions, suggestions are always welcome 👍 .
 
 # AvalonDock (docking window control)
 
