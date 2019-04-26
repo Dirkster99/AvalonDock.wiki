@@ -10,20 +10,12 @@ Gets or sets whether the content is active.
 Only one LayoutContent can be active in a DockingManager. When setting this property, make sure this LayoutContent is already added to its parent or the parent won't be able to set its other children IsActive property to false.
 For example, the DockingManager contains 2 LayoutAnchorablePanes and each of them contains 2 LayoutAnchorables. Only 1 of the 4 LayoutAnchorable will have its IsActive property true ; the last one that was clicked, or got focus.
 
-In the following image, LayoutAchorables "333" was just clicked and will have its IsActive property true.
-
-[[LayoutContent_IsActive.png]]
-
 ### Property IsSelected
 
 Gets or sets whether a content element is selected.
 
 Many LayoutContents could be selected in a DockingManager.
 For example, the DockingManager contains 2 LayoutAnchorablePanes and each of them contains 2 LayoutAnchorables. Each of the LayoutAnchorablePanes will have one of its chidren selected. So there will be 2 LayoutAnchorables having their IsSelected property true; the selected ones in each of the LayoutAnchorablePane.
-
-In the following image, LayoutAcnhorables "111" and "444" will have their IsSelected property true.
-
-[[LayoutContent_IsSelected.png]]
 
 ### Properties
 | Property | Description |
