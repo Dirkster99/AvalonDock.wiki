@@ -71,6 +71,3 @@ In the following image, LayoutAcnhorables "111" and "444" will have their IsSele
 | GetSchema | Returns null. |
 | ReadXml | Reads serialized layout information using the specified XmlReader. |
 | WriteXml | Writes serialized layout information using the specified XmlWriter. |
-
----
-**Support this project, check out the [Plus Edition](http://wpftoolkit.com).**
