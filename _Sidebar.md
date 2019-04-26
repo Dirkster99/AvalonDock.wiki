@@ -8,10 +8,12 @@
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [LayoutAnchorable](LayoutAnchorable)
+- [LayoutAnchorableFloatingWindow]
 - [[LayoutAnchorablePane]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [LayoutContent](LayoutContent)
 - [LayoutDocument](LayoutDocument)
+- [LayoutDocumentFloatingWindow]
 - [[LayoutDocumentPane]]
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
