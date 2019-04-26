@@ -9,6 +9,7 @@
 - [DragService](DragService)
 - [LayoutAnchorable](LayoutAnchorable)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
+- [LayoutContent](LayoutContent)
 - [LayoutDocument](LayoutDocument)
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
