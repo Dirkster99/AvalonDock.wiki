@@ -57,7 +57,15 @@ both of these classes derive from the [[LayoutContent]] class, which determines 
 - can close,
 - float (be dragged and transformed into a floating window), etc.
 
-An **anchorable** is typically the container of application controls and can be dragged away from its container pane ([[LayoutAnchorablePane]]) and re-positioned into another pane. Anchorables are always contained in a pane, which can be either be a [[LayoutAnchorablePane]] or a [[LayoutDocumentPane]], whereas documents (class [[LayoutDocument]]) can only be contained in a [[LayoutDocumentPane]]. Anchorables can also be dragged to a border of the parent [[DockingManager]], which causes them to appear above, below, to the left of, or to the right of all other anchorables or documents (except for autohide windows; see the LayoutAnchorSide / LayoutAnchorGroup section below for details). Anchorables can also be left in a floating state ([[LayoutAnchorableFloatingWindow]]). Unlike documents, anchorables can autohide, where their content collapses to one side of the docking manager and is represented only by a tab (see LayoutAnchorSide and LayoutAnchorGroup). 
+An **anchorable** is typically the container of application controls and can be dragged away from its container pane (LayoutAnchorablePane) and be re-positioned into another pane. Anchorables are always contained in a pane, which can be either be a [[LayoutAnchorablePane]] or a [[LayoutDocumentPane]], whereas **documents** (class [[LayoutDocument]]) can only be contained in a [[LayoutDocumentPane]]. Anchorables can also be dragged to a border of the parent [[DockingManager]], which causes them to appear above, below, to the left of, or to the right of all other anchorables or documents (except for autohide windows; see the LayoutAnchorSide / LayoutAnchorGroup section below for details). Anchorables can also be left in a floating state ([[LayoutAnchorableFloatingWindow]]). Unlike documents, anchorables can autohide, where their content collapses to one side of the docking manager and is represented only by a tab (see LayoutAnchorSide and LayoutAnchorGroup). 
+
+                    | [[LayoutAnchorable]]                               | [[LayoutDocument]]               |
+--------------------|----------------------------------------------------|--------------------------------- |
+Container Pane      | [[LayoutAnchorablePane]] or [[LayoutDocumentPane]] | [[LayoutDocumentPane]]           |
+Floating State      | [[LayoutAnchorableFloatingWindow]]                 | [[LayoutDocumentFloatingWindow]] |
+Drag to another Pane| Yes                                                | No                               |
+Drag to Border      | Yes                                                | No                               |
+Auto Hide           | Yes                                                | No
 
 A document ([[LayoutDocument]] class) can be hosted only in a [[LayoutDocumentPane]]. This contrasts with the behavior of [[LayoutAnchorable]], which can be hosted both in a [[LayoutDocumentPane]] and a [[LayoutAnchorablePane]]. Also, unlike anchorables, documents can't be anchored to a [[DockingManager]] border and can't be autohidden: they can only be positioned into a [[LayoutDocumentPane]] or floated in a [[LayoutDocumentFloatingWindow]].
 
