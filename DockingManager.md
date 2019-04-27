@@ -4,10 +4,10 @@
 The DockingManager is the core control of [AvalonDock](Home).
 
 ### Properties
+#### Anchorable
+
 | Property | Description |
 | --- | --- |
-| ActiveContent | Gets or sets the currently active content. |
-| AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
 | AnchorableContextMenu | Gets or sets the context menu to display for anchorables. |
 | AnchorableHeaderTemplate | Gets or sets the data template to use for the headers of anchorables. |
 | AnchorableHeaderTemplateSelector | Gets or sets the selector to use when selecting the data template for the headers of anchorables. |
@@ -16,11 +16,27 @@ The DockingManager is the core control of [AvalonDock](Home).
 | AnchorablesSource | Gets or sets the source collection of LayoutAnchorable objects. |
 | AnchorableTitleTemplate | Gets or sets the data template to use for anchorable titles. |
 | AnchorableTitleTemplateSelector | Gets or sets the selector to use when selecting the data template for anchorable titles. |
+
+#### Anchor
+
+| Property | Description |
+| --- | --- |
 | AnchorGroupTemplate | Gets or sets the ControlTemplate used to render the LayoutAnchorGroupControl. |
 | AnchorSideTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorSideControl. |
 | AnchorTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorControl. |
-| AutoHideWindow | Gets the currently shown autohide window. |
+
+| Property | Description |
+| --- | --- |
 | BottomSidePanel | Gets or sets the bottom side panel control. |
+| LeftSidePanel | Gets or sets the left side panel control. |
+| RightSidePanel | Gets or sets the right side panel control. |
+| TopSidePanel | Gets or sets the top side panel control. |
+
+
+#### Document
+
+| Property | Description |
+| --- | --- |
 | DocumentContextMenu | Gets or sets the context menu to show for documents. |
 | DocumentHeaderTemplate | Gets or sets the data template to use for document headers. |
 | DocumentHeaderTemplateSelector | Gets or sets the template selector that is used when selecting the data template for document headers. |
@@ -31,11 +47,11 @@ The DockingManager is the core control of [AvalonDock](Home).
 | DocumentsSource | Gets or sets the source collection of LayoutDocument objects. |
 | DocumentTitleTemplate | Gets or sets the data template to use for document titles. |
 | DocumentTitleTemplateSelector | Gets or sets the data template selector to use when creating the data template for the title. |
-| FloatingWindows | Gets the floating windows. |
-| GridSplitterHeight | Gets or sets the height of grid splitters. |
-| GridSplitterWidth | Gets or sets the width of grid splitters. |
-| IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
+
+#### Layout
+
+| Property | Description |
+| --- | --- |
 | Layout | Gets or sets the root of the layout tree. |
 | LayoutItemContainerStyle | Gets or sets the style to apply to LayoutDocumentItem objects. |
 | LayoutItemContainerStyleSelector | Gets or sets the style selector of LayoutDocumentItemStyle. |
@@ -43,11 +59,18 @@ The DockingManager is the core control of [AvalonDock](Home).
 | LayoutItemTemplateSelector | Gets or sets the template selector to use for anchorable and document templates. |
 | LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
 | LayoutUpdateStrategy | Gets or sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
-| LeftSidePanel | Gets or sets the left side panel control. |
-| RightSidePanel | Gets or sets the right side panel control. |
+
+#### Other
+| ActiveContent | Gets or sets the currently active content. |
+| AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
+| AutoHideWindow | Gets the currently shown autohide window. |
+| FloatingWindows | Gets the floating windows. |
+| GridSplitterHeight | Gets or sets the height of grid splitters. |
+| GridSplitterWidth | Gets or sets the width of grid splitters. |
+| IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
+| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
-| TopSidePanel | Gets or sets the top side panel control. |
 
 ### Events
 | Event | Description |
