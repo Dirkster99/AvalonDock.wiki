@@ -4,11 +4,11 @@
 The DockingManager is the core control of [AvalonDock](Home). It contains core dependency properties, events, and methods to customize many aspects of the docking framework.
 
 Public Dependency Properties:
-- [Anchorable](#Anchorable Properties)
-- [Anchor](#Anchor Properties)
-- [Side Panel](#Side Panel Properties)
-- [Document](#Document Properties)
-- [Layout](#Layout Properties)
+- [Anchorable](#Anchorable-Properties)
+- [Anchor](#Anchor-Properties)
+- [Side Panel](#Side-Panel-Properties)
+- [Document](#Document-Properties)
+- [Layout](#Layout-Properties)
 - [Other](#Other)
 
 and [events](#Events) and [methods](#Methods)
