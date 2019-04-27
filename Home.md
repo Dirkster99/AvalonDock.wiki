@@ -61,8 +61,8 @@ An **anchorable** is typically the container of application controls and can be 
 
 |                    | [[LayoutAnchorable]]                               | [[LayoutDocument]]               |
 |--------------------|----------------------------------------------------|--------------------------------- |
-|Container Pane      | [[LayoutAnchorablePane]] or [[LayoutDocumentPane]] | [[LayoutDocumentPane]]           |
-|Floating State      | [[LayoutAnchorableFloatingWindow]]                 | [[LayoutDocumentFloatingWindow]] |
+|Container           | [[LayoutAnchorablePane]] or [[LayoutDocumentPane]] | [[LayoutDocumentPane]]           |
+|Floating            | [[LayoutAnchorableFloatingWindow]]                 | [[LayoutDocumentFloatingWindow]] |
 |Drag to another Pane| Yes                                                | No                               |
 |Drag to Border      | Yes                                                | No                               |
 |Auto Hide           | Yes                                                | No
