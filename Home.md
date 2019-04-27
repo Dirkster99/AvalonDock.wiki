@@ -11,8 +11,8 @@ AvalonDock provides a system that allow developers to create customizable layout
 AvalonDock adheres to an MVVM design. The Model is represented by the classes contained in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace.
 The classes are:
 
-| Anchorable                  | Documents                  |
-| --------------------------- |--------------------------- |
+| Anchorable | Document |
+| ---------- |--------- |
 |[[LayoutAnchorable]]         |[[LayoutDocument]]          |
 |[[LayoutAnchorablePane]]     |[[LayoutDocumentPane]]      |
 |[[LayoutAnchorablePaneGroup]]|[[LayoutDocumentPaneGroup]] |
