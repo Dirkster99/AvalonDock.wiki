@@ -3,8 +3,7 @@
 
 The DockingManager is the core control of [AvalonDock](Home).
 
-### Properties
-#### Anchorable
+### Anchorable Properties
 
 | Property | Description |
 | --- | --- |
@@ -17,7 +16,7 @@ The DockingManager is the core control of [AvalonDock](Home).
 | AnchorableTitleTemplate | Gets or sets the data template to use for anchorable titles. |
 | AnchorableTitleTemplateSelector | Gets or sets the selector to use when selecting the data template for anchorable titles. |
 
-#### Anchor
+### Anchor Properties
 
 | Property | Description |
 | --- | --- |
@@ -33,7 +32,7 @@ The DockingManager is the core control of [AvalonDock](Home).
 | TopSidePanel | Gets or sets the top side panel control. |
 
 
-#### Document
+### Document Properties
 
 | Property | Description |
 | --- | --- |
@@ -48,7 +47,7 @@ The DockingManager is the core control of [AvalonDock](Home).
 | DocumentTitleTemplate | Gets or sets the data template to use for document titles. |
 | DocumentTitleTemplateSelector | Gets or sets the data template selector to use when creating the data template for the title. |
 
-#### Layout
+### Layout Properties
 
 | Property | Description |
 | --- | --- |
@@ -60,7 +59,7 @@ The DockingManager is the core control of [AvalonDock](Home).
 | LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
 | LayoutUpdateStrategy | Gets or sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
-#### Other
+### Other Properties
 | ActiveContent | Gets or sets the currently active content. |
 | AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
 | AutoHideWindow | Gets the currently shown autohide window. |
