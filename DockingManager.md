@@ -74,17 +74,6 @@ The DockingManager is the core control of [AvalonDock](Home).
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
 
-| ActiveContent | Gets or sets the currently active content. |
-| AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
-| AutoHideWindow | Gets the currently shown autohide window. |
-| FloatingWindows | Gets the floating windows. |
-| GridSplitterHeight | Gets or sets the height of grid splitters. |
-| GridSplitterWidth | Gets or sets the width of grid splitters. |
-| IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
-| ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
-| Theme | Gets or sets the theme to use for AvalonDock controls. |
-
 ### Events
 | Event | Description |
 | --- | --- |
