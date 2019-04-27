@@ -19,7 +19,7 @@ The classes are:
 
 The [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout)  namespace contains layout elements from a layout model that is used directly in XAML (within the DockingManager) to describe how the layout is composed.
 
-[[https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/TestApp.png]]
+[[https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TestApp_Layout.png]]
 
 Review the [XAML in each MainWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/MLibTest/MLibTest/MainWindow.xaml) of a demo applications folder to get a feel for how these views can be defined.
 
