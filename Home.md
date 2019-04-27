@@ -9,7 +9,11 @@ Additional feedback on corrections, additions, suggestions are always welcome ðŸ
 AvalonDock provides a system that allow developers to create customizable layouts using a window docking system similar to what is found in many popular integrated development environments (IDEs).
 
 AvalonDock adheres to an MVVM design. The Model is represented by the classes contained in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace.
-The classes are:
+
+* [DockingManager class](#the-dockingmanager-class)
+* [Layout model classes](#layout-model-classes)
+
+The main layout classes are:
 
 | Anchorable | Document |
 | ---------- |--------- |
