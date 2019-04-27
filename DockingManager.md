@@ -1,7 +1,7 @@
 * [DockingManager (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs) :[Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [IOverlayWindowHost](IOverlayWindowHost)
 * [DockingManager (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml)
 
-The DockingManager is the core control of [[AvalonDock]].
+The DockingManager is the core control of [AvalonDock](Home).
 
 ### Properties
 | Property | Description |
