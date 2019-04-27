@@ -39,8 +39,9 @@ Among other properties, the [[DockingManager]] class provides several `Template`
 | ---------- |--------- |
 | AnchorableTitleTemplate  | DocumentTitleTemplate  |
 | AnchorableHeaderTemplate | DocumentHeaderTemplate |
+| ... | ... |
 
-that allow designers and developers to specify the template for the elements contained in the layout.
+These `Template` properties and their customized templates allow designers and developers to specify the template for the elements contained in the layout.
 
 ### Layout model classes
 
