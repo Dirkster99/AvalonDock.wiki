@@ -17,7 +17,7 @@ The classes are:
 |[[LayoutAnchorablePane]]     |[[LayoutDocumentPane]]      |
 |[[LayoutAnchorablePaneGroup]]|[[LayoutDocumentPaneGroup]] |
 
-in this namespace are the layout elements in a layout model that is used directly in XAML within a DockingManager to describe how the layout is composed.
+The [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout)  namespace contains layout elements from a layout model that is used directly in XAML (within the DockingManager) to describe how the layout is composed.
 
 [[https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/TestApp.png]]
 
