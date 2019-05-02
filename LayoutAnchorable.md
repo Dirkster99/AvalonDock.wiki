@@ -19,6 +19,7 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 | CanClose | Gets or sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from AvalonDock.Layout.LayoutContent) |
 | CanFloat | Gets whether the content can be moved to a floating window. (Inherited from AvalonDock.Layout.LayoutContent) |
 | CanHide | Gets or sets whether an anchorable can be hidden. |
+| [[CanDockAsTabbedDocument]] | Determines whether a Layoutanchoreable (or inheriting object) can be docked in the document pane or not|
 | Content | Gets or sets the content of the LayoutContent instance. (Inherited from AvalonDock.Layout.LayoutContent) |
 | ContentId | Gets or sets the ID of the content, which is used to identify the content during serialization/deserialization. (Inherited from AvalonDock.Layout.LayoutContent) |
 | FloatingHeight | Gets or sets the height that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from AvalonDock.Layout.LayoutContent) |
