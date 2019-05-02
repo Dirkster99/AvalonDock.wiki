@@ -8,6 +8,7 @@
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [LayoutAnchorable](LayoutAnchorable)
+  - [[CanDockAsTabbedDocument]]
 - [[LayoutAnchorableFloatingWindow]]
 - [[LayoutAnchorablePane]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
