@@ -1,4 +1,4 @@
-The AvalonDock library is available in the following languages:
+The AvalonDock library supports the following languages:
 - Czech/čeština (cs-CZ)
 - German/Deutsch (de)
 - Spanish/Español (es)
