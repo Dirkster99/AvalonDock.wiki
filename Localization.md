@@ -14,4 +14,4 @@ The AvalonDock library supports the following languages:
 - Chinese/中文 (zh-Hans)
 - Chinese - Taiwan/中文 - 台灣 (zh-Hant)
 
-Please [translate the strings in one file](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Properties/Resources.resx) and [send a pull request](https://github.com/Dirkster99/AvalonDock/pull/26) or attach the **resx** file to an issue if you want additional language support in AvalaonDock.
+Please [translate the strings in one file](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Properties/Resources.resx) and [send a pull request](https://github.com/Dirkster99/AvalonDock/pull/26) or attach the **resx** file to an issue if you want additional language support.
