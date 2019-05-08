@@ -2,6 +2,7 @@ The `OverlayWindow` class implements [IOverlayWindow](IOverlayWindow) and is use
 
 The Screenshots on this page show the docking buttons in various scenarios of the:
 
+* Derives from [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window)
 * [OverlayWindow (Class Diagram)](Window-Class-Diagram)
 * [OverlayWindow (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) [IOverlayWindow](IOverlayWindow)
 * [OverlayWindow (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/b567265c48b54a3abe6352d4f29b8ca6289c3e54/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml)
