@@ -35,6 +35,7 @@
 - [[LayoutDocumentFloatingWindow]]
 - [[LayoutDocumentPane]]
 - [[LayoutDocumentPaneGroup]]
+- [[LayoutElement]]
 - [[LayoutPanel]]
 - [[LayoutRoot]]
 
