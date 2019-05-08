@@ -1,6 +1,10 @@
 Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorGroup>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
 
-Represents a "side" in a [[DockingManager]]. See also [[LayoutAnchorSideControl]].
+Represents a "side" in a [[DockingManager]].
+
+| Model                               | Control                               |
+| :---                                | :---                                  |
+| [[LayoutAnchorSide]]                | LayoutAnchorSideControl               |
 
 ### Properties
 | Property | Description |
