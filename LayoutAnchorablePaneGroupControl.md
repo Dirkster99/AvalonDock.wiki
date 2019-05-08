@@ -1,4 +1,4 @@
-
+- Derives from [[LayoutGridControls]]
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
