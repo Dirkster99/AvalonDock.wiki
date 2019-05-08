@@ -5,7 +5,11 @@ A **LayoutDocument** (document) can be docked in a restricted but flexible manne
 
 A [LayoutAnchorable](LayoutAnchorable) (tool window) is in AvalonDock an element that can be anchored into a flexible position (eg.: bottom, top, left, right of MainWindow). Such a flexibility is usually required for a Tool Window since users should be able to dock a tool window around their documents.
 
-Represents a document in the layout model. See also [[LayoutDocumentControl]].
+Represents a document in the layout model.
+
+| Model                           | Control                               |
+| :---                            | :---                                  |
+| LayoutDocument                  | [[LayoutDocumentControl]]                 |
 
 ### Properties
 | Property | Description |
