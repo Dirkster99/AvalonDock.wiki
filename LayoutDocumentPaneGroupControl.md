@@ -1,0 +1,5 @@
+
+
+| Model                               | Control                               |
+| :---                                | :---                                  |
+| [[LayoutDocumentPaneGroup]]         | LayoutDocumentPaneGroupControl        |
