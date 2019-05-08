@@ -8,7 +8,7 @@ The pre-requisite for each test is an application configured like this
 # Test Case 0
 - Drag Tool 3 out of MainWindow
 
-**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/00_TestCase_AvalonDock.Layout.config)**:
+<a href="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_TestCase.png" target="_blank">Screenshot</a> and [XML Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/00_TestCase_AvalonDock.Layout.config):
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 3\>
 
