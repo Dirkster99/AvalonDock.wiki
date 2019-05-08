@@ -1,4 +1,4 @@
-Derives from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)
+Derives from [[LayoutElement]]
 
 Base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
 
