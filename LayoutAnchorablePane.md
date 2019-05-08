@@ -1,6 +1,10 @@
 Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
 
-Represents a layout element that contains a collection of LayoutAnchorable obiects. See also [[LayoutAnchorablePaneControl]].
+Represents a layout element that contains a collection of LayoutAnchorable obiects.
+
+| Model                           | Control                               |
+| :---                            | :---                                  |
+| LayoutAnchorablePane            | [[LayoutAnchorablePaneControl]]       |
 
 ### Properties
 | Property | Description |
