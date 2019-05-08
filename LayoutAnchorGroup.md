@@ -2,9 +2,9 @@ Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.co
 
 Represents an autohidden group of one or more [[LayoutAnchorable]] elements that can be anchored to one of the four sides of the [[DockingManager]].
 
-| Model                               | Control                               |
-| :---                                | :---                                  |
-| [[LayoutAnchorGroup]]               | [[LayoutAnchorGroupControl]]          |
+| Model                           | Control                               |
+| :---                            | :---                                  |
+| LayoutAnchorGroup               | [[LayoutAnchorGroupControl]]          |
 
 ### Properties
 | Property | Description |
