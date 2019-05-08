@@ -17,6 +17,7 @@
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [[LayoutDocumentPaneControl]]     
 - [[LayoutDocumentPaneGroupControl]]
+- [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
 - [[LayoutPanelControl]]
 - [NavigatorWindow](NavigatorWindow)
@@ -46,9 +47,6 @@
 - [IOverlayWindowArea](IOverlayWindowArea)
 - [IOverlayWindowDropTarget](IOverlayWindowDropTarget)
 - [IOverlayWindowHost](IOverlayWindowHost)
-
-# Abstract Classes
-- [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 
 # Class Designs
 - [DropTarget](Drop-Target-Class-Diagram)
