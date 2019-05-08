@@ -8,21 +8,22 @@
 # Visuals
 - [DockingManager](DockingManager)
 - [DragService](DragService)
-- [LayoutAnchorable](LayoutAnchorable)
-  - [[CanDockAsTabbedDocument]]
-- [[LayoutAnchorableFloatingWindow]]
-- [[LayoutAnchorablePane]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [LayoutContent](LayoutContent)
-- [LayoutDocument](LayoutDocument)
 - [[LayoutDocumentFloatingWindow]]
-- [[LayoutDocumentPane]]
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
 
 # Layout Models
+- [LayoutAnchorable](LayoutAnchorable)
+  - [[CanDockAsTabbedDocument]]
+- [[LayoutAnchorableFloatingWindow]]
+- [[LayoutAnchorablePane]]
+- [LayoutDocument](LayoutDocument)
+- [[LayoutDocumentPane]]
+
 - [[LayoutAnchorGroup]]
 - [[LayoutAnchorSide]]
 - [[LayoutAnchorablePaneGroup]]
