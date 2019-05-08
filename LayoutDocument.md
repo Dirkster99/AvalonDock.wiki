@@ -1,3 +1,4 @@
+- Derives from [[LayoutContent]]
 - [LayoutDocument (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocument.cs) : [AvalonDock.Layout.LayoutContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs)
 - [LayoutDocument (Class Diagram)](LayoutElement-Class-Diagram)
 
