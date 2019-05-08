@@ -4,7 +4,7 @@ Represents a "side" in a [[DockingManager]].
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
-| [[LayoutAnchorSide]]                | LayoutAnchorSideControl               |
+|   LayoutAnchorSide                  | [[LayoutAnchorSideControl]]               |
 
 ### Properties
 | Property | Description |
