@@ -8,7 +8,7 @@ The pre-requisite for each test is an application configured like this
 # Test Case 0
 - Drag Tool 3 out of MainWindow
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/00_TestCase_AvalonDock.Layout.config)**:
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 3\>
 
@@ -17,7 +17,7 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 3 out of MainWindow
 - Drag Tool 2 into Dock.Bottom of Tool 3
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/01_TestCase_AvalonDock.Layout.config)**:
 - LayoutAnchorablePaneGroup Orientation="Vertical"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePane\<Tool 2\>
@@ -28,7 +28,7 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 2 into Dock.Bottom of Tool 3
 - Drag Tool 1 into Dock.Bottom of Tool 2
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/02_TestCase_AvalonDock.Layout.config)**:
 - LayoutAnchorablePaneGroup Orientation="Vertical"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePane\<Tool 2\>
@@ -39,7 +39,8 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 3 out of MainWindow
 - Drag Tool 2 into Dock.Right of Tool 3
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/03_TestCase_AvalonDock.Layout.config)**:
+
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePane\<Tool 2\>
@@ -50,7 +51,8 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 2 into Dock.Right of Tool 3
 - Drag Tool 1 into Dock.Right of Tool 2
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/04_TestCase_AvalonDock.Layout.config)**:
+
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePane\<Tool 2\>
@@ -61,7 +63,8 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 3 out of MainWindow
 - Drag Tool 2 into Dock.Center of Tool 3
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/05_TestCase_AvalonDock.Layout.config)**:
+
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 2\>, \<Tool 3\>
 
@@ -71,17 +74,17 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 2 into Dock.Center of Tool 3
 - Drag Tool 1 into Dock.Center of Tool 2
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/06_TestCase_AvalonDock.Layout.config)**:
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 1\>, \<Tool 2\>, \<Tool 3\>
-
 
 ## Test Case 7
 - Drag Tool 3 out of MainWindow
 - Drag Tool 2 into Dock.Right of Tool 3
 - Drag Tool 1 into Dock.Bottom of Tool 2
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/07_TestCase_AvalonDock.Layout.config)**:
+
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePaneGroup Orientation="Vertical"
@@ -95,7 +98,7 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 2 into Dock.Bottom of Tool 3
 - Drag Tool 1 into Dock.Right of Tool 2
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/08_TestCase_AvalonDock.Layout.config)**:
 - LayoutAnchorablePaneGroup Orientation="Vertical"
   - LayoutAnchorablePane\<Tool 3\>
   - LayoutAnchorablePaneGroup Orientation="Horizontal"
@@ -110,7 +113,8 @@ The pre-requisite for each test is an application configured like this
 - Drag Tool 1 into Dock.Bottom of Tool 2
 - Drag FileStats into Dock.Bottom of Tool 3
 
-**Result**:
+**[Result below LayoutAnchorableFloatingWindow](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Wiki/LayoutAnchoreables/09_TestCase_AvalonDock.Layout.config)**:
+
 - LayoutAnchorablePaneGroup Orientation="Horizontal"
   - LayoutAnchorablePaneGroup Orientation="Vertical"
     - LayoutAnchorablePane\<Tool 3\>
