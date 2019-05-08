@@ -1,6 +1,6 @@
 Derives from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutAnchorablePane>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)
 
-Represents an element in the layout model that can contain and arrange multiple [[LayoutAnchorablePane]] elements, which in turn contain [[LayoutAnchorable]] elements.
+Represents an element in the layout model that can contain and arrange multiple [[LayoutAnchorablePane]] elements, which in turn contain [[LayoutAnchorable]] elements. See also [[LayoutAnchorablePaneGroupControl]].
 
 ### Properties
 | Property | Description |
