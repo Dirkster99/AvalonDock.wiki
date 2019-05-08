@@ -9,8 +9,6 @@
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
-- [LayoutContent](LayoutContent)
-- [[LayoutDocumentFloatingWindow]]
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
 - [NavigatorWindow](NavigatorWindow)
@@ -20,13 +18,14 @@
 - [LayoutAnchorable](LayoutAnchorable)
   - [[CanDockAsTabbedDocument]]
 - [[LayoutAnchorableFloatingWindow]]
-- [[LayoutAnchorablePane]]
-- [LayoutDocument](LayoutDocument)
-- [[LayoutDocumentPane]]
-
 - [[LayoutAnchorGroup]]
-- [[LayoutAnchorSide]]
+- [[LayoutAnchorablePane]]
 - [[LayoutAnchorablePaneGroup]]
+- [[LayoutAnchorSide]]
+- [LayoutContent](LayoutContent)
+- [LayoutDocument](LayoutDocument)
+- [[LayoutDocumentFloatingWindow]]
+- [[LayoutDocumentPane]]
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutPanel]]
 - [[LayoutRoot]]
