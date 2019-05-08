@@ -1,6 +1,6 @@
-Derives from [[LayoutElement]]
-
-Base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
+- Derives from [[LayoutElement]]
+- [Class Diagram](LayoutElement-Class-Diagram)
+- Base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
 
 ### Property IsActive
 
