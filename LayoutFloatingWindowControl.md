@@ -1,5 +1,6 @@
 The `LayoutFloatingWindowControl` class is an abstraction layer for **floating** [documents](LayoutDocumentFloatingWindowControl) and [tool windows](LayoutAnchorableFloatingWindowControl) in AvalonDock. That is, both UI elements, documents and tool windows, share the `LayoutFloatingWindowControl` class as an abstract base and implement its properties and methods.
 
+* Derives from [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window)
 * [LayoutFloatingWindowControl (Class Diagram)](Window-Class-Diagram)
 * [LayoutFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/ca7b02b76a430bb4b911d94f88c9136090f7690e/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutFloatingWindowControl.cs)
 
