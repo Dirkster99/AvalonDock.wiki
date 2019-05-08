@@ -31,6 +31,19 @@ The view is represented by the classes contained in the [AvalonDock.Controls](ht
 
 The DockingManager, which is contained in the AvalonDock namespace, uses various classes (such as the LayoutItem and its derived classes) to perform the role of the ViewModel, preparing the model to be consumed by the view.
 
+| Model                               | Control                                   |
+| :---                                | :---                                      |
+| [[LayoutAnchorablePane]]            | [[LayoutAnchorablePaneControl]]           |
+| [[LayoutAnchorablePaneGroup]]       | [[LayoutAnchorablePaneGroupControl]]      |
+| [[LayoutAnchorGroup]]               | [[LayoutAnchorGroupControl]]              |
+| [[LayoutAnchorSide]]                | [[LayoutAnchorSideControl]]               |
+| [[LayoutAnchorableFloatingWindow]]  | [[LayoutAnchorableFloatingWindowControl]] |
+| [[LayoutDocument]]                  | [[LayoutDocumentControl]]                 |
+| [[LayoutDocumentFloatingWindow]]    | [[LayoutDocumentFloatingWindowControl]]   |
+| [[LayoutDocumentPane]]              | [[LayoutDocumentPaneControl]]             |
+| [[LayoutDocumentPaneGroup]]         | [[LayoutDocumentPaneGroupControl]]        |
+| [[LayoutPanel]]                     | [[LayoutPanelControl]]                    |
+
 There is **only one logical tree**, which has the [[DockingManager]] as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager.
 
 ### The DockingManager class
