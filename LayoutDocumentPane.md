@@ -1,6 +1,6 @@
 Derives from [AvalonDock.Layout.LayoutPositionableGroup<LayoutContent>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)
 
-Represents a layout element that contains a collection of [[LayoutDocument]] objects.
+Represents a layout element that contains a collection of [[LayoutDocument]] objects. See also [[LayoutDocumentPaneControl]].
 
 ### Properties
 | Property | Description |
