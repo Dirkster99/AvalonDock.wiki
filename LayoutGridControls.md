@@ -3,7 +3,6 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 * [LayoutGridControl Class Diagram](LayoutGridControl-Class-Diagram)
 <br/>
 
-
 * <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutGridControl.cs">LayoutGridControl (Abstract Class Definition)</a>
 * <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneGroupControl.cs">LayoutAnchorablePaneGroupControl (Class Definition)</a>
 * <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentPaneGroupControl.cs">LayoutDocumentPaneGroupControl (Class Definition)</a>
@@ -14,8 +13,8 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 <br/>
 
 ## Inheriting Classes
-- [[LayoutDocumentPaneControl]]
-- [[LayoutAnchorablePaneControl]]
+- [[LayoutDocumentPaneGroupControl]]
+- [[LayoutAnchorablePaneGroupControl]]
 - [[LayoutPanelControl]]
 
 ## See Also
