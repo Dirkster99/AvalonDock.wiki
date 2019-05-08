@@ -1,7 +1,9 @@
-
 This page contains a sequence of Layoutanchorable (tool window) drag \& drop test cases
 (ranging from simple to complex) and their XML Layouts to better understand the relationships
 between: [[LayoutAnchorablePaneGroup]], [[LayoutAnchorablePane]], and [[LayoutAnchorable]].
+
+The pre-requisite for each test is an application configured like this
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png)
 
 # Test Case 0
 - Drag Tool 3 out of MainWindow
