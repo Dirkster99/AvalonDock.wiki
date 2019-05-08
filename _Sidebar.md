@@ -4,6 +4,7 @@
 - [WPF MVVM TestApp](WPF-MVVM-TestApp)
 - [TestApp](TestApp)
 - [[Localization]]
+- [[Docking Anchorables](Docking-Anchorables)]
 
 # Visuals
 - [DockingManager](DockingManager)
