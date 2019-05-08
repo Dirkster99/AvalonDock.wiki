@@ -8,11 +8,11 @@
 # Visuals
 - [DockingManager](DockingManager)
 - [DragService](DragService)
-- [[LayoutAnchorSideControl]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
 - [[LayoutAnchorablePaneGroupControl]]
+- [[LayoutAnchorSideControl]]
 - [[LayoutDocumentControl]]
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [[LayoutDocumentPaneControl]]     
