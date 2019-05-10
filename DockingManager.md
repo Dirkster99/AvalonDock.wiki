@@ -103,6 +103,7 @@ and [events](#Events) and [methods](#Methods)
 
 ### Internal Methods
 
+#### CreateUIElementForModel
 - UIElement CreateUIElementForModel( ILayoutElement model )
   - This method is invoked to create the actual visible UI element from a given layout model. It is invoked when:
 1) New UI items are created and layed out or
