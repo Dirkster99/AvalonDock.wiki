@@ -93,8 +93,17 @@ and [events](#Events) and [methods](#Methods)
 | LayoutChanged | Raised when Layout changes. |
 | LayoutChanging | Raised when Layout is about to be changed. |
 
-### Methods
+### Public Methods
 | Method | Description |
 | --- | --- |
 | GetLayoutItemFromModel | Returns the LayoutItem wrapper for the content passed as argument. |
 | OnApplyTemplate | Overridden. Invoked whenever application code or internal processes call ApplyTemplate, setting up AutoHideWindow. |
+
+- LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )
+
+### Internal Methods
+
+- UIElement CreateUIElementForModel( ILayoutElement model )
+  - This method is invoked to create the actual visible UI element from a given layout model. It is invoked when:
+1) New UI items are created and layed out or
+2) Layout is deserialized, and the previous UI items are restored to the screen (using the model whos information was serialized to XML).
