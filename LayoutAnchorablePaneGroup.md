@@ -2,6 +2,10 @@ Derives from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutAnchorablePane>](
 
 A `LayoutAnchorablePaneGroup` represents an element in the layout model that can contain and arrange multiple [[LayoutAnchorablePane]] elements in x or y directions, which in turn contain [[LayoutAnchorable]] elements.
 
+This layout, is for example, realized with a tree like structure that contains multiple `LayoutAnchorablePaneGroup`s and their child elements.
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/08_TestCase.png" width="600"/>
+
 
 
 | Model                           | Control                               |
