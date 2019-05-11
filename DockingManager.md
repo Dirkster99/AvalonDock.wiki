@@ -94,20 +94,26 @@ and [Events](#Events) and [Methods](#Methods)
 | LayoutChanging | Raised when Layout is about to be changed. |
 
 # Methods
-
 ## Public Methods
-| Method | Description |
-| --- | --- |
-| GetLayoutItemFromModel | Returns the LayoutItem wrapper for the content passed as argument. |
-| OnApplyTemplate | Overridden. Invoked whenever application code or internal processes call ApplyTemplate, setting up AutoHideWindow. |
 
+### GetLayoutItemFromModel
+- Returns the LayoutItem wrapper for the content passed as argument. |
+
+### OnApplyTemplate
+- Overridden. Is invoked whenever application code or internal processes call ApplyTemplate, setting up AutoHideWindow.
+
+### CreateFloatingWindow
 - LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )
 
 ## Protected Methods
 
 ### OnLayoutChanged
-- `protected virtual void OnLayoutChanged( LayoutRoot oldLayout, LayoutRoot newLayout )`
+- `virtual void OnLayoutChanged( LayoutRoot oldLayout, LayoutRoot newLayout )`
   - Provides derived classes an opportunity to handle [changes](DockingManager#Events) to the [DockingManager.Layout](DockingManager#Layout-Properties) property
+
+### OnDocumentPaneTemplateChanged
+- `virtual void OnDocumentPaneTemplateChanged( DependencyPropertyChangedEventArgs e )`
+  - Provides derived classes an opportunity to handle [changes](DockingManager#Events)  to the DocumentPaneTemplate property.
 
 ## Internal Methods
 
