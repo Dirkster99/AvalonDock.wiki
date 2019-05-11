@@ -90,8 +90,8 @@ and [Events](#Events) and [Methods](#Methods)
 | ActiveContentChanged | Raised when ActiveContent changes. |
 | DocumentClosed | Raised after a document is closed. |
 | DocumentClosing | Raised when a document is about to be closed. |
-| LayoutChanged | Raised when Layout changes. |
-| LayoutChanging | Raised when Layout is about to be changed. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
+| LayoutChanged | Raised when Layout changes. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
+| LayoutChanging | Raised when Layout is about to be changed. |
 
 # Methods
 
