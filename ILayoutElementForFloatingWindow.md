@@ -10,6 +10,7 @@ This interface is directly or indirectly implemented by:
 - [[LayoutAnchorable]]
 - [[LayoutAnchorablePane]]
 - [[LayoutAnchorablePaneGroup]]
+- [[LayoutDocument]]
 - [[LayoutDocumentPane]]
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutPanel]]
