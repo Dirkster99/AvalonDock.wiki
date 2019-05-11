@@ -97,13 +97,14 @@ and [Events](#Events) and [Methods](#Methods)
 ## Public Methods
 
 ### GetLayoutItemFromModel
-- Returns the LayoutItem wrapper for the content passed as argument. |
+- `LayoutItem GetLayoutItemFromModel( LayoutContent content )`
+  - Returns the [[LayoutItem]] wrapper for the content passed in [[LayoutContent]] as argument.
 
 ### OnApplyTemplate
 - Overridden. Is invoked whenever application code or internal processes call ApplyTemplate, setting up AutoHideWindow.
 
 ### CreateFloatingWindow
-- LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )
+- `LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )`
 
 ## Protected Methods
 
