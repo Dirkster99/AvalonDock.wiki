@@ -7,9 +7,9 @@ The `LayoutAnchorableFloatingWindowControl` class visualizes **floating** [[Layo
 
 This class inherits from the **abstract** class [LayoutFloatingWindowControl](LayoutFloatingWindowControl) - which in turn inherits from **System.Windows.Window** and implements the [IOverlayWindowHost](IOverlayWindowHost) interface.
 
-| Model                               | Control                               |
-| :---                                | :---                                  |
-| [[LayoutDocumentFloatingWindow]]    | LayoutDocumentFloatingWindowControl   |
+| Model                              | Control                               |
+| :---                               | :---                                  |
+| [[LayoutAnchorableFloatingWindow]] | LayoutAnchorableFloatingWindowControl |
 
 ![https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png)
 
