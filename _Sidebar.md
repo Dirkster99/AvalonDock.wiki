@@ -45,6 +45,7 @@
 - [[ILayoutContainer]]
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
+- [[ILayoutElementWithVisibility]]
 - [ILayoutItem](ILayoutItem-(Interfaces))
 - [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
