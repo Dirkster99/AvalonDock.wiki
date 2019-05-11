@@ -4,7 +4,7 @@ Derives from [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkste
 | :---                           | :---                                  |
 | LayoutAnchorableFloatingWindow | [[LayoutAnchorableFloatingWindowControl]] |
 
-A `LayoutFloatingWindow` represents a floating window that contains one or more
+A `LayoutAnchorableFloatingWindow` represents a floating window that contains one or more
 [[LayoutAnchorablePane]]s and/or [[LayoutAnchorablePaneGroup]]s, which in turn
 contain one or more [[LayoutAnchorable]]s in the layout model.
 
