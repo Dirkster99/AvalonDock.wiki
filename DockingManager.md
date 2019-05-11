@@ -91,7 +91,7 @@ and [Events](#Events) and [Methods](#Methods)
 | DocumentClosed | Raised after a document is closed. |
 | DocumentClosing | Raised when a document is about to be closed. |
 | LayoutChanged | Raised when Layout changes. |
-| LayoutChanging | Raised when Layout is about to be changed. |
+| LayoutChanging | Raised when Layout is about to be changed. See also [OnLayoutChanged](DockingManager#OnLayoutChanged) |
 
 # Methods
 
@@ -105,6 +105,7 @@ and [Events](#Events) and [Methods](#Methods)
 
 ## Protected Methods
 
+### OnLayoutChanged
 - `protected virtual void OnLayoutChanged( LayoutRoot oldLayout, LayoutRoot newLayout )`
   - Provides derived classes an opportunity to handle changes to the [DockingManager.Layout](DockingManager#Layout-Properties) property
 
