@@ -4,7 +4,7 @@
 
 The `LayoutAnchorableFloatingWindowControl` class visualizes **floating** [[LayoutAnchorable]]s (toolwindows) in AvalonDock.
 
-This class inherits from the **abstract** class [LayoutFloatingWindowControl](LayoutFloatingWindowControl) - which in turn inherits from **System.Windows.Window** and implements the [IOverlayWindowHost](IOverlayWindowHost) interface.
+This class inherits from the **abstract** class [LayoutFloatingWindowControl](LayoutFloatingWindowControl) - which in turn inherits from **System.Windows.Window** and implements the [IOverlayWindowHost](IOverlayWindowHost) interface, and contains an instance of a [[DragService]] object to support drag & drop gestures.
 
 | Model                              | Control                               |
 | :---                               | :---                                  |
