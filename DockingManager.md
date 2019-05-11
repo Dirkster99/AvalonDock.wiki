@@ -13,7 +13,7 @@ Public Dependency Properties:
 
 and [events](#Events) and [methods](#Methods)
 
-### Anchorable Properties
+# Anchorable Properties
 
 | Property | Description |
 | --- | --- |
@@ -26,7 +26,7 @@ and [events](#Events) and [methods](#Methods)
 | AnchorableTitleTemplate | Gets or sets the data template to use for anchorable titles. |
 | AnchorableTitleTemplateSelector | Gets or sets the selector to use when selecting the data template for anchorable titles. |
 
-### Anchor Properties
+# Anchor Properties
 
 | Property | Description |
 | --- | --- |
@@ -34,7 +34,7 @@ and [events](#Events) and [methods](#Methods)
 | AnchorSideTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorSideControl. |
 | AnchorTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorControl. |
 
-### Side Panel Properties
+# Side Panel Properties
 
 | Property | Description |
 | --- | --- |
@@ -43,7 +43,7 @@ and [events](#Events) and [methods](#Methods)
 | RightSidePanel | Gets or sets the right side panel control. |
 | TopSidePanel | Gets or sets the top side panel control. |
 
-### Document Properties
+# Document Properties
 
 | Property | Description |
 | --- | --- |
@@ -58,7 +58,7 @@ and [events](#Events) and [methods](#Methods)
 | DocumentTitleTemplate | Gets or sets the data template to use for document titles. |
 | DocumentTitleTemplateSelector | Gets or sets the data template selector to use when creating the data template for the title. |
 
-### Layout Properties
+# Layout Properties
 
 | Property | Description |
 | --- | --- |
@@ -70,7 +70,7 @@ and [events](#Events) and [methods](#Methods)
 | LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
 | LayoutUpdateStrategy | Gets or sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
-### Other Properties
+# Other Properties
 | Property | Description |
 | --- | --- |
 | ActiveContent | Gets or sets the currently active content. |
@@ -84,7 +84,7 @@ and [events](#Events) and [methods](#Methods)
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
 
-### Events
+# Events
 | Event | Description |
 | --- | --- |
 | ActiveContentChanged | Raised when ActiveContent changes. |
@@ -93,7 +93,9 @@ and [events](#Events) and [methods](#Methods)
 | LayoutChanged | Raised when Layout changes. |
 | LayoutChanging | Raised when Layout is about to be changed. |
 
-### Public Methods
+# Methods
+
+## Public Methods
 | Method | Description |
 | --- | --- |
 | GetLayoutItemFromModel | Returns the LayoutItem wrapper for the content passed as argument. |
@@ -101,7 +103,7 @@ and [events](#Events) and [methods](#Methods)
 
 - LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )
 
-### Internal Methods
+## Internal Methods
 
 #### CreateUIElementForModel
 - UIElement CreateUIElementForModel( ILayoutElement model )
