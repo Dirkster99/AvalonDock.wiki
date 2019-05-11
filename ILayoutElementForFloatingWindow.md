@@ -1,4 +1,6 @@
-The `internal ILayoutElementForFloatingWindow` interface defines 4 coordinates and an IsMaximized property to model the properties of layout elements that can have a 2-D position, 2-D size, amd may be maximized on the current screen.
+- [ILayoutElementForFloatingWindow (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutPositionableElement.cs)
+
+The `internal ILayoutElementForFloatingWindow` interface defines 4 coordinates and an IsMaximized property to model the properties of layout elements that can have a 2-D position, 2-D size, and may be maximized on the current screen.
 
 This interface is directly or indirectly implemented by:
 - [[LayoutAnchorable]]
