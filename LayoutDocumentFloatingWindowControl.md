@@ -9,7 +9,7 @@ The `LayoutDocumentFloatingWindowControl` class implements the visual part of **
 | :---                                | :---                                  |
 | [[LayoutDocumentFloatingWindow]]    | LayoutDocumentFloatingWindowControl   |
 
-The Screenshot on this page shows a colored representation of the:
+The Screenshot on this page shows a colored representation of a LayoutDocumentFloatingWindowControl:
 
 ![https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutDocumentFloatingWindowControl.PNG](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutDocumentFloatingWindowControl.PNG)
 
