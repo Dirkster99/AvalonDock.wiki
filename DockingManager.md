@@ -11,7 +11,7 @@ Public Dependency Properties:
 - [Layout](#Layout-Properties)
 - [Other](#Other)
 
-and [events](#Events) and [methods](#Methods)
+and [Events](#Events) and [Methods](#Methods)
 
 # Anchorable Properties
 
