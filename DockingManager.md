@@ -113,7 +113,7 @@ and [Events](#Events) and [Methods](#Methods)
 
 ### OnDocumentPaneTemplateChanged
 - `virtual void OnDocumentPaneTemplateChanged( DependencyPropertyChangedEventArgs e )`
-  - Provides derived classes an opportunity to handle [changes](DockingManager#Events)  to the DocumentPaneTemplate property.
+  - Provides derived classes an opportunity to handle [changes](DockingManager#Events)  to the [DockingManager.DocumentPaneTemplate](DockingManager#Document-Properties) property.
 
 ## Internal Methods
 
