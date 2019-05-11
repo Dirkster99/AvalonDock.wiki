@@ -42,11 +42,13 @@
 - [[LayoutRoot]]
 
 # Interfaces
+- [[ILayoutContainer]]
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
 - [ILayoutItem](ILayoutItem-(Interfaces))
 - [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
+- [[ILayoutRoot]]
 - [IDropTarget](IDropTarget)
 - [IOverlayWindow](IOverlayWindow)
 - [IOverlayWindowArea](IOverlayWindowArea)
