@@ -103,6 +103,11 @@ and [Events](#Events) and [Methods](#Methods)
 
 - LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )
 
+## Protected Methods
+
+- `protected virtual void OnLayoutChanged( LayoutRoot oldLayout, LayoutRoot newLayout )`
+  - Provides derived classes an opportunity to handle changes to the [DockingManager.Layout](DockingManager#Layout-Properties) property
+
 ## Internal Methods
 
 #### CreateUIElementForModel
