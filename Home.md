@@ -44,7 +44,7 @@ The DockingManager, which is contained in the AvalonDock namespace, uses various
 | [[LayoutDocumentPaneGroup]]         | [[LayoutDocumentPaneGroupControl]]        |
 | [[LayoutPanel]]                     | [[LayoutPanelControl]]                    |
 
-The way in which a view is created is usually starting with a model and continues with the creation of an appropriate control for that model. This association is implemented in the [UIElement DockingManager.CreateUIElementForModel()](DockingManager#CreateUIElementForModel) method.
+The way in which a view is created is usually starting with a model and continues with the creation of an appropriate control for that model. This association is implemented in the [UIElement DockingManager.CreateUIElementForModel()](DockingManager#CreateUIElementForModel) method, which calls the constructor of a control class with the given model. The constructor of each control stores the model as private member for later usage and manipulation.
 
 There is **only one logical tree**, which has the [[DockingManager]] as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager.
 
