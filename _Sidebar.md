@@ -44,6 +44,7 @@
 # Interfaces
 - [[ILayoutElementForFloatingWindow]]
 - [ILayoutItem](ILayoutItem-(Interfaces))
+- [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
 - [IDropTarget](IDropTarget)
 - [IOverlayWindow](IOverlayWindow)
