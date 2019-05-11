@@ -1,6 +1,6 @@
-* Derives from [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window)
+* [LayoutFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/ca7b02b76a430bb4b911d94f88c9136090f7690e/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutFloatingWindowControl.cs) : [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window)
 * [LayoutFloatingWindowControl (Class Diagram)](Window-Class-Diagram)
-* [LayoutFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/ca7b02b76a430bb4b911d94f88c9136090f7690e/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutFloatingWindowControl.cs)
+
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
