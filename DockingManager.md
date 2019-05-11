@@ -105,7 +105,9 @@ and [Events](#Events) and [Methods](#Methods)
 
 ### CreateFloatingWindow
 - `LayoutFloatingWindowControl CreateFloatingWindow( LayoutContent contentModel, bool isContentImmutable )`
-  - Is invoked when a [[LayoutFloatingWindowControl]] is required for display of a [[LayoutDocumentFloatingWindow]] or [[LayoutAnchorableFloatingWindow]](layout is (re-)loaded from storage or user drags a [[LayoutAnchorable]] or [[LayoutDocument]]).
+  - Is invoked when a [[LayoutFloatingWindowControl]] is required for display of a (layout is (re-)loaded from storage or user drags a [[LayoutAnchorable]] or [[LayoutDocument]]):
+    - [[LayoutDocumentFloatingWindow]] or
+    - [[LayoutAnchorableFloatingWindow]].
 
 ## Protected Methods
 
