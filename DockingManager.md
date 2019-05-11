@@ -109,20 +109,10 @@ and [Events](#Events) and [Methods](#Methods)
     - [[LayoutDocumentFloatingWindow]] or
     - [[LayoutAnchorableFloatingWindow]].
 
-## Protected Methods
-
-### OnLayoutChanged
-- `virtual void OnLayoutChanged( LayoutRoot oldLayout, LayoutRoot newLayout )`
-  - Provides derived classes an opportunity to handle [changes](DockingManager#Events) to the [DockingManager.Layout](DockingManager#Layout-Properties) property
-
-### OnDocumentPaneTemplateChanged
-- `virtual void OnDocumentPaneTemplateChanged( DependencyPropertyChangedEventArgs e )`
-  - Provides derived classes an opportunity to handle [changes](DockingManager#Events)  to the [DockingManager.DocumentPaneTemplate](DockingManager#Document-Properties) property.
-
 ## Internal Methods
 
 #### CreateUIElementForModel
-- UIElement CreateUIElementForModel( ILayoutElement model )
+- `UIElement CreateUIElementForModel( ILayoutElement model )`
   - This method is invoked to create the actual visible UI element from a given layout model. It is invoked when:
 1) New UI items are created and layed out or
 2) Layout is deserialized, and the previous UI items are restored to the screen (using the model whos information was serialized to XML).
