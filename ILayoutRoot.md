@@ -1,4 +1,4 @@
-The `public interface ILayoutRoot` can be used to query and manipulate the cild layout elements directly under to layout root.
+The `public interface ILayoutRoot` can be used to query and manipulate the child layout elements directly under the layout root.
 
 ## Properties
 
@@ -18,3 +18,4 @@ The `public interface ILayoutRoot` can be used to query and manipulate the cild 
 
 ## Methods
 - void CollectGarbage();
+  - This method can be used to traverse the tree of layout objects and remove empty unused elements, such as, [[LayoutAnchorablePane]]s without child elements.
