@@ -8,7 +8,7 @@ This interface is directly or indirectly implemented by:
 - [[LayoutDocumentPane]]
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutPanel]]
-- [[LayoutPositionableGroup<T>]]
+- [LayoutPositionableGroup<T>](LayoutPositionableGroup)
 
 ## Properties
 
