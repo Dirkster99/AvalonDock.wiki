@@ -7,6 +7,6 @@
 
 ## Screenshot
 
-The **File Stats** tool window below shows a layout that can typically be realized with a **LayoutAnchorablePaneControl** that references 4 [[LayoutAnchorable]]s.
+The **File Stats** tool window below shows a layout that can typically be realized with a **LayoutAnchorablePaneControl** that references 5 [[LayoutAnchorable]]s.
 
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png" width="600"/>
