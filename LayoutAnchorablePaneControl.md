@@ -4,3 +4,7 @@
 | Model                               | Control                               |
 | :---                                | :---                                  |
 | [[LayoutAnchorablePane]]            | LayoutAnchorablePaneControl           |
+
+## Screenshot
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png" width="600"/>
