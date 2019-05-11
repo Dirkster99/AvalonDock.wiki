@@ -1,4 +1,4 @@
-- [LayoutAnchorableFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs#L31) : [[LayoutFloatingWindow]]
+- [LayoutAnchorableFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs#L31) : [[LayoutFloatingWindow]], [[ILayoutElementWithVisibility]]
 
 | Model                          | Control                               |
 | :---                           | :---                                  |
