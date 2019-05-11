@@ -1,4 +1,4 @@
-Derives from [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutFloatingWindow.cs)
+- [LayoutAnchorableFloatingWindowControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs#L31) : [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutFloatingWindow.cs)
 
 | Model                          | Control                               |
 | :---                           | :---                                  |
