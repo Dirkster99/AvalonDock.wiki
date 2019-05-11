@@ -17,4 +17,4 @@ The `public interface ILayoutRoot` can be used to query and manipulate the cild 
 - ObservableCollection<[[LayoutAnchorable]]> Hidden { get; }
 
 ## Methods
-    void CollectGarbage();
+- void CollectGarbage();
