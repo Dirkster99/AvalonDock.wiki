@@ -1,6 +1,12 @@
 Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
 
-Represents a layout element that contains a collection of LayoutAnchorable obiects.
+A `LayoutAnchorablePane` represents a layout element that contains a collection of one ore more [[LayoutAnchorable]] objects. This collection of [[LayoutAnchorable]] objects can be thought of as a stack of in Z since they are displayed like [TabItem](https://docs.microsoft.com/de-de/dotnet/api/system.windows.controls.tabitem)s from a [TabControl](https://docs.microsoft.com/de-de/dotnet/api/system.windows.controls.tabcontrol).
+
+The resulting layout does not have to look like this but it usually results in the arrangement as shown for the tool windows at the bottom of this screenshot (all Anchoreables shown are stored in one `LayoutAnchorablePane`):
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png" width="600"/>
+
+A `LayoutAnchorablePane` can be contained in a [[LayoutAnchorablePaneGroup]].
 
 | Model                           | Control                               |
 | :---                            | :---                                  |
