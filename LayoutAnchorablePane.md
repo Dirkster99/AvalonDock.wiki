@@ -6,7 +6,9 @@ The resulting layout does not have to look like this but it usually results in t
 
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png" width="600"/>
 
-A `LayoutAnchorablePane` can be contained in a [[LayoutAnchorablePaneGroup]].
+
+One or more `LayoutAnchorablePane`s can be contained in a [[LayoutAnchorablePaneGroup]].
+
 
 | Model                           | Control                               |
 | :---                            | :---                                  |
