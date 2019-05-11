@@ -42,6 +42,7 @@
 - [[LayoutRoot]]
 
 # Interfaces
+- [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
 - [ILayoutItem](ILayoutItem-(Interfaces))
 - [[ILayoutPositionableElement]]
