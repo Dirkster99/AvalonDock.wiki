@@ -2,9 +2,9 @@ Derives from [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkste
 
 Represents a floating window containing one or more documents in the layout model.
 
-| Model                           | Control                                   |
-| :---                            | :---                                      |
-| LayoutAnchorableFloatingWindow  | [[LayoutAnchorableFloatingWindowControl]] |
+| Model                           | Control                               |
+| :---                            | :---                                  |
+| LayoutDocumentFloatingWindow    | [[LayoutDocumentFloatingWindowControl]]   |
 
 ### Properties
 | Property | Description |
