@@ -1,8 +1,8 @@
 Derives from [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutFloatingWindow.cs)
 
-| Model                           | Control                               |
-| :---                            | :---                                  |
-| LayoutDocumentFloatingWindow    | [[LayoutDocumentFloatingWindowControl]]   |
+| Model                          | Control                               |
+| :---                           | :---                                  |
+| LayoutAnchorableFloatingWindow | [[LayoutAnchorableFloatingWindowControl]] |
 
 A `LayoutFloatingWindow` represents a floating window that contains one or more
 [[LayoutAnchorablePane]]s and/or [[LayoutAnchorablePaneGroup]]s, which in turn
