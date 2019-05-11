@@ -1,6 +1,12 @@
 Derives from [AvalonDock.Layout.LayoutFloatingWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutFloatingWindow.cs)
 
-Represents a floating window containing one or more anchorables in the layout model.
+A `LayoutFloatingWindow` represents a floating window that contains one or more
+[[LayoutAnchorablePane]]s and/or [[LayoutAnchorablePaneGroup]]s, which in turn
+contain one or more [[LayoutAnchorable]]s in the layout model.
+
+A `LayoutFloatingWindow` is usually displayed with a [[LayoutFloatingWindowControl]] that can contain several anchorables (tool windows) in its content hosting area.
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/07_TestCase.png" width="600" />
 
 ### Properties
 | Property | Description |
