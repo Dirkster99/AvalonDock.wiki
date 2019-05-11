@@ -1,0 +1,19 @@
+The `internal ILayoutElementForFloatingWindow` interface defines 4 coordinates and an IsMaximized property to model the properties of layout elements that can have a 2-D position, 2-D size, amd may be maximized on the current screen.
+
+This interface is directly or indirectly implemented by:
+- [[LayoutAnchorable]]
+- [[LayoutAnchorablePane]]
+- [[LayoutAnchorablePaneGroup]]
+- [[LayoutContent]]
+- [[LayoutDocumentPane]]
+- [[LayoutDocumentPaneGroup]]
+- [[LayoutPanel]]
+- [[LayoutPositionableGroup<T>]]
+
+## Properties
+
+- `double` FloatingWidth  { get; set; }
+- `double` FloatingHeight { get; set; }
+- `double` FloatingLeft   { get; set; }
+- `double` FloatingTop    { get; set; }
+- `bool` IsMaximized      { get; set; }
