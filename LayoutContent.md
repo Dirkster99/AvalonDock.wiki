@@ -1,6 +1,12 @@
-- Derives from [[LayoutElement]]
+- [LayoutContent (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs) : [[LayoutElement]]
 - [Class Diagram](LayoutElement-Class-Diagram)
 - Base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
+
+### Interfaces
+- [[ILayoutElementForFloatingWindow]]
+- [[ILayoutPreviousContainer]]
+- [IComparable<LayoutContent>](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable-1)
+- [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
 
 ### Property IsActive
 
