@@ -42,6 +42,7 @@
 - [[LayoutRoot]]
 
 # Interfaces
+- [[ILayoutElementForFloatingWindow]]
 - [ILayoutItem](ILayoutItem-(Interfaces))
 - [IDropTarget](IDropTarget)
 - [IOverlayWindow](IOverlayWindow)
