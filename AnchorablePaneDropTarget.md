@@ -1,12 +1,16 @@
 - [AnchorablePaneDropTarget (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneDropTarget.cs) : [DropTarget&lt;LayoutAnchorablePaneControl&gt;](DropTarget<T>)
 
+The AnchorablePaneDropTarget class models a drop target on which a ([[LayoutAnchorableFloatingWindow]] can be dropped. Instances of this class are emitted by the [[OverlayWindow]].IEnumerable<IDropTarget> IOverlayWindow.GetTargets() method.
+
 # Methods
 ## Public Methods
 ```C#
-override Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindowModel)
+override Geometry GetPreviewPath(OverlayWindow overlayWindow,
+                                 LayoutFloatingWindow floatingWindowModel)
 ```
 
 ## Protected Methods
 ```C#
 override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
 ```
+The drop method is executed when a [[LayoutAnchorableFloatingWindow]] is drop on a class that is derived from 
