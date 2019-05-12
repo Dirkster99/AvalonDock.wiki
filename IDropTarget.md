@@ -24,7 +24,7 @@ bool HitTest( Point dragPoint );`
 ```C#
 void Drop( LayoutFloatingWindow floatingWindow );`
 ```
-Is invoked via [[DragService]] when a dragged `floatingWindow` ([[LayoutDocumentFloatingWindow]] or [[LayoutAnchorableFloatingWindow]] is dropped into a docking position on another element.
+Is invoked via [[DragService]] when a dragged `floatingWindow` ([[LayoutDocumentFloatingWindow]] or [[LayoutAnchorableFloatingWindow]]) is dropped into a docking position on another element.
 
 ## DragEnter
 ```C#
