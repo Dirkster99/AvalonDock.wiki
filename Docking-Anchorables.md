@@ -2,6 +2,10 @@ This page contains a sequence of Layoutanchorable (tool window) drag \& drop tes
 (ranging from simple to complex) and their XML Layouts to better understand the relationships
 between: [[LayoutAnchorablePaneGroup]], [[LayoutAnchorablePane]], and [[LayoutAnchorable]].
 
+The test cases below should be tested in 2 variations when testing for **Maximized Window on 2nd Screen**:
+1) Dragging the first window into 2nd screen and maximizing it (drag all other windows into the 1st Window)
+2) Dragging the first window out of main window, drag all other windows into the 1st Window, and then drag the floating window to 2nd screen and maximize it
+
 The pre-requisite for each test is an application configured like this
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png)
 
