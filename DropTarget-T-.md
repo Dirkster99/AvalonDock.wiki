@@ -2,7 +2,7 @@
 - [DropTarget&lt;T&gt; (Class Diagram)](Drop-Target-Class-Diagram)
 
 The `abstract` DropTarget&lt;T&gt; base class is implemented by:
-- AnchorablePaneDropTarget
+- [[AnchorablePaneDropTarget]]
 - DockingManagerDropTarget
 - DocumentPaneDropAsAnchorableTarget
 - DocumentPaneDropTarget
