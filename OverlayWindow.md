@@ -93,3 +93,9 @@ Is displayed as center cross (see red buttons in screenshot) when documents are 
 Is displayed as center cross (see red buttons in screenshot) when ToolWindows are dragged over the document container.
 
 ![PART_DocumentPaneFullDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DocumentPaneFullDropTargets.png)
+
+# Methods
+## Public Methods
+
+### DragDrop
+void IOverlayWindow.DragDrop( IDropTarget target )
