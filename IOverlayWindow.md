@@ -10,4 +10,4 @@ The [IOverlayWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source
 IEnumerable<IDropTarget> IOverlayWindow.GetTargets()
 ```
 
-Gets all target areas in which a given floating element can be dropped into this window. The emitted information is used to draw the preview elements to show each drop target and realize the drop itself when the drag operation ends at a given drop target.
+Gets all [[IDropTarget]] areas in which a given floating element can be dropped into this window. The emitted information is used to draw the preview elements to show each drop target and realize the drop itself when the drag operation ends at a given drop target.
