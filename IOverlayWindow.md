@@ -2,3 +2,12 @@
 * [IOverlayWindow (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/IOverlayWindow.cs)
 
 The [IOverlayWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/IOverlayWindow.cs) interface is implemented by the [OverlayWindow (UI)](OverlayWindow) control to show docking buttons when the user drags documents or tool windows to a new docking location.
+
+# Methods
+## Public Methods
+### GetTargets
+```C#
+IEnumerable<IDropTarget> IOverlayWindow.GetTargets()
+```
+
+Gets all target areas in which a given floating element can be dropped into this window. The emitted information is used to draw the preview elements to show each drop target and realize the drop itself when the drag operation ends at a given drop target.
