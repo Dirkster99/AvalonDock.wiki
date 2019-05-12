@@ -3,6 +3,8 @@
 
 `internal interface IDropTarget`
 
+Is implemented by: [DropTarget&lt;T&gt;](DropTarget<T>)
+
 # Properties
 ## Type
 ```C#
