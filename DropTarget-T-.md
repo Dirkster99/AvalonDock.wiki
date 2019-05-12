@@ -31,7 +31,7 @@ void Drop( LayoutFloatingWindow floatingWindow );`
 ```
 Is invoked via [[DragService]] when a dragged `floatingWindow` ([[LayoutDocumentFloatingWindow]] or [[LayoutAnchorableFloatingWindow]]) is dropped into a docking position on another element.
 
-The method invokes either `overrideable` Drop method of this abstract class:
+The method invokes either `overrideable` Drop method of this abstract class (eg: [AnchorablePaneDropTarget.Drop()](AnchorablePaneDropTarget#Drop)):
 - Drop([[LayoutAnchorableFloatingWindow]] fwAsAnchorable)
 - Drop([[LayoutDocumentFloatingWindow]] fwAsDocument)
 
