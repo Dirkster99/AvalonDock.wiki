@@ -13,11 +13,15 @@ Is implemented by:
 ## Public Methods
 
 ### GetPreviewPath
-public override System.Windows.Media.Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindowModel)
+```C#
+public override [Geometry](https://docs.microsoft.com/de-de/dotnet/api/system.windows.media.geometry) GetPreviewPath(
+OverlayWindow overlayWindow,
+LayoutFloatingWindow floatingWindowModel)
+```
 
 ## Protected Methods
 ### Drop(LayoutDocumentFloatingWindow)
-protected override void Drop( LayoutDocumentFloatingWindow floatingWindow )
+`protected override void Drop( LayoutDocumentFloatingWindow floatingWindow )`
 
 ### Drop(LayoutAnchorableFloatingWindow)
-protected override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
+`protected override void Drop( LayoutAnchorableFloatingWindow floatingWindow )`
