@@ -4,19 +4,33 @@
 `internal interface IDropTarget`
 
 # Properties
+## Type
+```C#
+DropTargetType Type { get; }
+```
 
 # Methods
 ## GetPreviewPath
-`Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindow );`
+```C#
+Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindow );`
+```
 
 ## HitTest
-`bool HitTest( Point dragPoint );`
+```C#
+bool HitTest( Point dragPoint );`
+```
 
 ## Drop
-`void Drop( LayoutFloatingWindow floatingWindow );`
+```C#
+void Drop( LayoutFloatingWindow floatingWindow );`
+```
 
 ## DragEnter
-`void DragEnter();`
+```C#
+void DragEnter();`
+```
 
 ## DragLeave
-`void DragLeave();`
+```C#
+void DragLeave();`
+```
