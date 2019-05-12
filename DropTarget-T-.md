@@ -1,3 +1,35 @@
 - [DropTarget&lt;T&gt; (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DropTarget.cs) : [[IDropTarget]]
 - [DropTarget&lt;T&gt; (Class Diagram)](Drop-Target-Class-Diagram)
 
+# Properties
+## Type
+```C#
+DropTargetType Type { get; }
+```
+
+# Methods
+## GetPreviewPath
+```C#
+Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindow );
+```
+
+## HitTest
+```C#
+bool HitTest( Point dragPoint );`
+```
+
+## Drop
+```C#
+void Drop( LayoutFloatingWindow floatingWindow );`
+```
+Is invoked via [[DragService]] when a dragged `floatingWindow` ([[LayoutDocumentFloatingWindow]] or [[LayoutAnchorableFloatingWindow]]) is dropped into a docking position on another element.
+
+## DragEnter
+```C#
+void DragEnter();`
+```
+
+## DragLeave
+```C#
+void DragLeave();`
+```
