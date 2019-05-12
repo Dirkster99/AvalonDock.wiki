@@ -7,6 +7,7 @@
 - [Docking Anchorables](Docking-Anchorables)
 
 # Controls
+- [[AnchorablePaneDropTarget]]
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [DropTarget&lt;T&gt;](DropTarget<T>)
