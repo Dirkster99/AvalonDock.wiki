@@ -42,7 +42,10 @@ if( _currentDropTarget != null )
 }
 ```
 
-The call to [OverlayWindow.DragDrop( _currentDropTarget )](OverlayWindow#DragDrop) is relayed to the Drop(...) method of the `IDropTarget` interface using the model of the `_floatingWindow` of the OverlayWindow as parameter.
+The call to [OverlayWindow.DragDrop( _currentDropTarget )](OverlayWindow#DragDrop) is relayed to the:
+- DropTarget<T>.Drop(...) method (via the `IDropTarget` interface)
+
+using the model of the `LayoutFloatingWindowControl _floatingWindow` of the OverlayWindow as parameter.
 
 ## Internal Methods
 
