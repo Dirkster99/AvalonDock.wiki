@@ -2,6 +2,7 @@
 
 The AnchorablePaneDropTarget class models a drop target on which a ([[LayoutAnchorableFloatingWindow]] can be dropped. Instances of this class are emitted by the:
 - [[OverlayWindow]].IEnumerable&lt;IDropTarget&gt; IOverlayWindow.GetTargets()
+
 method.
 
 # Methods
@@ -15,4 +16,4 @@ override Geometry GetPreviewPath(OverlayWindow overlayWindow,
 ```C#
 override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
 ```
-The drop method is executed when a [[LayoutAnchorableFloatingWindow]] is drop on a class that is derived from 
+The drop method is executed when a [[LayoutAnchorableFloatingWindow]] is dropped on an instance that represents this drop area. The execution is realized via derived class/method in [DropTarget&lt;T&gt;.Drop()](DropTarget<T>#Drop).
