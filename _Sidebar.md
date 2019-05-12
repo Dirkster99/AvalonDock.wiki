@@ -6,9 +6,10 @@
 - [[Localization]]
 - [Docking Anchorables](Docking-Anchorables)
 
-# Visuals
+# Controls
 - [DockingManager](DockingManager)
 - [DragService](DragService)
+- [DropTarget&lt;T&gt;](DropTarget<T>)
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
