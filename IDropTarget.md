@@ -12,7 +12,7 @@ DropTargetType Type { get; }
 # Methods
 ## GetPreviewPath
 ```C#
-Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindow );`
+Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindow );
 ```
 
 ## HitTest
