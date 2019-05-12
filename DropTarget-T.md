@@ -14,7 +14,8 @@ Is implemented by:
 
 ### GetPreviewPath
 ```C#
-public override Geometry GetPreviewPath(OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindowModel)
+public override Geometry GetPreviewPath(OverlayWindow overlayWindow,
+                                        LayoutFloatingWindow floatingWindowModel)
 ```
 
 ## Protected Methods
