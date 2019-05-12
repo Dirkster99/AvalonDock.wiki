@@ -6,13 +6,15 @@ The AnchorablePaneDropTarget class models a drop target on which a ([[LayoutAnch
 method.
 
 # Methods
-## Public Methods
+### Public Methods
+GetPreviewPath
 ```C#
 override Geometry GetPreviewPath(OverlayWindow overlayWindow,
                                  LayoutFloatingWindow floatingWindowModel)
 ```
 
 ## Protected Methods
+### Drop
 ```C#
 override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
 ```
