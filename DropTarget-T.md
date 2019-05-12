@@ -14,14 +14,16 @@ Is implemented by:
 
 ### GetPreviewPath
 ```C#
-public override [Geometry](https://docs.microsoft.com/de-de/dotnet/api/system.windows.media.geometry) GetPreviewPath(
-OverlayWindow overlayWindow,
-LayoutFloatingWindow floatingWindowModel)
+public override Geometry GetPreviewPath(OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindowModel)
 ```
 
 ## Protected Methods
 ### Drop(LayoutDocumentFloatingWindow)
-`protected override void Drop( LayoutDocumentFloatingWindow floatingWindow )`
+```C#
+protected override void Drop( LayoutDocumentFloatingWindow floatingWindow )`
+```
 
 ### Drop(LayoutAnchorableFloatingWindow)
-`protected override void Drop( LayoutAnchorableFloatingWindow floatingWindow )`
+```C#
+protected override void Drop( LayoutAnchorableFloatingWindow floatingWindow )`
+```
