@@ -22,6 +22,8 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
 ### Update Mouse Position
 `public void UpdateMouseLocation( Point dragPosition )`
 
+**TBD**
+
 ### Drop
 `public void Drop( Point dropLocation, out bool dropHandled )`
 
@@ -31,3 +33,5 @@ The Drop method is executed when a [[LayoutAnchorable]] or [[LayoutDocument]] is
 
 ### Abort
 `internal void Abort()`
+
+**TBD**
