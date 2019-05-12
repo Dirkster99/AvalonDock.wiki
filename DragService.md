@@ -29,6 +29,18 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
 
 The Drop method is executed when a [[LayoutAnchorable]] or [[LayoutDocument]] is dragged out of its current position and dropped into a new docking position.
 
+This code in the Drop() method checks whether there is a new docking position and handles the drop:
+```C#
+if( _currentDropTarget != null )
+{
+  _currentWindow.DragDrop( _currentDropTarget );
+  root.CollectGarbage();
+  dropHandled = true;
+}
+```
+
+[[OverlayWindow]]
+
 ## Internal Methods
 
 ### Abort
