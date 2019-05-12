@@ -16,9 +16,18 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
   - [IOverlayWindowHost](IOverlayWindowHost)
   - [IOverlayWindow](IOverlayWindow)
 
+# Methods
 ## Public Methods
+
+### Update Mouse Position
+`public void UpdateMouseLocation( Point dragPosition )`
 
 ### Drop
 `public void Drop( Point dropLocation, out bool dropHandled )`
 
 The Drop method is executed when a [[LayoutAnchorable]] or [[LayoutDocument]] is dragged out of its current position and dropped into a new docking position.
+
+## Internal Methods
+
+### Abort
+`internal void Abort()`
