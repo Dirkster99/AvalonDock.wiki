@@ -31,6 +31,9 @@ The Drop method is executed when a [[LayoutAnchorable]] or [[LayoutDocument]] is
 
 This code in the Drop() method checks whether there is a new docking position and handles the drop:
 ```C#
+private IDropTarget _currentDropTarget;
+
+...
 if( _currentDropTarget != null )
 {
   _currentWindow.DragDrop( _currentDropTarget );
@@ -39,7 +42,7 @@ if( _currentDropTarget != null )
 }
 ```
 
-[[OverlayWindow]]
+The call to [OverlayWindow.DragDrop( _currentDropTarget )](OverlayWindow#DragDrop) is relayed to the Drop(...) method of the `IDropTarget` interface using the model of the `_floatingWindow` of the OverlayWindow as parameter.
 
 ## Internal Methods
 
