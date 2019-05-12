@@ -8,4 +8,16 @@ Is implemented by:
 - DocumentPaneDropTarget
 - DocumentPaneGroupDropTarget
 
+# Methods
 
+## Public Methods
+
+### GetPreviewPath
+public override System.Windows.Media.Geometry GetPreviewPath( OverlayWindow overlayWindow, LayoutFloatingWindow floatingWindowModel)
+
+## Protected Methods
+### Drop(LayoutDocumentFloatingWindow)
+protected override void Drop( LayoutDocumentFloatingWindow floatingWindow )
+
+### Drop(LayoutAnchorableFloatingWindow)
+protected override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
