@@ -1,4 +1,4 @@
-The `public interface ILayoutRoot` can be used to query and manipulate the child layout elements directly under the layout root.
+The `public interface ILayoutRoot` can be used to query and manipulate the child layout elements directly under the layout root. The interface is implemented by the [[LayoutRoot]].
 
 ## Properties
 
