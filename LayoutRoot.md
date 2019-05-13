@@ -1,10 +1,4 @@
- [LayoutRoot (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutRoot.cs)
-
-Derives from:
-- [[LayoutElement]]
-
-Implements:
-- [[ILayoutContainer]], [[ILayoutRoot]], [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
+ [LayoutRoot (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutRoot.cs):[[LayoutElement]],[[ILayoutContainer]], [[ILayoutRoot]], [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
 
 Represents the root of the layout model.
 
