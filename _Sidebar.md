@@ -49,7 +49,6 @@
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
 - [[ILayoutElementWithVisibility]]
-- [ILayoutItem](ILayoutItem-(Interfaces))
 - [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
 - [[ILayoutRoot]]
@@ -63,6 +62,7 @@
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
 - [LayoutItem](LayoutItem)
+- [ILayoutItem](ILayoutItem-(Interfaces))
 - [OverlayArea](OverlayArea-Class-Diagram)
 - [Window](Window-Class-Diagram)
 
