@@ -1,10 +1,11 @@
 - [LayoutFloatingWindow (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutFloatingWindow.cs) : [[LayoutElement]], [[ILayoutContainer]], [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
 
-Represents a floating window containing one or more documents in the layout model.
-
 | Model                           | Control                               |
 | :---                            | :---                                  |
 | LayoutDocumentFloatingWindow    | [[LayoutDocumentFloatingWindowControl]]   |
+
+Represents a floating window containing one or more documents in the layout model.
+See also [[LayoutAnchorableFloatingWindow]]
 
 ### Properties
 | Property | Description |
