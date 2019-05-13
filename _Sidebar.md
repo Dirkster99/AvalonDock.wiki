@@ -61,8 +61,8 @@
 - [DropTarget](Drop-Target-Class-Diagram)
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
-- [LayoutItem](LayoutItem)
-- [ILayoutItem](ILayoutItem-(Interfaces))
+- [LayoutItem (Class Design)](LayoutItem)
+- [ILayoutItem (Interface Design)](ILayoutItem-(Interfaces))
 - [OverlayArea](OverlayArea-Class-Diagram)
 - [Window](Window-Class-Diagram)
 
