@@ -11,7 +11,7 @@ The ILayoutDocumentPane is implemented by from:
 - [[LayoutDocumentPaneGroupControl]]
 
 The public ILayoutDocumentPane interface can be used to:
-- manipulate/browse the ``IEnumerable&lt;ILayoutElement&gt; Children`` collection of the layout object that implements this interface (via [[ILayoutPane]]) as well as
+- manipulate/browse the ``IEnumerable<ILayoutElement> Children`` collection of the layout object that implements this interface (via [[ILayoutPane]]) as well as
 - determine whether the layout element is currently visible or not (via [[ILayoutPanelElement]])
 
 This interface implements no properties or methods of its own.
