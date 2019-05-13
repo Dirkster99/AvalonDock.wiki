@@ -5,6 +5,12 @@
 | :---                            | :---                                      |
 | LayoutFloatingWindow            | [[LayoutFloatingWindowControl]]           |
 
+# Properties
+| Property | Description |
+| :---     | :---                                                                                 |
+| Parent   | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
+| Root     | Gets or sets the root of the element. (Inherited from [[LayoutElement]])             |
+
 # Events
 
 | Event            | Description                                                                   |
