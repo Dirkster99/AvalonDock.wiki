@@ -40,6 +40,7 @@
 - [[LayoutDocumentPane]]
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutElement]]
+- [[LayoutGroupBase]]
 - [[LayoutPanel]]
 - [[LayoutRoot]]
 
