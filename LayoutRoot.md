@@ -20,8 +20,8 @@ Represents the root of the layout model.
 | Hidden | Gets the hidden anchorables in the layout. |
 | LastFocusedDocument | Gets the last focused content. |
 | Manager | Gets the DockingManager that arranges the panes it contains and handles autohide anchorables and floating windows. |
-| Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]] |
-| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]] |
+| Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
+| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
 | RootPanel | Gets or sets the root layout panel. |
 
 ### Events
