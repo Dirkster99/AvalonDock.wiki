@@ -45,12 +45,18 @@
 
 # Interfaces
 - [IDropTarget](IDropTarget)
+- [[ILayoutAnchorablePane]]
 - [[ILayoutContainer]]
+- [[ILayoutDocumentPane]]
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
 - [[ILayoutElementWithVisibility]]
+- [[ILayoutGroup]]
+- [[ILayoutPane]]
+- [[ILayoutPanelElement]]
 - [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
+- [[ILayoutOrientableGroup]]
 - [[ILayoutRoot]]
 - [IOverlayWindow](IOverlayWindow)
 - [IOverlayWindowArea](IOverlayWindowArea)
