@@ -10,6 +10,8 @@ contain one or more [[LayoutAnchorable]]s in the layout model.
 
 A `LayoutAnchorableFloatingWindow` is usually displayed with a [[LayoutAnchorableFloatingWindowControl]] that can contain several anchorables (tool windows) in its content hosting area.
 
+See also : [[LayoutDocumentFloatingWindow]]
+
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/07_TestCase.png" width="600" />
 
 ### Properties
