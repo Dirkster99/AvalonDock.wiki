@@ -5,8 +5,9 @@ Represents an element in the layout model that can contain and organize multiple
 See also [[LayoutDocumentPaneGroupControl]].
 
 ### Properties
+# Properties
 | Property | Description |
-| --- | --- |
+| :---     | :---                                                                                 |
 | Children | Gets the child elements. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutDocumentPane>) |
 | ChildrenCount | Gets the number of child elements. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutDocumentPane>) |
 | DockHeight | Gets or sets the initial height of the dock. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutDocumentPane>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
@@ -20,16 +21,16 @@ See also [[LayoutDocumentPaneGroupControl]].
 | IsMaximized | Gets whether the element is maximized. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutDocumentPane>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
 | IsVisible | Gets whether the layout group is visible. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutDocumentPane>) |
 | Orientation | Gets or sets the orientation of the pane group. |
-| Parent | Gets or sets the parent container of the element. (Inherited from AvalonDock.Layout.LayoutElement) |
-| Root | Gets or sets the root of the element. (Inherited from AvalonDock.Layout.LayoutElement) |
+| Parent   | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
+| Root     | Gets or sets the root of the element. (Inherited from [[LayoutElement]])             |
 
 ### Events
-| Event | Description |
-| --- | --- |
+| Event            | Description                                                                   |
+| :---             | :---                                                                          |
 | ChildrenCollectionChanged | Raised when the child collection changes. (Inherited from AvalonDock.Layout.LayoutGroupBase) |
 | ChildrenTreeChanged | Raised when the children tree changes. (Inherited from AvalonDock.Layout.LayoutGroupBase) |
-| PropertyChanged | Raised when a property has changed. (Inherited from AvalonDock.Layout.LayoutElement) |
-| PropertyChanging | Raised when a property is about to change. (Inherited from AvalonDock.Layout.LayoutElement) |
+| PropertyChanged  | Raised when a property has changed. (Inherited from [[LayoutElement]])        |
+| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 
 ### Methods
 | Method | Description |
