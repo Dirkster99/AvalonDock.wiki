@@ -1,4 +1,4 @@
-- [LayoutGroupBase (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroupBase.cs) : LayoutElement
+- [LayoutGroupBase (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroupBase.cs) : [[LayoutElement]]
 
 # Properties
 | Property | Description |
