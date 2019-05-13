@@ -27,8 +27,8 @@ See also [[LayoutDocumentPaneGroupControl]].
 ### Events
 | Event            | Description                                                                   |
 | :---             | :---                                                                          |
-| ChildrenCollectionChanged | Raised when the child collection changes. (Inherited from AvalonDock.Layout.LayoutGroupBase) |
-| ChildrenTreeChanged | Raised when the children tree changes. (Inherited from AvalonDock.Layout.LayoutGroupBase) |
+| ChildrenCollectionChanged | Raised when the child collection changes. (Inherited from [[LayoutGroupBase]]) |
+| ChildrenTreeChanged | Raised when the children tree changes. (Inherited from [[LayoutGroupBase]] |
 | PropertyChanged  | Raised when a property has changed. (Inherited from [[LayoutElement]])        |
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 
