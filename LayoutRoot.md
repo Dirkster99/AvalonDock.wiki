@@ -20,8 +20,8 @@ Represents the root of the layout model.
 | Hidden | Gets the hidden anchorables in the layout. |
 | LastFocusedDocument | Gets the last focused content. |
 | Manager | Gets the DockingManager that arranges the panes it contains and handles autohide anchorables and floating windows. |
-| Parent | Gets or sets the parent container of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
-| Root | Gets or sets the root of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
+| Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]] |
+| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]] |
 | RootPanel | Gets or sets the root layout panel. |
 
 ### Events
@@ -29,8 +29,8 @@ Represents the root of the layout model.
 | --- | --- |
 | ElementAdded | Raised when an element is added to the layout. |
 | ElementRemoved | Raised when an element is removed from the layout. |
-| PropertyChanged | Raised when a property has changed. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
-| PropertyChanging | Raised when a property is about to change. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
+| PropertyChanged | Raised when a property has changed. (Inherited from [[LayoutElement]]) |
+| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 | Updated | Raised when the layout is updated. |
 
 ### Methods
