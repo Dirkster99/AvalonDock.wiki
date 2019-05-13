@@ -5,6 +5,7 @@
 | LayoutDocumentFloatingWindow    | [[LayoutDocumentFloatingWindowControl]]   |
 
 Represents a floating window containing one or more documents in the layout model.
+
 See also [[LayoutAnchorableFloatingWindow]]
 
 ### Properties
