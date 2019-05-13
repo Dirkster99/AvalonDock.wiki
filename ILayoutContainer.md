@@ -1,5 +1,5 @@
-- [ILayoutContainer (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutContainer.cs) : [[ILayoutElement]]
-- [ILayoutContainer (Interface Design)](ILayoutItem-(Interfaces))
+- [ILayoutContainer (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutContainer.cs) : [[ILayoutElement]]
+- [ILayoutContainer (Design)](ILayoutItem-(Interfaces))
 
 The `public interface ILayoutContainer` is derived from the [[ILayoutElement]] interface and can be used to:
 
