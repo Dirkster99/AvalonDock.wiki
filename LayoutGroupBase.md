@@ -1,4 +1,4 @@
-- [LayoutGroupBase (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroupBase.cs)
+- [LayoutGroupBase (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroupBase.cs) : LayoutElement
 
 # Properties
 | Property | Description |
@@ -8,7 +8,9 @@
 
 # Events
 
-| Event            | Description                                                                   |
-| :---             | :---                                                                          |
-| PropertyChanged  | Raised when a property has changed. (Inherited from [[LayoutElement]])        |
-| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
+| Event                     | Description                                                                   |
+| :---                      | :---                                                                          |
+| PropertyChanged           | Raised when a property has changed. (Inherited from [[LayoutElement]])        |
+| PropertyChanging          | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
+| ChildrenCollectionChanged | Raised when an object in the Children collectionhas been changed.             |
+| ChildrenTreeChanged       |                                                                               |
