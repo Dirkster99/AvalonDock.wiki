@@ -42,6 +42,7 @@
 - [[LayoutElement]]
 - [[LayoutGroupBase]]
 - [[LayoutPanel]]
+- [[LayoutPositionableGroup]]
 - [[LayoutRoot]]
 
 # Interfaces
