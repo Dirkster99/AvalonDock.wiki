@@ -11,6 +11,7 @@
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [DropTarget&lt;T&gt;](DropTarget<T>)
+- [[LayoutAnchorableControl]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
