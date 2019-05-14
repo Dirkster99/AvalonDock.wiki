@@ -22,6 +22,9 @@
 - [[LayoutDocumentPaneGroupControl]]
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
+- [[LayoutItem]]
+- [[LayoutAnchorableItem]]
+- [[LayoutDocumentItem]]
 - [[LayoutPanelControl]]
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
