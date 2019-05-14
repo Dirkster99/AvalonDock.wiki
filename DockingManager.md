@@ -121,6 +121,8 @@ and [Events](#Events) and [Methods](#Methods)
 
 #### StartDraggingFloatingWindowForContent
 
+Executes when the user starts to drag a Document or LayoutAnchorable by dragging its title.
+
 internal void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2172)( LayoutContent contentModel, bool startDrag = true )
 
 Called by:
@@ -146,6 +148,8 @@ Called by:
     - [[LayoutContent]] is the base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
 
 #### StartDraggingFloatingWindowForPane
+
+Executes when the user starts to drag a LayoutAnchorable by dragging its pane. The pane is not the same as the title since a layoutanchorable can have a horizontal bar on top (the pane) and a TabItem (Title) at the bottom, and both elements are dragable.
 
 internal void [StartDraggingFloatingWindowForPane](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2186)( LayoutAnchorablePane paneModel )
 
