@@ -117,3 +117,38 @@ and [Events](#Events) and [Methods](#Methods)
   - This method is invoked to create the actual visible UI element from a given layout model. It is invoked when:
 1) New UI items are created and layed out or
 2) Layout is deserialized, and the previous UI items are restored to the screen (using the model whos information was serialized to XML).
+
+
+#### StartDraggingFloatingWindowForContent
+
+internal void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2172)( LayoutContent contentModel, bool startDrag = true )
+
+Called by:
+
+**Document**
+- Controls.[LayoutDocumentTabItem](LayoutDocumentTabItem#OnMouseMove)
+  - protected override void [OnMouseMove](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentTabItem.cs#L157)(System.Windows.Input.MouseEventArgs e)
+    - private void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentTabItem.cs#L255)()
+
+- Controls.DocumentPaneTabPanel
+  - **Commented out in line 108**
+    - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DocumentPaneTabPanel.cs#L108)( System.Windows.Input.MouseEventArgs e )
+
+**Anchorable**
+- Controls.[AnchorablePaneTitle](AnchorablePaneTitle#OnMouseLeave)
+  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTitle.cs#L169)( System.Windows.Input.MouseEventArgs e )
+
+- Controls.AnchorablePaneTabPanel
+  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTabPanel.cs#L95)( System.Windows.Input.MouseEventArgs e)
+
+- Layout.[[LayoutContent]]
+  - public void [Float](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs#L747)()
+    - [[LayoutContent]] is the base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
+
+#### StartDraggingFloatingWindowForPane
+
+internal void [StartDraggingFloatingWindowForPane](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2186)( LayoutAnchorablePane paneModel )
+
+Called by:
+- Controls.[AnchorablePaneTitle](AnchorablePaneTitle#OnMouseLeave)
+   - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTitle.cs#L156)( System.Windows.Input.MouseEventArgs e )
