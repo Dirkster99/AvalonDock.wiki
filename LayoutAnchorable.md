@@ -1,6 +1,9 @@
-- Derives from [Xceed.Wpf.AvalonDock.Layout.LayoutContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs)
-- [LayoutAnchorable (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorable.cs)
-- [LayoutAnchorable (Class Diagram)](LayoutElement-Class-Diagram)
+- [LayoutAnchorable (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorable.cs) : [LayoutContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs)
+- [LayoutAnchorable (Diagram)](LayoutElement-Class-Diagram)
+
+| Model                               | Control                             |
+| :---                                | :---                                |
+| LayoutAnchorable                    | [[LayoutAnchorableControl]]         |
 
 Represents an anchorable object in the layout model.
 
