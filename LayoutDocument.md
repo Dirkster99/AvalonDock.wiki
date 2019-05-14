@@ -1,5 +1,4 @@
-- Derives from [[LayoutContent]]
-- [LayoutDocument (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocument.cs) : [AvalonDock.Layout.LayoutContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs)
+- [LayoutDocument (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocument.cs) : [[LayoutContent]]
 - [LayoutDocument (Class Diagram)](LayoutElement-Class-Diagram)
 
 A **LayoutDocument** (document) can be docked in a restricted but flexible manner inside one collection called DocumentsPane. This is usally the kind of content that should be used to display document like content (text, graphics etc).
