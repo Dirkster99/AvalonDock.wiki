@@ -15,6 +15,7 @@
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
 - [[LayoutAnchorablePaneGroupControl]]
+- [[AnchorablePaneTitle]]
 - [[LayoutAnchorSideControl]]
 - [[LayoutDocumentControl]]
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
