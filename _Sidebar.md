@@ -21,6 +21,7 @@
 - [LayoutDocumentFloatingWindowControl](LayoutDocumentFloatingWindowControl)
 - [[LayoutDocumentPaneControl]]     
 - [[LayoutDocumentPaneGroupControl]]
+- [[LayoutDocumentTabItem]]
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 - [LayoutGridControls](LayoutGridControls)
 - [[LayoutItem]]
