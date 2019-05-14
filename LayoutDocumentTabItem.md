@@ -6,7 +6,7 @@ This control defines the Tab area of a [[LayoutDocumentControl]]. It is used to 
 with configurabe close button (and other elements) to let users interact via click or drag & drop with the [[LayoutDocument]].
 
 This control is used via Style Defintion in other controls:
-- [[LayoutDocumentPaneControl]].ItemTemplate (Style)[https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L199]
+- [[LayoutDocumentPaneControl]].ItemTemplate [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L199)
 
 See also [[AnchorablePaneTitle]]
 
