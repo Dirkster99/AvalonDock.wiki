@@ -31,9 +31,9 @@ Represents a document in the layout model.
 | IsSelected | Gets or sets whether a content element is selected. (Inherited from AvalonDock.Layout.LayoutContent) |
 | IsVisible | Gets or sets whether the document is visible. |
 | LastActivationTimeStamp | Gets or sets the date and time of the last activation of the content. (Inherited from AvalonDock.Layout.LayoutContent) |
-| Parent | Gets or sets the parent container of the element. (Inherited from AvalonDock.Layout.LayoutElement) |
+| Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
 | PreviousContainerIndex | Gets or sets the index of the previous container. (Inherited from AvalonDock.Layout.LayoutContent) |
-| Root | Gets or sets the root of the element. (Inherited from AvalonDock.Layout.LayoutElement) |
+| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
 | Title | Gets or sets the title of the content. (Inherited from AvalonDock.Layout.LayoutContent) |
 | ToolTip | Gets or sets the tooltip of the content. (Inherited from AvalonDock.Layout.LayoutContent) |
 
@@ -44,8 +44,8 @@ Represents a document in the layout model.
 | Closing | Raised when the content is about to be closed (i.e. removed definitively from the layout). (Inherited from AvalonDock.Layout.LayoutContent) |
 | IsActiveChanged | Raised when the IsActive property has changed. (Inherited from AvalonDock.Layout.LayoutContent) |
 | IsSelectedChanged | Raised when the IsSelected property has changed. (Inherited from AvalonDock.Layout.LayoutContent) |
-| PropertyChanged | Raised when a property has changed. (Inherited from AvalonDock.Layout.LayoutElement) |
-| PropertyChanging | Raised when a property is about to change. (Inherited from AvalonDock.Layout.LayoutElement) |
+| PropertyChanged | Raised when a property has changed. (Inherited from [[LayoutElement]]) |
+| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 
 ### Methods
 | Method | Description |
