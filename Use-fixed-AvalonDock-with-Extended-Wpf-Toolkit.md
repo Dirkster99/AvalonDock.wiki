@@ -1,7 +1,7 @@
 Users of this library have reported that tey would like to use the libraries at **dirkster99/AvalonDock** together with the original [Extended WPF Toolkit](https://github.com/xceedsoftware/wpftoolkit) but were not able to do it because of collisions in the names of the binaries and versions. This page lists a sequence of steps that you can use to resolve this issue and use both, the libraries in this repository together with the original toolkit.
 
-So, you:
-1. download the files and unzip the sources,
+Follow this sequence of steps:
+1. Download the files and unzip the sources,
 2. Delete the sub-folders with the AvalonDock sources
 3. Open the solution in VS - you should see this:
 ![screenshot0](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/01_Step.png)
@@ -28,4 +28,3 @@ Here, you should see all the binaries that you want in your nuget - how you [cre
 - that means you can publish another updated toolkit nuget without using your local computer 
 
 - I can help you setting this up with [AppVeyor](https://www.appveyor.com/docs/nuget/) provided you have created a GitHub Project with the above sources
-
