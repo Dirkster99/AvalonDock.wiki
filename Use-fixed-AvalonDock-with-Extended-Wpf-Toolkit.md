@@ -4,16 +4,16 @@ So, you:
 1. download the files and unzip the sources,
 2. Delete the sub-folders with the AvalonDock sources
 3. Open the solution in VS - you should see this:
-![screenshot0](https://user-images.githubusercontent.com/2129700/58043179-cf702c00-7b3c-11e9-8519-f0c2bcd2f118.png)
+![screenshot0](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/01_Step.png)
 
 4. Now, select the AvalonDock projects and delete them as well:
-![screenshot1](https://user-images.githubusercontent.com/2129700/58043222-e7e04680-7b3c-11e9-9391-8c9446bcd95c.png)
+![screenshot1](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/02_Step.png)
 
 5. Now, right click th solution and select **Manage Nuget packages for solution...** to add each of the AvalonDock packages you just removed:
-![screenshot2](https://user-images.githubusercontent.com/2129700/58043331-2b3ab500-7b3d-11e9-845e-8de5d0e5c8bb.png)
-![screenshot3](https://user-images.githubusercontent.com/2129700/58043338-2fff6900-7b3d-11e9-8d41-04337e378023.png)
-![screenshot4](https://user-images.githubusercontent.com/2129700/58043349-37bf0d80-7b3d-11e9-9bcf-43463729a909.png)
-![screenshot5](https://user-images.githubusercontent.com/2129700/58043357-3ee61b80-7b3d-11e9-9004-4330927d5218.png)
+![screenshot2](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/03_Step.png)
+![screenshot3](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/04_Step.png)
+![screenshot4](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/05_Step.png)
+![screenshot5](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/toolkit/06_Step.png)
 
 You should now be able to compile and checkout the application within the LiveExplorer (which you do not need for the NuGet publishing but its up to you if you leave it or not).
 
