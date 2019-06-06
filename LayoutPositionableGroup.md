@@ -3,7 +3,6 @@
 
 - [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
 
-
 # Properties
 | Property | Description |
 | :---     | :---                                                                                 |
