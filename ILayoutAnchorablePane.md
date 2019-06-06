@@ -5,7 +5,7 @@ The **public** interface ILayoutAnchorablePane is derived from:
 - [[ILayoutPanelElement]]
 - [[ILayoutPane]]
 
-The ILayoutAnchorablePane is implemented by from:
+The ILayoutAnchorablePane is implemented by:
 - [[LayoutAnchorablePane]]
 - [[LayoutAnchorablePaneGroup]]
 - [[LayoutAnchorablePaneGroupControl]]
