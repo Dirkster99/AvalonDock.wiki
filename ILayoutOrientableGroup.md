@@ -11,6 +11,6 @@ The ILayoutOrientableGroup interface also offers a property to determine the [Or
 # Properties
 
 ## Orientation
-```C#
+```c#
 Orientation Orientation { get; set; }
 ```
