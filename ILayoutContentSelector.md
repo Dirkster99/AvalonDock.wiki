@@ -3,8 +3,8 @@
 # Properties
 - int SelectedContentIndex { get; set; }
 
-- LayoutContent SelectedContent { get; }
+- [[LayoutContent]] SelectedContent { get; }
 
 # Methods
 
-- int IndexOf( LayoutContent content );
+- int IndexOf( [[LayoutContent]] content );
