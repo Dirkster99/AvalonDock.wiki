@@ -2,6 +2,15 @@
 
 Represents the root of the layout model (see Layout property in the [DockingManager](DockingManager#Layout-Properties))
 
+### Events
+| Event | Description |
+| --- | --- |
+| ElementAdded | Raised when an element is added to the layout. |
+| ElementRemoved | Raised when an element is removed from the layout. |
+| PropertyChanged | Raised when a property has changed. (Inherited from [[LayoutElement]]) |
+| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
+| Updated | Raised when the layout is updated. |
+
 ### Root Layout Properties
 | Property | Description |
 | --- | --- |
@@ -23,15 +32,6 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | LastFocusedDocument | Gets the last focused content. |
 | Manager | Gets the DockingManager that arranges the panes it contains and handles autohide anchorables and floating windows. |
 | Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
-
-### Events
-| Event | Description |
-| --- | --- |
-| ElementAdded | Raised when an element is added to the layout. |
-| ElementRemoved | Raised when an element is removed from the layout. |
-| PropertyChanged | Raised when a property has changed. (Inherited from [[LayoutElement]]) |
-| PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
-| Updated | Raised when the layout is updated. |
 
 ### Methods
 | Method | Description |
