@@ -18,7 +18,7 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 | AutoHideMinHeight | |
 | AutoHideMinWidth | Gets or sets the width to use when auto-hidden anchorables are shown for the first time. |
 | AutoHideWidth | |
-| CanAutoHide | Gets or sets whether an anchorable can be autohidden. |
+| CanAutoHide | Gets or sets whether an anchorable can be [autohidden](#AutoHide). |
 | CanClose | Gets or sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from [[LayoutContent]]) |
 | CanFloat | Gets whether the content can be moved to a floating window. (Inherited from [[LayoutContent]]) |
 | CanHide | Gets or sets whether an anchorable can be hidden. |
@@ -74,6 +74,6 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 
 # AutoHide
 
-An LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which they are anchored, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
+An LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which it is **anchored**, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
