@@ -11,7 +11,7 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 | Updated | Raised when the layout is updated. This event is raised via `FireLayoutUpdated()` method when a parent of a [[LayoutElement]] has changed. |
 
-### Layout Models for Visual Root Properties
+### Layout Tree Root Properties
 | Property | Description |
 | --- | --- |
 | [[LayoutPanel]] RootPanel | Gets or sets the root layout panel that contains the [[LayoutDocumentPane]]. |
@@ -20,7 +20,7 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | [[LayoutAnchorSide]] BottomSide | Gets or sets the bottom side of the layout root. |
 | [[LayoutAnchorSide]] TopSide | Gets or sets the top side of the layout root. |
 
-See Also: [Visual Root][DockingManager#Visual-Root-Properties] of DockingManager.
+The above properties implement the root of the layout model tree in AvalonDock. The Layout model tree represents the layout models that drive the [Visual Root](DockingManager#Visual-Root-Properties) of the DockingManager.
 
 ## Other Properties
 | Property | Description |
