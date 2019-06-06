@@ -3,6 +3,12 @@
 
 The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used to layout **non-floating** windows and documents in AvalonDock. This contains a definition of size proportion per item and includes user interactions with Grid Splitter elements to resize UI items in an interactive way.
 
+## Handled Events
+- [LayoutUpdated (Inherited from UIElement)](https://docs.microsoft.com/en-Us/dotnet/api/system.windows.uielement.layoutupdated)
+
+## Properties
+- [[ILayoutElement]] Model{ get; }
+
 ## Inheriting Classes
 - [[LayoutDocumentPaneGroupControl]]
 - [[LayoutAnchorablePaneGroupControl]]
