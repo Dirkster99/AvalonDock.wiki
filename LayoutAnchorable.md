@@ -71,3 +71,9 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 | Show | Shows the content if it was previously hidden. |
 | ToggleAutoHide | Toggles autohide state. |
 | WriteXml | Overridden. Writes serialized layout information using the specified XmlWriter. |
+
+# AutoHide
+
+An LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which they are anchored, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
