@@ -49,8 +49,6 @@ The way in which a view is created is usually starting with a model and continue
 Every control exposes a Model property that allows traversal of the model structure towards parents and root elements:
 - `public` [[ILayoutElement]] Model { get; } (see also [[LayoutElement]])
 
-There is **only one visual tree**, which has the [DockingManager Root properties](DockingManager#Visual-Root-Properties) as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager. At the same time, there is **only one layout tree** root implemented in the [LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties).
-
 ### The DockingManager class
 
 The [[DockingManager]] class is the core control of AvalonDock. Its [Layout](DockingManager#Layout-Properties) property contains the layout composition that is represented by the classes in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace. The class arranges the panes it contains and also handles auto-hide windows and floating windows (panes in turn contain, directly or indirectly, the two types of "content" elements, namely, LayoutAnchorable and LayoutDocument elements). The DockingManager class also handles saving and restoring layouts.
@@ -96,7 +94,15 @@ Unlike a LayoutAnchorablePane, a LayoutDocumentPane cannot be set to autohide or
 
 A [[LayoutPanel]] can also contain "pane group" elements (i.e., [[LayoutAnchorablePaneGroup]] or [[LayoutDocumentPaneGroup]]), which group child panes together and allow various characteristics to be determined, such as the initial width/height the docked group occupies, the initial width/height of floating windows created from content dragged from them, and the orientation of the panes in the group (which is independent of the orientation of the LayoutPanel). LayoutAnchorablePaneGroup represents an element in the layout model that can contain and arrange multiple LayoutAnchorablePane elements, which in turn contain LayoutAnchorable elements. LayoutDocumentPaneGroup represents an element in the layout model that can contain and organize multiple LayoutDocumentPane elements, which in turn contain LayoutDocument elements. The "pane group" classes are primarily used to determine the orientation of the panes they contain.
 
-[[LayoutRoot]] represents the root of the layout model. The Layout property of DockingManager is set to an instance of this class.
+# Visual Tree Root versus Layout Tree Root
+
+There is **only one visual tree**, which has the [DockingManager Root properties](DockingManager#Visual-Root-Properties) as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager. At the same time, there is **only one layout tree** root implemented in the [LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties).
+
+| Layout Tree Root (Models)                           | Visual Tree Root (Controls) |
+|-----------------------------------------------------|------------------------------------------------------------------------|
+|[LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties) | [DockingManager Root properties](DockingManager#Visual-Root-Properties)|
+
+[[LayoutRoot]] represents the root of the layout model. The `Layout` property of DockingManager is set to an instance of this class.
 
 The RootPanel property of the LayoutRoot class is set to an instance of the LayoutPanel class.
 
