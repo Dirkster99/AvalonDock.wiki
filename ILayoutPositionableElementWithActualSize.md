@@ -6,3 +6,6 @@ Defines an internal interface.
 
 - double ActualWidth { get; set; }
 - double ActualHeight { get; set; }
+
+## Implemented By
+- [[LayoutPositionableGroup]]
