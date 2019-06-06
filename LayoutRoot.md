@@ -19,8 +19,6 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | [[LayoutAnchorSide]] LeftSide | Gets or sets the left side of the layout root. |
 | [[LayoutAnchorSide]] RightSide | Gets or sets the right side of the layout root. |
 | [[LayoutAnchorSide]] TopSide | Gets or sets the top side of the layout root. |
-|                      |                                                                          |
-| [[ILayoutRoot]] Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
 
 ## Other Properties
 | Property | Description |
@@ -33,6 +31,7 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | LastFocusedDocument | Gets the last focused content. |
 | Manager | Gets the DockingManager that arranges the panes it contains and handles autohide anchorables and floating windows. |
 | Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
+| [[ILayoutRoot]] Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
 
 ### Methods
 | Method | Description |
