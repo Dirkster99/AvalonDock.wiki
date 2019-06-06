@@ -9,7 +9,7 @@ Represents the root of the layout model.
 | [[LayoutAnchorSide]] LeftSide | Gets or sets the left side of the layout root. |
 | [[LayoutAnchorSide]] RightSide | Gets or sets the right side of the layout root. |
 | [[LayoutAnchorSide]] TopSide | Gets or sets the top side of the layout root. |
-| [[LayoutAnchorSide]] Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
+| [[ILayoutRoot]] Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
 | [[LayoutPanel]] RootPanel | Gets or sets the root layout panel that contains the [[LayoutDocumentPane]]. |
 
 ## Other Properties
