@@ -14,3 +14,7 @@
 | PropertyChanging          | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 | ChildrenCollectionChanged | Raised when an object in the Children collectionhas been changed.             |
 | ChildrenTreeChanged       |                                                                               |
+
+# Derived Classes
+
+- [[LayoutGroup]] &lt;T&gt;
