@@ -1,4 +1,4 @@
-- [LayoutDocumentPaneGroupControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentPaneGroupControl.cs) : [LayoutGridControl](LayoutGridControls)<ILayoutDocumentPane>, [[ILayoutControl]]
+- [LayoutDocumentPaneGroupControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentPaneGroupControl.cs) : [LayoutGridControl](LayoutGridControls)&gt;[[ILayoutDocumentPane&]]lt;, [[ILayoutControl]]
 
 - [LayoutDocumentPaneGroupControl (Class Diagram)](LayoutGridControl-Class-Diagram)
 
