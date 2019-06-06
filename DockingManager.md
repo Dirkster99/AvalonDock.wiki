@@ -98,13 +98,13 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
-| LeftSidePanel | Gets or sets the left side panel control. |
-| RightSidePanel | Gets or sets the right side panel control. |
-| TopSidePanel | Gets or sets the top side panel control. |
-| BottomSidePanel | Gets or sets the bottom side panel control. |
+| [[LayoutPanelControl]] LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
+| [[LayoutAnchorSideControl]] LeftSidePanel | Gets or sets the left side panel control. |
+| [[LayoutAnchorSideControl]] RightSidePanel | Gets or sets the right side panel control. |
+| [[LayoutAnchorSideControl]] TopSidePanel | Gets or sets the top side panel control. |
+| [[LayoutAnchorSideControl]] BottomSidePanel | Gets or sets the bottom side panel control. |
 
-See also [[LayoutRoot]] Layout property: Gets or sets the root of the **layout tree**. |
+See also [[LayoutRoot]] Layout property: Gets or sets the root of the **Layout Tree**. |
 
 # Methods
 ## Public Methods
