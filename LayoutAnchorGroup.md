@@ -1,4 +1,4 @@
-Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
+- [LayoutAnchorGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorGroup.cs): [LayoutGroup&lt;T&gt;](LayoutGroup), [[ILayoutPreviousContainer]], [[ILayoutPaneSerializable]]
 
 Represents an autohidden group of one or more [[LayoutAnchorable]] elements that can be anchored to one of the four sides of the [[DockingManager]].
 
