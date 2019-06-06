@@ -1,5 +1,4 @@
-- Derives from [System.Windows.Controls.TabControl](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.tabcontrol)
-- [LayoutAnchorablePaneControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneControl.cs)
+- [LayoutAnchorablePaneControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneControl.cs) : [TabControl](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.tabcontrol), [[ILayoutControl]]
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
