@@ -11,7 +11,7 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 | Updated | Raised when the layout is updated. This event is raised via `FireLayoutUpdated()` method when a parent of a [[LayoutElement]] has changed. |
 
-### Visual Root Layout Properties
+### Layout Models (for Visual Root) Properties
 | Property | Description |
 | --- | --- |
 | [[LayoutPanel]] RootPanel | Gets or sets the root layout panel that contains the [[LayoutDocumentPane]]. |
