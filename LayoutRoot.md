@@ -15,9 +15,9 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | Property | Description |
 | --- | --- |
 | [[LayoutPanel]] RootPanel | Gets or sets the root layout panel that contains the [[LayoutDocumentPane]]. |
-| [[LayoutAnchorSide]] BottomSide | Gets or sets the bottom side of the layout root. |
 | [[LayoutAnchorSide]] LeftSide | Gets or sets the left side of the layout root. |
 | [[LayoutAnchorSide]] RightSide | Gets or sets the right side of the layout root. |
+| [[LayoutAnchorSide]] BottomSide | Gets or sets the bottom side of the layout root. |
 | [[LayoutAnchorSide]] TopSide | Gets or sets the top side of the layout root. |
 
 ## Other Properties
