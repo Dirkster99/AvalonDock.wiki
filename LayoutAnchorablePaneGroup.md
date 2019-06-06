@@ -1,4 +1,5 @@
-Derives from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutAnchorablePane>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)
+- [LayoutAnchorablePaneGroup](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorablePaneGroup.cs) : [[LayoutPositionableGroup]]
+- [LayoutElement (Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
 
 A `LayoutAnchorablePaneGroup` represents an element in the layout model that can contain and arrange multiple [[LayoutAnchorablePane]] elements in x or y directions, which in turn contain [[LayoutAnchorable]] elements.
 
