@@ -9,7 +9,7 @@ Represents the root of the layout model (see Layout property in the [DockingMana
 | ElementRemoved | Raised when an element is removed from the layout. |
 | PropertyChanged | Raised when a property has changed. (Inherited from [[LayoutElement]]) |
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
-| Updated | Raised when the layout is updated. This event is raised via `FireLayoutUpdated` when the parent of a [[LayoutElement]] has changed. |
+| Updated | Raised when the layout is updated. This event is raised via `FireLayoutUpdated()` method when a parent of a [[LayoutElement]] has changed. |
 
 ### Root Layout Properties
 | Property | Description |
