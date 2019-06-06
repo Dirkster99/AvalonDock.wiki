@@ -8,7 +8,7 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 
 ## Properties
 - [[ILayoutElement]] Model { get; }
-- Orientation Orientation { get; }
+- [Orientation](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.orientation) Orientation { get; }
 
 ## Inheriting Classes
 - [[LayoutDocumentPaneGroupControl]]
