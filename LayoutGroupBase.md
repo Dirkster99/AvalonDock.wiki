@@ -18,4 +18,4 @@
 
 # Derived Classes
 
-- [[LayoutGroup]]&lt;T&gt;
+- [LayoutGroup&lt;T&gt;](LayoutGroup)
