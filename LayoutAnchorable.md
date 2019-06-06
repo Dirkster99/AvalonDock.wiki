@@ -14,10 +14,10 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 ### Properties
 | Property | Description |
 | --- | --- |
-| AutoHideHeight | Gets or sets the height to use when auto-hidden anchorables are shown for the first time. |
-| AutoHideMinHeight | |
-| AutoHideMinWidth | Gets or sets the width to use when auto-hidden anchorables are shown for the first time. |
-| AutoHideWidth | |
+| AutoHideHeight | Gets or sets the minimal height to use when (auto-hidden](#AutoHide) anchorables are shown for the first time. |
+| AutoHideMinHeight | Gets or sets the height to use when (auto-hidden](#AutoHide) anchorables are shown for the first time. |
+| AutoHideMinWidth | Gets or sets the minimal width to use when (auto-hidden](#AutoHide) anchorables are shown for the first time. |
+| AutoHideWidth | Gets or sets the width to use when (auto-hidden](#AutoHide) anchorables are shown for the first time. |
 | CanAutoHide | Gets or sets whether an anchorable can be [autohidden](#AutoHide). |
 | CanClose | Gets or sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from [[LayoutContent]]) |
 | CanFloat | Gets whether the content can be moved to a floating window. (Inherited from [[LayoutContent]]) |
@@ -78,4 +78,4 @@ A LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which 
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
 
-See also `CanAutoHide`, `AutoHideHeight`, `AutoHideHeight`, `AutoHideMinHeight`, `AutoHideMinWidth` properties of the Layoutanchorable class on this page
+See also `CanAutoHide`, `AutoHideHeight`, `AutoHideHeight`, `AutoHideMinWidth`, `AutoHideMinWidth` properties of the Layoutanchorable class on this page
