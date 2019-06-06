@@ -17,3 +17,8 @@
 | :---             | :---                                                                          |
 | PropertyChanged  | Raised when a property has changed. (Inherited from [[LayoutElement]])        |
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
+
+# Derived  Classes
+
+- [[LayoutAnchorableFloatingWindow]]
+- [[LayoutDocumentFloatingWindow]]
