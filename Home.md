@@ -102,8 +102,7 @@ These 2 root elements are implmented in the below DockingManager properties:
 
 | Layout Tree Root (Models)                           | Visual Tree Root (Controls) |
 |-----------------------------------------------------|------------------------------------------------------------------------|
-|[LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties) | [DockingManager Root properties](DockingManager#Visual-Root-Properties) Layout |
-| | [[LayoutPanelControl]] `LayoutRootPanel`      |
+|[LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties) | [[LayoutPanelControl]] `LayoutRootPanel`      |
 | | [[LayoutAnchorSideControl]] `LeftSidePanel`   |
 | | [[LayoutAnchorSideControl]] `RightSidePanel`  |
 | | [[LayoutAnchorSideControl]] `TopSidePanel`    | 
