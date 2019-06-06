@@ -10,6 +10,7 @@ Public Dependency Properties:
 - [Document](#Document-Properties)
 - [Layout](#Layout-Properties)
 - [Other](#Other-Properties)
+- [Visual Root](#Visual-Root-(Properties))
 
 and [Events](#Events) and [Methods](#Methods)
 
@@ -47,10 +48,10 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| BottomSidePanel | Gets or sets the bottom side panel control. |
 | LeftSidePanel | Gets or sets the left side panel control. |
 | RightSidePanel | Gets or sets the right side panel control. |
 | TopSidePanel | Gets or sets the top side panel control. |
+| BottomSidePanel | Gets or sets the bottom side panel control. |
 
 # Document Properties
 
@@ -92,6 +93,18 @@ and [Events](#Events) and [Methods](#Methods)
 | IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
+
+# Visual Root (Properties)
+
+| Property | Description |
+| --- | --- |
+| LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
+| LeftSidePanel | Gets or sets the left side panel control. |
+| RightSidePanel | Gets or sets the right side panel control. |
+| TopSidePanel | Gets or sets the top side panel control. |
+| BottomSidePanel | Gets or sets the bottom side panel control. |
+
+See also [[LayoutRoot]] Layout property: Gets or sets the root of the **layout tree**. |
 
 # Methods
 ## Public Methods
