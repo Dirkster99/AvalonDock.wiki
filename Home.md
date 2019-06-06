@@ -119,7 +119,7 @@ The [[LayoutRoot]] class provides the same four Side properties as the [DockingM
 
 These elements can initially be collapsed to the side to which they are anchored, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
 
-![](img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
 
 [[LayoutAnchorGroup]] represents an autohidden group of one or more LayoutAnchorable elements that can be anchored to one of the four sides of the DockingManager. To use LayoutAnchorGroup, add LayoutAnchorable elements to it, and add the resulting LayoutAnchorGroup to an instance of LayoutAnchorSide. The resulting LayoutAnchorSide is then assigned to a "Side" property (e.g., LeftSide, TopSide) of the LayoutRoot object held in the Layout property of DockingManager.
 
