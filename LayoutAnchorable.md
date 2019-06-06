@@ -1,4 +1,4 @@
-- [LayoutAnchorable (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorable.cs) : [LayoutContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs)
+- [LayoutAnchorable (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorable.cs) : [[LayoutContent]]
 - [LayoutElement (Diagram)](LayoutElement-Class-Diagram)
 
 | Model                               | Control                             |
