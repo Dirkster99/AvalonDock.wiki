@@ -103,7 +103,7 @@ and [Events](#Events) and [Methods](#Methods)
 | [[LayoutAnchorSideControl]] `RightSidePanel` | Gets or sets the right side panel control. |
 | [[LayoutAnchorSideControl]] `TopSidePanel` | Gets or sets the top side panel control. |
 | [[LayoutAnchorSideControl]] `BottomSidePanel` | Gets or sets the bottom side panel control. |
-| [[LayoutAutoHideWindowControl]] `AutoHideWindow` |  |
+| [[LayoutAutoHideWindowControl]] `AutoHideWindow` | Gets the currently shown autohide window. |
 
 The above properties implement the controls that are part of the root of the **Visual Tree**.
 The [[LayoutRoot]] `Layout` implements the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
