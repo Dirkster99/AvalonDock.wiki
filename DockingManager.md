@@ -105,7 +105,7 @@ and [Events](#Events) and [Methods](#Methods)
 | [[LayoutAnchorSideControl]] BottomSidePanel | Gets or sets the bottom side panel control. |
 
 The above properties implement the controls that are part of the root of the **Visual Tree**.
-The [[LayoutRoot]] `Layout` implments the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
+The [[LayoutRoot]] `Layout` implements the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
 
 # Methods
 ## Public Methods
