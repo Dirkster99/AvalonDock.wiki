@@ -105,6 +105,8 @@ and [Events](#Events) and [Methods](#Methods)
 | [[LayoutAnchorSideControl]] `BottomSidePanel` | Gets or sets the bottom side panel control. |
 | [[LayoutAutoHideWindowControl]] `AutoHideWindow` | Gets the currently shown autohide window. |
 
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/LiveVisualTree/DockingManager.png" width="400"/>
+
 The above properties implement the controls that are part of the root of the **Visual Tree**.
 The [[LayoutRoot]] `Layout` implements the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
 
