@@ -1,5 +1,4 @@
 - [LayoutGroupBase (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroupBase.cs) : [[LayoutElement]]
-
 - [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
 
 # Properties
