@@ -62,7 +62,7 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| Layout | Gets or sets the root of the layout tree. |
+| [[LayoutRoot]] Layout | Gets or sets the root of the layout tree. |
 | LayoutItemContainerStyle | Gets or sets the style to apply to LayoutDocumentItem objects. |
 | LayoutItemContainerStyleSelector | Gets or sets the style selector of LayoutDocumentItemStyle. |
 | LayoutItemTemplate | Gets or sets the template used to render anchorable and document content. |
