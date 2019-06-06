@@ -111,7 +111,7 @@ These 2 root elements are implmented in the below DockingManager properties:
 
 [[LayoutRoot]] `Layout` property of the DockingManager represents the root of the layout model.
 
-The `RootPanel` property of the [[LayoutRoot]] class is set to an instance of the LayoutPanel class.
+The `RootPanel` property of the [[LayoutRoot]] class is set to an instance of the [[LayoutPanel]] class.
 
 A LayoutPanel can contain child panes directly (that is, LayoutAnchorablePane and LayoutDocumentPane). Panes in turn contain the actual content (that is, LayoutAnchorable or LayoutDocument elements, both of which derive from LayoutContent). A LayoutPanel can also contain "pane group" instances (i.e., LayoutAnchorablePaneGroup or LayoutDocumentPaneGroup), which group child panes together and allow various characteristics to be determined, such as the initial width/height the docked group occupies, the initial width/height of floating windows created from content dragged from them, and the orientation of the panes in the group (which is independent of the orientation of the LayoutPanel).
 
