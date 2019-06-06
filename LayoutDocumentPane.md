@@ -1,5 +1,4 @@
-- [LayoutDocumentPane (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocumentPane.cs) :  
-  [LayoutPositionableGroup&lt;LayoutContent&gt;](LayoutPositionableGroup)
+- [LayoutDocumentPane (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocumentPane.cs) : [LayoutPositionableGroup](LayoutPositionableGroup)&lt;[[LayoutContent]]&gt;
 
 Represents a layout element that contains a collection of [[LayoutDocument]] objects. See also [[LayoutDocumentPaneControl]].
 
