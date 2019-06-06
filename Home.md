@@ -49,7 +49,7 @@ The way in which a view is created is usually starting with a model and continue
 Every control exposes a Model property that allows traversal of the model structure towards parents and root elements:
 - `public` [[ILayoutElement]] Model { get; } (see also [[LayoutElement]])
 
-There is **only one logical tree**, which has the [[DockingManager]] as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager.
+There is **only one visual tree**, which has the [DockingManager Root properties](DockingManager#Visual-Root-Properties) as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager. At the same time, there is **only one layout tree** root implemented in the [LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties).
 
 ### The DockingManager class
 
