@@ -103,10 +103,11 @@ These 2 root elements are implmented in the below DockingManager properties:
 | Layout Tree Root (Models)                           | Visual Tree Root (Controls) |
 |-----------------------------------------------------|------------------------------------------------------------------------|
 |[LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties) | [[LayoutPanelControl]] `LayoutRootPanel`      |
-| | [[LayoutAnchorSideControl]] `LeftSidePanel`   |
-| | [[LayoutAnchorSideControl]] `RightSidePanel`  |
-| | [[LayoutAnchorSideControl]] `TopSidePanel`    | 
-| | [[LayoutAnchorSideControl]] `BottomSidePanel` |
+| | [[LayoutAnchorSideControl]] `LeftSidePanel`     |
+| | [[LayoutAnchorSideControl]] `RightSidePanel`    |
+| | [[LayoutAnchorSideControl]] `TopSidePanel`      | 
+| | [[LayoutAnchorSideControl]] `BottomSidePanel`   |
+| | [[LayoutAutoHideWindowControl]] `AutoHideWindow`|
 
 [[LayoutRoot]] `Layout` property of the DockingManager represents the root of the layout model.
 
