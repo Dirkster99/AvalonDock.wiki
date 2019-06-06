@@ -68,3 +68,7 @@ For example, the DockingManager contains 2 LayoutAnchorablePanes and each of the
 | GetSchema | Returns null. |
 | ReadXml | Reads serialized layout information using the specified XmlReader. |
 | WriteXml | Writes serialized layout information using the specified XmlWriter. |
+
+# Derived Classes
+- [[LayoutAnchorable]]
+- [[LayoutDocument]]
