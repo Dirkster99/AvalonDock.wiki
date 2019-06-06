@@ -1,5 +1,5 @@
-- [LayoutContent (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs) : [[LayoutElement]]
-- [Class Diagram](LayoutElement-Class-Diagram)
+- [LayoutContent (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs) : [[LayoutElement]]
+- [LayoutElement (Diagram)](LayoutElement-Class-Diagram)
 - Base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
 
 ### Interfaces
