@@ -1,0 +1,2 @@
+- [LayoutGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs) : [[LayoutGroupBase]]
+- [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram)
