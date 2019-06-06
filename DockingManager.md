@@ -104,7 +104,7 @@ and [Events](#Events) and [Methods](#Methods)
 | [[LayoutAnchorSideControl]] TopSidePanel | Gets or sets the top side panel control. |
 | [[LayoutAnchorSideControl]] BottomSidePanel | Gets or sets the bottom side panel control. |
 
-See also [[LayoutRoot]] Layout property: Gets or sets the root of the **Layout Tree**. |
+See also [[LayoutRoot]] `Layout` property: Gets or sets the root of the **Layout Tree**.
 
 # Methods
 ## Public Methods
