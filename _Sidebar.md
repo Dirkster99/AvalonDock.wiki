@@ -56,6 +56,7 @@
 - [IDropTarget](IDropTarget)
 - [[ILayoutAnchorablePane]]
 - [[ILayoutContainer]]
+- [[ILayoutControl]]
 - [[ILayoutDocumentPane]]
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
