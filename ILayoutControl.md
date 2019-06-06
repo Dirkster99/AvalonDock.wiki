@@ -2,4 +2,4 @@
 
 ## Properties
 
-- [[ILayoutElement]] Model{ get; }
+- [[ILayoutElement]] Model { get; }
