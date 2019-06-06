@@ -99,10 +99,11 @@ and [Events](#Events) and [Methods](#Methods)
 | Property | Description |
 | --- | --- |
 | [[LayoutPanelControl]] LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
-| [[LayoutAnchorSideControl]] LeftSidePanel | Gets or sets the left side panel control. |
-| [[LayoutAnchorSideControl]] RightSidePanel | Gets or sets the right side panel control. |
-| [[LayoutAnchorSideControl]] TopSidePanel | Gets or sets the top side panel control. |
-| [[LayoutAnchorSideControl]] BottomSidePanel | Gets or sets the bottom side panel control. |
+| [[LayoutAnchorSideControl]] `LeftSidePanel` | Gets or sets the left side panel control. |
+| [[LayoutAnchorSideControl]] `RightSidePanel` | Gets or sets the right side panel control. |
+| [[LayoutAnchorSideControl]] `TopSidePanel` | Gets or sets the top side panel control. |
+| [[LayoutAnchorSideControl]] `BottomSidePanel` | Gets or sets the bottom side panel control. |
+| [[LayoutAutoHideWindowControl]] `AutoHideWindow` |  |
 
 The above properties implement the controls that are part of the root of the **Visual Tree**.
 The [[LayoutRoot]] `Layout` implements the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
