@@ -8,4 +8,4 @@
 
 # Visual Tree
 
-<img = src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/LiveVisualTree/LayoutAnchorSideControl.png" width="600"/>
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/LiveVisualTree/LayoutAnchorSideControl.png" width="400"/>
