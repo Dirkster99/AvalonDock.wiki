@@ -1,5 +1,4 @@
-- [LayoutAnchorablePaneGroupControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneGroupControl.cs) :
-
+- [LayoutAnchorablePaneGroupControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneGroupControl.cs) :  
   [LayoutGridControl](LayoutGridControls) &lt;[[ILayoutAnchorablePane]]&gt;, [[ILayoutControl]]
 
 - [LayoutAnchorablePaneGroupControl (Class Diagram)](LayoutGridControl-Class-Diagram)
