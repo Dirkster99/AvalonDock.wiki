@@ -48,6 +48,7 @@
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutElement]]
 - [[LayoutFloatingWindow]]
+- [[LayoutGroup]]
 - [[LayoutGroupBase]]
 - [[LayoutPanel]]
 - [[LayoutPositionableGroup]]
