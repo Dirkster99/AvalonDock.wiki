@@ -1,4 +1,4 @@
-- [LayoutPositionableGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs) : LayoutGroup&lt;T&gt;, [[ILayoutPositionableElement]], ILayoutPositionableElementWithActualSize where T : class, [[ILayoutElement]]
+- [LayoutPositionableGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs) : [[LayoutGroup]]&lt;T&gt;, [[ILayoutPositionableElement]], ILayoutPositionableElementWithActualSize where T : class, [[ILayoutElement]]
 
 # Properties
 | Property | Description |
