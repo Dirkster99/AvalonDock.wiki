@@ -5,3 +5,7 @@
 | Model                               | Control                               |
 | :---                                | :---                                  |
 | [[LayoutAnchorablePaneGroup]]       | LayoutAnchorablePaneGroupControl      |
+
+## Properties
+- [[ILayoutElement]] Model { get; }
+- <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.orientation">Orientation</a> Orientation { get; }
