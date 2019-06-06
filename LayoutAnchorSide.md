@@ -1,4 +1,4 @@
-- [LayoutAnchorSide (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorSide.cs) : [LayoutGroup](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)&lt;[[LayoutAnchorGroup]]&gt;
+- [LayoutAnchorSide (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorSide.cs) : [LayoutGroup]&lt;[[LayoutAnchorGroup]]&gt;
 
 Represents a side element (left, right, top, bottom) in AvalonDocks visual Root of the [DockingManager](DockingManager#Layout-Properties).
 
