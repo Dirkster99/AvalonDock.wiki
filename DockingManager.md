@@ -104,7 +104,8 @@ and [Events](#Events) and [Methods](#Methods)
 | [[LayoutAnchorSideControl]] TopSidePanel | Gets or sets the top side panel control. |
 | [[LayoutAnchorSideControl]] BottomSidePanel | Gets or sets the bottom side panel control. |
 
-The [[LayoutRoot]] `Layout` property gets or sets the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) of the visual root.
+The above properties implement the controls that are part of the root of the **Visual Tree**.
+The [[LayoutRoot]] `Layout` implments the root of the [Layout Tree](LayoutRoot#Layout-Tree-Root-Properties) which implements the layout models for the root of the visual tree.
 
 # Methods
 ## Public Methods
