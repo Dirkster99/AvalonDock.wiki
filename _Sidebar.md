@@ -66,6 +66,7 @@
 - [[ILayoutGroup]]
 - [[ILayoutPane]]
 - [[ILayoutPanelElement]]
+- [[ILayoutPaneSerializable]]
 - [[ILayoutPositionableElement]]
 - [[ILayoutPreviousContainer]]
 - [[ILayoutOrientableGroup]]
