@@ -1,4 +1,5 @@
-Derives from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutDocumentPane>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)
+- [LayoutPositionableGroup](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs) : [[LayoutPositionableGroup]]
+- [LayoutElement (Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
 
 Represents an element in the layout model that can contain and organize multiple [[LayoutDocumentPane]] elements, which in turn contain [[LayoutDocument]] elements.
 
