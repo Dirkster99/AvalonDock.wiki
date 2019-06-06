@@ -1,4 +1,7 @@
-- [LayoutDocumentFloatingWindow (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocumentFloatingWindow.cs) : [[LayoutFloatingWindow]], [[ILayoutContainer]], [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
+- [LayoutDocumentFloatingWindow (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocumentFloatingWindow.cs) :  
+  [[LayoutFloatingWindow]], [[ILayoutContainer]], [IXmlSerializable](https://docs.microsoft.com/en-us/dotnet/api/system.xml.serialization.ixmlserializable)
+
+-[LayoutElement (Diagram)](LayoutElement-Class-Diagram#LayoutFloatingWindow)
 
 | Model                           | Control                               |
 | :---                            | :---                                  |
