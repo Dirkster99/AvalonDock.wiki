@@ -9,9 +9,18 @@ Public Dependency Properties:
 - [Side Panel](#Side-Panel-Properties)
 - [Document](#Document-Properties)
 - [Layout](#Layout-Properties)
-- [Other](#Other)
+- [Other](#Other-Properties)
 
 and [Events](#Events) and [Methods](#Methods)
+
+# Events
+| Event | Description |
+| --- | --- |
+| ActiveContentChanged | Raised when ActiveContent changes. |
+| DocumentClosed | Raised after a document is closed. |
+| DocumentClosing | Raised when a document is about to be closed. |
+| LayoutChanged | Raised when Layout changes. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
+| LayoutChanging | Raised when Layout is about to be changed. |
 
 # Anchorable Properties
 
@@ -83,15 +92,6 @@ and [Events](#Events) and [Methods](#Methods)
 | IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
-
-# Events
-| Event | Description |
-| --- | --- |
-| ActiveContentChanged | Raised when ActiveContent changes. |
-| DocumentClosed | Raised after a document is closed. |
-| DocumentClosing | Raised when a document is about to be closed. |
-| LayoutChanged | Raised when Layout changes. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
-| LayoutChanging | Raised when Layout is about to be changed. |
 
 # Methods
 ## Public Methods
