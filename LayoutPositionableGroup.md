@@ -20,5 +20,5 @@
 ## Derived Classes
 - [[LayoutAnchorablePaneGroup]]
 - [[LayoutDocumentPaneGroup]]
-- [[LayoutDocument]]
+- [[LayoutDocumentPane]]
 - [[LayoutPanel]]
