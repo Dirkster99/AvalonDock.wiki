@@ -74,6 +74,6 @@ A [LayoutDocument](LayoutDocument) (document) in turn, can also be docked in a (
 
 # AutoHide
 
-A LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which it is **anchored**, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
+A LayoutAnchorable (ToolWindow) can initially be collapsed to the side to which it is **anchored**, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden ([[LayoutDocument]] **cannot** AutoHide by design).
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
