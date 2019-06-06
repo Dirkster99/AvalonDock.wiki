@@ -10,7 +10,7 @@ Public Dependency Properties:
 - [Document](#Document-Properties)
 - [Layout](#Layout-Properties)
 - [Other](#Other-Properties)
-- [Visual Root](#Visual-Root-(Properties))
+- [Visual Root](#Visual-Root-&#40;Properties&#41;)
 
 and [Events](#Events) and [Methods](#Methods)
 
