@@ -4,3 +4,5 @@
 | Model                               | Control                               |
 | :---                                | :---                                  |
 | [[LayoutPanel]]                     | LayoutPanelControl                    |
+
+<img src="https://github.com/Dirkster99/Docu/blob/master/AvalonDock/LiveVisualTree/LayoutPanelControl.png" width="500"/>
