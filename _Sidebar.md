@@ -8,6 +8,7 @@
 
 # Controls
 - [[AnchorablePaneDropTarget]]
+- [[LayoutAutoHideWindowControl]]
 - [DockingManager](DockingManager)
 - [DragService](DragService)
 - [DropTarget&lt;T&gt;](DropTarget<T>)
