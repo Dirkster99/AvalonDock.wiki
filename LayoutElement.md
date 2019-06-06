@@ -7,3 +7,9 @@ Is an abstract base class for almost all layout models in the [AvalonDock.Layout
 
 - [[ILayoutContainer]] Parent { get; }
 - [[ILayoutRoot]] Root  { get; }
+
+## Derived Classes
+
+- [[LayoutGroupBase]]
+- [[LayoutContent]]
+- [[LayoutRoot]]
