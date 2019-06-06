@@ -7,7 +7,7 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 - [LayoutUpdated (Inherited from UIElement)](https://docs.microsoft.com/en-Us/dotnet/api/system.windows.uielement.layoutupdated)
 
 ## Properties
-- [[ILayoutElement]] Model{ get; }
+- [[ILayoutElement]] Model { get; }
 
 ## Inheriting Classes
 - [[LayoutDocumentPaneGroupControl]]
