@@ -9,7 +9,7 @@ The abstract `LayoutGridControl<T>` class (and its inheriting classes) are used 
 ## Properties
 - [[ILayoutElement]] Model { get; }
 
-<details>
+- <details>
   <summary><a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.orientation">Orientation</a> Orientation { get; }</summary>
   <p>Defines the different orientations that a control or layout can have.</p>
 </details>
