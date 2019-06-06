@@ -1,4 +1,4 @@
-- [LayoutAnchorSideControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorSideControl.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [[ILayoutControl]]
+- [LayoutAnchorSideControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorSideControl.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [[ILayoutControl]]
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
