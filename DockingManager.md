@@ -1,7 +1,7 @@
 * [DockingManager (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [IOverlayWindowHost](IOverlayWindowHost)
 * [DockingManager (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L742)
 
-The DockingManager is the root of the visual tree and is the core control of [AvalonDock](Home). It contains core dependency properties, events, and methods to customize many aspects of the docking framework.
+The DockingManager is the [root of the visual tree](DockingManager#Visual-Root-Properties) and is the core control of [AvalonDock](Home). It contains core dependency properties, events, and methods to customize many aspects of the docking framework.
 
 Public Dependency Properties:
 - [Anchorable](#Anchorable-Properties)
