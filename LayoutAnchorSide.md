@@ -1,7 +1,7 @@
 - [LayoutAnchorSide (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorSide.cs) : [[LayoutGroup]]&lt;[[LayoutAnchorGroup]]&gt;
 - [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram)
 
-Represents a side element (left, right, top, bottom) in AvalonDocks visual Root of the [DockingManager](DockingManager#Layout-Properties).
+Represents a side element (left, right, top, bottom) in AvalonDock's [visual root](DockingManager#Visual-Root-Properties) of the [DockingManager](DockingManager#Layout-Properties).
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
