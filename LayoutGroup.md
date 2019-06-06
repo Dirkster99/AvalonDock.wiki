@@ -5,4 +5,4 @@
 
 - [[LayoutAnchorGroup]]
 - [[LayoutAnchorSide]]
-- [[LayoutPositionableGroup]]&lt;T&gt;
+- [LayoutPositionableGroup&lt;T&gt;](LayoutPositionableGroup)
