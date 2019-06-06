@@ -2,13 +2,15 @@
 
 Represents the root of the layout model.
 
-### Side Properties
+### Root Layout Properties
 | Property | Description |
 | --- | --- |
-| BottomSide | Gets or sets the bottom side of the layout root. |
-| LeftSide | Gets or sets the left side of the layout root. |
-| RightSide | Gets or sets the right side of the layout root. |
-| TopSide | Gets or sets the top side of the layout root. |
+| [[LayoutAnchorSide]] BottomSide | Gets or sets the bottom side of the layout root. |
+| [[LayoutAnchorSide]] LeftSide | Gets or sets the left side of the layout root. |
+| [[LayoutAnchorSide]] RightSide | Gets or sets the right side of the layout root. |
+| [[LayoutAnchorSide]] TopSide | Gets or sets the top side of the layout root. |
+| [[LayoutAnchorSide]] Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
+| [[LayoutPanel]] RootPanel | Gets or sets the root layout panel that contains the [[LayoutDocumentPane]]. |
 
 ## Other Properties
 | Property | Description |
@@ -21,8 +23,6 @@ Represents the root of the layout model.
 | LastFocusedDocument | Gets the last focused content. |
 | Manager | Gets the DockingManager that arranges the panes it contains and handles autohide anchorables and floating windows. |
 | Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
-| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
-| RootPanel | Gets or sets the root layout panel. |
 
 ### Events
 | Event | Description |
