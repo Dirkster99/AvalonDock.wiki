@@ -10,6 +10,7 @@ Is an abstract base class for almost all layout models in the [AvalonDock.Layout
 
 ## Derived Classes
 
-- [[LayoutGroupBase]]
 - [[LayoutContent]]
+- [[LayoutFloatingWindow]]
+- [[LayoutGroupBase]]
 - [[LayoutRoot]]
