@@ -117,7 +117,7 @@ A LayoutPanel can contain child panes directly (that is, LayoutAnchorablePane an
 
 The [[LayoutRoot]] class provides the same four Side properties as the [DockingManager](DockingManager#Side-Panel-Properties) (e.g., LeftSide) do. These side properties are used in conjunction with the [[LayoutAnchorSide]] and the [[LayoutAnchorGroup]] classes to set up autohide [[LayoutAnchorable]] elements along the border of the containing [[DockingManager]].
 
-These elements can initially be collapsed to the side to which they are anchored, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an autohide anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
+These elements can initially be collapsed to the side to which they are anchored, displaying only a tab, and the "pin" glyph is pointing to the left. If the pin glyph of an [autohide](LayoutAnchorable#AutoHide) anchorable is clicked so that the pin is pointing down, the anchorable is no longer autohidden and remains visible. Only [[LayoutAnchorable]] elements can be autohidden.
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/AutoHideLayoutAnchorable.png)
 
