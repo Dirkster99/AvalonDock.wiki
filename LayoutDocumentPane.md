@@ -1,6 +1,8 @@
 - [LayoutDocumentPane (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutDocumentPane.cs) : [LayoutPositionableGroup](LayoutPositionableGroup)&lt;[[LayoutContent]]&gt;,  
   [[ILayoutDocumentPane]], [[ILayoutPositionableElement]], [[ILayoutContentSelector]], [[ILayoutPaneSerializable]]
 
+- [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
+
 Represents a layout element that contains a collection of [[LayoutDocument]] objects. See also [[LayoutDocumentPaneControl]].
 
 | Model                               | Control                               |
