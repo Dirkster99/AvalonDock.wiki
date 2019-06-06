@@ -96,7 +96,7 @@ A [[LayoutPanel]] can also contain "pane group" elements (i.e., [[LayoutAnchorab
 
 # Visual Tree Root versus Layout Tree Root
 
-There is **only one visual tree**, which has the [DockingManager Root properties](DockingManager#Visual-Root-Properties) as its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager. At the same time, there is **only one layout tree** root implemented in the [LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties).
+There is **only one visual tree**, which has the [visual root properties of the DockingManager](DockingManager#Visual-Root-Properties) at its root. Even if a control is placed in a different window (i.e., an autohidden window or a floating window), it always belongs to the same logical tree below the DockingManager. At the same time, there is **only one layout tree** root implemented in the [LayoutRoot](LayoutRoot#Layout-Tree-Root-Properties).
 
 These 2 root elements are implmented in the below DockingManager properties:
 
