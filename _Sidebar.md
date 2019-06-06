@@ -59,6 +59,7 @@
 - [[ILayoutAnchorablePane]]
 - [[ILayoutContainer]]
 - [[ILayoutControl]]
+- [[ILayoutContentSelector]]
 - [[ILayoutDocumentPane]]
 - [[ILayoutElement]]
 - [[ILayoutElementForFloatingWindow]]
