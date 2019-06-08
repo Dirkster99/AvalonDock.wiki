@@ -3,4 +3,4 @@
 ## Properties
 
 - [[ILayoutElement]] Model { get; }  
-  Gets the **Model** property which in turn contains pointers to the **Root** and the **Parent** of the layout tree of thie element.
+  Gets the **Model** property which in turn contains pointers to the **Root** and the **Parent** of the layout tree of thie element. The [[ILayoutElement]] interface also includes `INotifyPropertyChanged` and `INotifyPropertyChanging`.
