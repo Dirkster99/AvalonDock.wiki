@@ -17,6 +17,7 @@
 | PropertyChanging | Raised when a property is about to change. (Inherited from [[LayoutElement]]) |
 
 ## Derived Classes
+- [[LayoutAnchorablePane]]
 - [[LayoutAnchorablePaneGroup]]
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutDocumentPane]]
