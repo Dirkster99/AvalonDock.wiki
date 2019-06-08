@@ -3,7 +3,7 @@
 
 The `public interface ILayoutElement` can be used to:
 - Manipulate the children of a given Parent layout object or
-- manipulate the children of the layout root.
+- Manipulate the children of the layout root.
 
 ## Interfaces
 - [System.ComponentModel.INotifyPropertyChanged](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.inotifypropertychanged)
