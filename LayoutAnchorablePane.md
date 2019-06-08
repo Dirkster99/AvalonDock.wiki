@@ -1,4 +1,7 @@
-Derives from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
+- [LayoutPositionableGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorablePane.cs) : [LayoutPositionableGroup](LayoutPositionableGroup)&lt;[[LayoutAnchorable]]&gt;,  
+  [[ILayoutAnchorablePane]], [[ILayoutPositionableElement]], [[ILayoutContentSelector]], [[ILayoutPaneSerializable]]
+
+- [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
 
 | Model                           | Control                               |
 | :---                            | :---                                  |
