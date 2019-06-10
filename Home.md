@@ -49,7 +49,7 @@ The way in which a view is created is usually starting with a model and continue
 Every control exposes a Model property that allows traversal of the model structure towards parents and root elements:
 - `public` [[ILayoutElement]] Model { get; } (see also [[LayoutElement]])
 
-The result of this concept is a layout model/control graph that has to be maintained durring AvalonDock's livetime. 
+The result of this concept is a [[Layout Model Control Graph]] that has to be maintained durring AvalonDock's livetime. 
 
 ### The DockingManager class
 
