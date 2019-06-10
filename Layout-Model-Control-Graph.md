@@ -14,4 +14,6 @@ The `OnLayoutChanged()` method of the [DockingManager.Layout](DockingManager) de
 LayoutRootPanel = CreateUIElementForModel( Layout.RootPanel ) as LayoutPanelControl;
 ```
 
-This means the `LayoutPanelControl(LayoutPanel model)` constructor is invoked and the model becomes a `private` member of the control. The creation of the visual tree is continued when the `UpdatedChildren()` method in the inherited [LayoutGridControl&lt;T&gt;](LayoutGridControls) class  is invoked (eg.: via `OnInitialized()`). The same mechanism is invoked for the creation of the [[LayoutDocumentPaneControl]].
+This means the `LayoutPanelControl(LayoutPanel model)` constructor is invoked and the model becomes a `private` member of the control. The creation of the visual tree is continued when the `UpdatedChildren()` method in the inherited [LayoutGridControl&lt;T&gt;](LayoutGridControls) class  is invoked (eg.: via `OnInitialized()`). The same mechanism is invoked for the creation of the [[LayoutDocumentPaneControl]] since both classes [[LayoutDocumentPaneGroupControl]] and [[LayoutPanelControl]] are derived from the [LayoutGridControl&lt;T&gt;](LayoutGridControls) class.
+
+In Summary: Layout model to control association is created via parameterized constructors in a given control class. The visual tree is then created when a control is initialized and visual children are assigned to the Children properties (if the control was derived from `Grid` or `TabItem`).
