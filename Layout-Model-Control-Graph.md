@@ -14,3 +14,4 @@ The `OnLayoutChanged()` method of the [DockingManager.Layout](DockingManager) de
 LayoutRootPanel = CreateUIElementForModel( Layout.RootPanel ) as LayoutPanelControl;
 ```
 
+This means the `LayoutPanelControl(LayoutPanel model)` constructor is invoked and the model becomes a `private` member of the control. The visual tree is continued to be created when the `UpdatedChildren()` method in the inherited [[LayoutGridControl]] class  is invoked (eg.: `OnInitialized()`).
