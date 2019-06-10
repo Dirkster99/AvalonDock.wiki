@@ -49,6 +49,8 @@ The way in which a view is created is usually starting with a model and continue
 Every control exposes a Model property that allows traversal of the model structure towards parents and root elements:
 - `public` [[ILayoutElement]] Model { get; } (see also [[LayoutElement]])
 
+The result of this concept is a layout model/control graph that has to be maintained durring AvalonDock's livetime. 
+
 ### The DockingManager class
 
 The [[DockingManager]] class is the core control of AvalonDock. Its [Layout](DockingManager#Layout-Properties) property contains the layout composition that is represented by the classes in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace. The class arranges the panes it contains and also handles auto-hide windows and floating windows (panes in turn contain, directly or indirectly, the two types of "content" elements, namely, LayoutAnchorable and LayoutDocument elements). The DockingManager class also handles saving and restoring layouts.
