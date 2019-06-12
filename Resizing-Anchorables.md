@@ -36,5 +36,5 @@
   **Expectation**: Layout should be reloaded and application should look as previously layouted  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)
   
-  **Issue**: Layout is save with small tool window
-  ![](05_LayoutAfterReloadFromSmallWindow.png)
+  **Issue**: Layout is saved with small tool window
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/05_LayoutAfterReloadFromSmallWindow.png)
