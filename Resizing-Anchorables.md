@@ -24,17 +24,17 @@
 6. Click Restore (button) in right top of MainWindow  
   **Expectation**: Small ToolWindow is shown again as before maximization
 
-5. Drag Tool 3 (toolwindow) to the left side of the document and repeat previous test steps 4-6
+7. Drag Tool 3 (toolwindow) to the left side of the document and repeat previous test steps 4-6
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)  
   **Expectation**: Application should look like in below screenshots
-  ![](04_SmallLayout.png)  
-  ![](04_MaximizedLayout.png)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/04_SmallLayout.png)  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/04_MaximizedLayout.png)
 
-6. Click Restore (button) in right top of MainWindow  
+8. Click Restore (button) in right top of MainWindow  
    Click Close Application X (button) in right top of MainWindow  
    Restart MLibTest
   **Expectation**: Layout should be reloaded and application should look as previously layouted  
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)
-  
-  **Issue**: Layout is saved with small tool window
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)  
+    
+  **Issue**: Layout is saved with small tool window  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/05_LayoutAfterReloadFromSmallWindow.png)
