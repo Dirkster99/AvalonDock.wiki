@@ -113,11 +113,11 @@
 
 2. Start MLibTest\bin\Debug\MLibTest.exe  
   Construct more complex toolwindow layouts (including docking in other positions)  
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/ComplexLayouts/SampleLayouts.png)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/ComplexLayouts/SampleLayouts.png)
   
 3. Resize the MainWindow to a smaller size  
   **Expectation**: Test application should look like below  
   (Tool Window (x) close button is visible as long as caption and other buttons fit into small size)
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/ComplexLayouts/SmallSampleLayout.png)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/ComplexLayouts/SmallSampleLayout.png)
 
 4. Repeat all test steps in previous sections with the variations of complex toolwindow layouts...
