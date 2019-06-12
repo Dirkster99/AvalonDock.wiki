@@ -105,3 +105,20 @@
   
 7. **Expectation**: Color Picker (toolwindow) is visible in its default location  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/05_ColorPickerReopensInDefault.png)
+
+# Complex Layouts
+
+
+1. Delete the AvalonDock layout file that is loaded on start-up  
+  MLibTest\bin\Debug\AvalonDock.Layout.config
+
+2. Start MLibTest\bin\Debug\MLibTest.exe  
+  Construct more complex toolwindow layouts (including docking in other positions)  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/ComplexLayouts/SampleLayouts.png)
+  
+3. Resize the MainWindow to a smaller size  
+  **Expectation**: Test application should look like below  
+  (Tool Window (x) close button is visible as long as caption and other buttons fit into small size)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/ComplexLayouts/SmallSampleLayout.png)
+
+4. Repeat all test steps in previous sections with the variations of complex toolwindow layouts...
