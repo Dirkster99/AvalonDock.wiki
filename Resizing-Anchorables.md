@@ -103,11 +103,10 @@
 6. Select Tools>Color Picker to reload Color Picker (toolwindow)  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/04_ReopenColorPicker.png)
   
-7. **Expectation**: Color Picker (toolwindow) is visible in its default location  
+7. **Issue**: Color Picker (toolwindow) is visible in its default location  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/05_ColorPickerReopensInDefault.png)
 
 # Complex Layouts
-
 
 1. Delete the AvalonDock layout file that is loaded on start-up  
   MLibTest\bin\Debug\AvalonDock.Layout.config
