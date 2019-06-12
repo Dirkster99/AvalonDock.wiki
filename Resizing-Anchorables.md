@@ -38,3 +38,43 @@
     
   **Issue**: Layout is saved with small tool window  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/05_LayoutAfterReloadFromSmallWindow.png)
+
+# AutoHide
+
+1. Delete the AvalonDock layout file that is loaded on start-up  
+  MLibTest\bin\Debug\AvalonDock.Layout.config
+
+2. Start MLibTest\bin\Debug\MLibTest.exe  
+  Drag the Color Picker (toolwindow) to the right side and make the Spectrum Slider
+  align with the combo box above it
+  
+3. Click File>New to create a new file
+  Resize the Window to a smaller size  
+  **Expectation**: Test application should look like below  
+  (toolwindow (x) close button is visible as long as caption and other buttons fit into small size)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\00_InitialLayout.png)
+  
+4. AutoHide Color Picker (toolwindow)  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\01_AutoHideOnSmallWindow.png)
+
+5. **Expectation**: The toolwindow auto hides on the side where it was docked
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\01_AutoHideOnSmallWindow_Result.png)
+
+6. Click Maximize (button) in right top of MainWindow  
+  **Expectation**: Color Picker (toolwindow) is still auto hidden  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\02_MaximizeWindow.png)
+
+7. Click AutoHide (button) to restore the toolwindow in the layout
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\03_ClickAutoHide_ToUnhide.png)
+
+8. **Expectation**: Color Picker (toolwindow) is restored in its previous position with its previous width  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\03_ClickAutoHide_ToUnhide_result.png)
+
+9. Click Restore (button) in right top of MainWindow  
+  Resize the Window to a smaller size  
+  Click Close Application X (button) in right top of MainWindow  
+  Restart MLibTest
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\04_Restore_CloseApp.png)
+
+10. Issue? Toolwindow is restored with small size (not with size setup via GridSplitter)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/AutoHide\05_RestartApp_Bug.png)
