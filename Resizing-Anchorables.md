@@ -76,5 +76,32 @@
   Restart MLibTest
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/AutoHide/04_Restore_CloseApp.png)
 
-10. Issue? Toolwindow is restored with small size (not with size setup via GridSplitter)
+10. **Issue**: Toolwindow is restored with small size (not with size setup via GridSplitter)
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/AutoHide/05_RestartApp_Bug.png)
+
+# Hide
+
+1. Delete the AvalonDock layout file that is loaded on start-up  
+  MLibTest\bin\Debug\AvalonDock.Layout.config
+
+2. Start MLibTest\bin\Debug\MLibTest.exe  
+  Drag the Color Picker (tool window) to the right side and make the Spectrum Slider
+  align with the combo box above it
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/00_InitialLayout.png)
+  
+3. Resize the MainWindow to a smaller size  
+  **Expectation**: Test application should look like below  
+  (Tool Window (x) close button is visible as long as caption and other buttons fit into small size)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/01_SmallLayout.png)
+
+4. Click tool window (x) Hide button
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/03_HideToolWindow.png)
+
+5. **Expectation**: Color Picker (toolwindow) is no longer visible
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/03_HideToolWindow_Result.png)
+
+6. Select Tools>Color Picker to reload Color Picker (toolwindow)
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/04_ReopenColorPicker.png)
+  
+7. **Expectation**: Color Picker (toolwindow) is visible in its default location
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/05_ColorPickerReopensInDefault.png)
