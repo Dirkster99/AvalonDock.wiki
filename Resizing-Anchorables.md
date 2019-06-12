@@ -94,14 +94,14 @@
   (Tool Window (x) close button is visible as long as caption and other buttons fit into small size)
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/01_SmallLayout.png)
 
-4. Click tool window (x) Hide button
+4. Click tool window (x) Hide button  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/03_HideToolWindow.png)
 
-5. **Expectation**: Color Picker (toolwindow) is no longer visible
+5. **Expectation**: Color Picker (toolwindow) is no longer visible  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/03_HideToolWindow_Result.png)
 
-6. Select Tools>Color Picker to reload Color Picker (toolwindow)
+6. Select Tools>Color Picker to reload Color Picker (toolwindow)  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/04_ReopenColorPicker.png)
   
-7. **Expectation**: Color Picker (toolwindow) is visible in its default location
+7. **Expectation**: Color Picker (toolwindow) is visible in its default location  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/05_ColorPickerReopensInDefault.png)
