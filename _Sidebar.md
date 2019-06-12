@@ -5,6 +5,7 @@
 - [TestApp](TestApp)
 - [[Localization]]
 - [Docking Anchorables](Docking-Anchorables)
+- [Resizing Anchorables]
 - [[Layout Model Control Graph]]
 
 # Controls
