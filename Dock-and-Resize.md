@@ -10,3 +10,7 @@ This page describes basic test workflows to test whether a certain version of Av
   **Expectation**  
   Floating Documents cannot be docked into each other  
   Floating Toolwindows (anchorables) can be docked in the same many as they can be docked in the MainWindow
+
+- Resize toolwindow and document elements into their minimal size (until the splitter stops moving)  
+  **Expectation**  
+  The system avoids negative heights and widths and stops resizing either at a default minimal size or at the size of **0**. 
