@@ -1,0 +1,7 @@
+This page describes basic test workflows to test whether a certain version of AvalonDock works as expected or not.
+
+Try to arrange a complex layout of document/toolwindows and drag them around as shown in the animation below.
+
+- Be sure to always resize each area on the first try.
+- Repeat thi test with a Floating Document/Toolwindow on your second screen
+![Bug: Resize works only on 2nd try](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/AvalonDock_DockResizeTestCase.gif)
