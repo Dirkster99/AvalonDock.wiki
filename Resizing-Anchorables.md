@@ -101,7 +101,7 @@
 6. Select Tools>Color Picker to reload Color Picker (toolwindow)  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/04_ReopenColorPicker.png)
   
-7. **Expectation**: Color Picker (toolwindow) is visible in its previously arraged location and size
+7. **Expectation**: Color Picker (toolwindow) is visible in its previously arranged location and size
 
 # Complex Layouts
 
