@@ -4,8 +4,6 @@
 - [WPF MVVM TestApp](WPF-MVVM-TestApp)
 - [TestApp](TestApp)
 - [[Localization]]
-- [Docking Anchorables](Docking-Anchorables)
-- [[Resizing Anchorables]]
 - [[Layout Model Control Graph]]
 
 # Controls
@@ -94,3 +92,8 @@
 - [Reloading tool window saved to top](AvalonDock-Bug2)
 - [Patch History](Patch-History)
 - [Use fixed AvalonDock with Extended Wpf Toolkit](Use-fixed-AvalonDock-with-Extended-Wpf-Toolkit)
+
+# Manual Tests
+- [[Dock and Resize]]
+- [Docking Anchorables](Docking-Anchorables)
+- [[Resizing Anchorables]]
