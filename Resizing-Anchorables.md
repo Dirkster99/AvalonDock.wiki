@@ -14,7 +14,7 @@
 
 4. Resize the MainWindow into its minimal size (try minimal height and/or width)  
   **Expectation**: The [[DockingManager]] control (and some elements in it) cannot have a negative size. So, resizing stops either at a sensible default value or at the height/width of **0**.  
-  
+    
   Resize the MainWindow to a smaller size  
   **Expectation**: Tool Window gets smaller when document is at minimal size as shown below  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/01_SmallLayout.png)
