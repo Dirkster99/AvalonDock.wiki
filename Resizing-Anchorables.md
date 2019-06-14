@@ -76,7 +76,7 @@
 9. Click Restore (button) in right top of MainWindow  
   Resize the Window to a smaller size  
   Click Close Application X (button) in right top of MainWindow  
-  Restart MLibTest
+  Restart MLibTest  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/AutoHide/04_Restore_CloseApp.png)
 
 10. **Issue**: Toolwindow is restored with small size (not with size setup via GridSplitter)
