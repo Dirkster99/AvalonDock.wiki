@@ -35,13 +35,10 @@
 
 8. Click Restore (button) in right top of MainWindow  
    Click Close Application X (button) in right top of MainWindow  
-   Restart MLibTest
+   Restart MLibTest  
   **Expectation**: Layout should be reloaded and application should look as previously layouted  
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)  
+  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/03_Layout_With_2_Tools.png)
     
-  **Issue**: Layout is saved with small tool window  
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/General/05_LayoutAfterReloadFromSmallWindow.png)
-
 # AutoHide
 
 1. Delete the AvalonDock layout file that is loaded on start-up  
@@ -104,8 +101,7 @@
 6. Select Tools>Color Picker to reload Color Picker (toolwindow)  
   ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/04_ReopenColorPicker.png)
   
-7. **Issue**: Color Picker (toolwindow) is visible in its default location  
-  ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TWSize/Hide/05_ColorPickerReopensInDefault.png)
+7. **Expectation**: Color Picker (toolwindow) is visible in its previously arraged location and size
 
 # Complex Layouts
 
