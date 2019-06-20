@@ -15,3 +15,7 @@ The AvalonDock library supports the following languages:
 - Swedish/Svenska (sv)
 
 Please [translate the strings in one file](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Properties/Resources.resx) and [send a pull request](https://github.com/Dirkster99/AvalonDock/pull/26) or attach the **resx** file to an issue if you want additional language support.
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_DocumentContextMenu.png)
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_ToolWindowMenu.png)
