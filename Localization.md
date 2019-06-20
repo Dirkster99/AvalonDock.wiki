@@ -11,7 +11,7 @@ The AvalonDock library supports the following languages:
 - Portuguese/Português (pt-BR)
 - Romanian/Română (ro)
 - Russian/русский (ru)
-- Swedish/Svenska (sv)
 - Spanish/Español (es)
+- Swedish/Svenska (sv)
 
 Please [translate the strings in one file](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Properties/Resources.resx) and [send a pull request](https://github.com/Dirkster99/AvalonDock/pull/26) or attach the **resx** file to an issue if you want additional language support.
