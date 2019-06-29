@@ -1,4 +1,5 @@
-The AvalonDock library supports the following languages:
+The AvalonDock library version 3.5.8 supports the following languages:
+- Catalan/Catalán (ca-es)
 - Chinese/中文 (zh-Hans)
 - Chinese - Taiwan/中文 - 台灣 (zh-Hant)
 - Czech/čeština (cs-CZ)
@@ -8,7 +9,10 @@ The AvalonDock library supports the following languages:
 - German/Deutsch (de)
 - Hungarian/Magyar (hu)
 - Italian/Italiano (it)
+- Japanes/日本の (ja)
+- Korean/한국어 (ko)
 - Portuguese/Português (pt-BR)
+- Polish/Polskie (pl)
 - Romanian/Română (ro)
 - Russian/русский (ru)
 - Spanish/Español (es)
@@ -19,3 +23,6 @@ Please [translate the strings in one file](https://github.com/Dirkster99/AvalonD
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_DocumentContextMenu.png" width="500"/>
 
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_ToolWindowMenu.png" width="500"/>
+
+## References
+- [A List of Locale Codes](https://www.science.co.il/language/Locale-codes.php)
