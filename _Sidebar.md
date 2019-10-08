@@ -91,6 +91,7 @@
 - [Reloading layout]((Fixed)-AvalonDock-Bug-after-reloading-layout)
 - [Reloading tool window saved to top](AvalonDock-Bug2)
 - [Patch History](Patch-History)
+- [Patch History Version 3.5](Patch-History-Version-3.5)
 - [Use fixed AvalonDock with Extended Wpf Toolkit](Use-fixed-AvalonDock-with-Extended-Wpf-Toolkit)
 
 # Manual Tests
