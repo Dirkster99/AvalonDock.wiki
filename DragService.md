@@ -1,4 +1,4 @@
-- [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DragService.cs)
+- [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/DragService.cs)
 
 The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) manages the drag & drop behavior when the user drags a document ([LayoutDocument](LayoutDocument)) or toolwindow ([LayoutAnchoreable](LayoutAnchoreable)) and drops it in an alternative position. This behavior is implemented via the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) which can in turn contain other elements, such as:
 

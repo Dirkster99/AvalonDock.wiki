@@ -1,4 +1,4 @@
-- [ILayoutPositionableElement (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutPositionableElement.cs) : [[ILayoutElement]], [[ILayoutElementForFloatingWindow]]
+- [ILayoutPositionableElement (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutPositionableElement.cs) : [[ILayoutElement]], [[ILayoutElementForFloatingWindow]]
 - [ILayoutPositionableElement (Interface Design)](ILayoutItem-(Interfaces))
 
 The `internal ILayoutPositionableElement` interface derives from:

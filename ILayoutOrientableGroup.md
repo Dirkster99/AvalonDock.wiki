@@ -1,4 +1,4 @@
-- [ILayoutOrientableGroup (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutOrientableElement.cs) : [[ILayoutGroup]]
+- [ILayoutOrientableGroup (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutOrientableElement.cs) : [[ILayoutGroup]]
 - [ILayoutOrientableGroup (Interface Design)](ILayoutItem-(Interfaces))
 
 | Model                           | Control                                     |

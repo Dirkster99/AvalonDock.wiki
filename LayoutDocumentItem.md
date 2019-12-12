@@ -1,5 +1,5 @@
 
-- [LayoutDocumentItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentItem.cs) : [[LayoutItem]]
+- [LayoutDocumentItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentItem.cs) : [[LayoutItem]]
 - [LayoutDocumentItem (Design)](LayoutItem-Class-Design)
 
 Represents a document item contained in a docking manager.

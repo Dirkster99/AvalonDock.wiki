@@ -1,4 +1,4 @@
-- [ILayoutPane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutPane.cs) : [[ILayoutContainer]], [[ILayoutElementWithVisibility]]
+- [ILayoutPane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutPane.cs) : [[ILayoutContainer]], [[ILayoutElementWithVisibility]]
 - [ILayoutPane (Interface Design)](ILayoutItem-(Interfaces))
 
 The public interface ILayoutPane is derived from:

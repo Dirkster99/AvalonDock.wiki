@@ -1,6 +1,6 @@
-- [LayoutAnchorSideControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorSideControl.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [[ILayoutControl]]
+- [LayoutAnchorSideControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAnchorSideControl.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [[ILayoutControl]]
 - [LayoutElement (Diagram)](LayoutElement-Class-Diagram)
-- [LayoutAnchorSideControl (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L442)
+- [LayoutAnchorSideControl (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L442)
 
 | Model                               | Control                               |
 | :---                                | :---                                  |

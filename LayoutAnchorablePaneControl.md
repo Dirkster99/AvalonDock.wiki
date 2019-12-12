@@ -1,4 +1,4 @@
-- [LayoutAnchorablePaneControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorablePaneControl.cs) : [TabControl](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.tabcontrol), [[ILayoutControl]]
+- [LayoutAnchorablePaneControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAnchorablePaneControl.cs) : [TabControl](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.tabcontrol), [[ILayoutControl]]
 
 - [LayoutDocumentPaneGroupControl (Class Diagram)](LayoutGridControl-Class-Diagram)
 

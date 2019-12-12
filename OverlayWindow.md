@@ -4,7 +4,7 @@ The Screenshots on this page show the docking buttons in various scenarios of th
 
 * Derives from [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window)
 * [OverlayWindow (Class Diagram)](Window-Class-Diagram)
-* [OverlayWindow (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) [IOverlayWindow](IOverlayWindow)
+* [OverlayWindow (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/OverlayWindow.cs) [IOverlayWindow](IOverlayWindow)
 * [OverlayWindow (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/b567265c48b54a3abe6352d4f29b8ca6289c3e54/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml)
 
 in AvalonDock.
@@ -18,12 +18,12 @@ in AvalonDock.
    * **<a href="#PART_DocumentPaneDropTargets">PART_DocumentPaneDropTargets</a>** (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
    * **<a href="#PART_DocumentPaneFullDropTargets">PART_DocumentPaneFullDropTargets</a>**  (<a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.grid?view=netframework-4.5.2">Grid</a>)
 
-* Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
-* Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
+* Invoke [OverlayWindow.EnableDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **ON**
+* Invoke [OverlayWindow.HideDropTargets()](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/OverlayWindow.cs) to turn visibility of the OverlayWindow **OFF**
 
 * See [IOverlayWindowHost](IOverlayWindowHost) implementation in
     * [DockingManager](DockingManager)
-    * [See LayoutAnchorableFloatingWindowControl](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs)
+    * [See LayoutAnchorableFloatingWindowControl](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs)
 
 # Source Images
 

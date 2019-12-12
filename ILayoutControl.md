@@ -1,4 +1,4 @@
-- [ILayoutControl (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutControl.cs)
+- [ILayoutControl (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutControl.cs)
 
 ## Properties
 

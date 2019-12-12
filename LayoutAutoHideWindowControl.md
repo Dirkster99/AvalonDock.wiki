@@ -1,2 +1,2 @@
-- [LayoutAutoHideWindowControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAutoHideWindowControl.cs) :  
+- [LayoutAutoHideWindowControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAutoHideWindowControl.cs) :  
   [HwndHost](https://docs.microsoft.com/en-us/dotnet/api/system.windows.interop.hwndhost), [[ILayoutControl]]

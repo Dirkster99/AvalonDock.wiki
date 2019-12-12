@@ -1,4 +1,4 @@
-- [ILayoutContentSelector (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutContentSelector.cs)
+- [ILayoutContentSelector (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutContentSelector.cs)
 
 # Properties
 - int SelectedContentIndex { get; set; }

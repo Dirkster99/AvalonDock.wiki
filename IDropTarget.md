@@ -1,4 +1,4 @@
-* [IDropTarget (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/IDropTarget.cs)
+* [IDropTarget (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/IDropTarget.cs)
 * [IDropTarget (Class Diagram)](https://github.com/Dirkster99/AvalonDock/wiki/Drop-Target-Class-Diagram)
 
 `internal interface IDropTarget`

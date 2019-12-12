@@ -1,4 +1,4 @@
-- [ILayoutPositionableElementWithActualSize (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutPositionableElement.cs#L56)
+- [ILayoutPositionableElementWithActualSize (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutPositionableElement.cs#L56)
 
 Defines an internal interface.
 

@@ -1,6 +1,6 @@
 
-- [AnchorablePaneTitle (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTitle.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control)
-- [AnchorablePaneTitle (Style)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L354)
+- [AnchorablePaneTitle (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTitle.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control)
+- [AnchorablePaneTitle (Style)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L354)
 
 This control defines the Title area of a [[LayoutAnchorableControl]]. It is used to show a title bar
 with docking window buttons to let users interact via click or drag & drop with the [[LayoutAnchorable]].
@@ -8,7 +8,7 @@ with docking window buttons to let users interact via click or drag & drop with 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Anchorable.png)
 
 This control is used via Style Defintion in other controls:
-- [[LayoutAnchorableControl]] [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L954)
+- [[LayoutAnchorableControl]] [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L954)
 
 See also [[LayoutDocumentTabItem]]
 

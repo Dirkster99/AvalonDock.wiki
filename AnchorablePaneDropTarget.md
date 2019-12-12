@@ -1,4 +1,4 @@
-- [AnchorablePaneDropTarget (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneDropTarget.cs) : [DropTarget&lt;LayoutAnchorablePaneControl&gt;](DropTarget<T>)
+- [AnchorablePaneDropTarget (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneDropTarget.cs) : [DropTarget&lt;LayoutAnchorablePaneControl&gt;](DropTarget<T>)
 
 The AnchorablePaneDropTarget class models a drop target on which a ([[LayoutAnchorableFloatingWindow]] can be dropped. Instances of this class are emitted by the:
 - [[OverlayWindow]].IEnumerable&lt;IDropTarget&gt; IOverlayWindow.GetTargets()

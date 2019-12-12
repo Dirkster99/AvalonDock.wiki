@@ -1,4 +1,4 @@
-- [ILayoutDocumentPane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutDocumentPane.cs) : [[ILayoutPanelElement]], [[ILayoutPane]]
+- [ILayoutDocumentPane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutDocumentPane.cs) : [[ILayoutPanelElement]], [[ILayoutPane]]
 - [ILayoutDocumentPane (Interface Design)](ILayoutItem-(Interfaces))
 
 The **public** interface ILayoutDocumentPane is derived from:

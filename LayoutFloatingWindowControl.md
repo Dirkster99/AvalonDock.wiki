@@ -13,4 +13,4 @@ The `LayoutFloatingWindowControl` class is an abstraction layer for **floating**
 
 in AvalonDock. That is, both UI elements, documents and tool windows, share the `LayoutFloatingWindowControl` class as an abstract base and implement its properties and methods.
 
-The related class [DragService](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DragService.cs) implements the drag & drop behavior when a control inheriting from `LayoutFloatingWindowControl` is dragged around by the user.
+The related class [DragService](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/DragService.cs) implements the drag & drop behavior when a control inheriting from `LayoutFloatingWindowControl` is dragged around by the user.

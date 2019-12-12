@@ -1,5 +1,5 @@
 
-- [LayoutItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutItem.cs) : [FrameworkElement](https://docs.microsoft.com/en-us/dotnet/api/system.windows.frameworkelement)
+- [LayoutItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutItem.cs) : [FrameworkElement](https://docs.microsoft.com/en-us/dotnet/api/system.windows.frameworkelement)
 - [LayoutItem (Design)](LayoutItem-Class-Design)
 
 

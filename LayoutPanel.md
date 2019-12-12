@@ -1,5 +1,5 @@
 # LayoutPanel
-- [LayoutPanel (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPanel.cs) : [LayoutPositionableGroup&lt;ILayoutPanelElement&gt;](LayoutPositionableGroup),  
+- [LayoutPanel (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPanel.cs) : [LayoutPositionableGroup&lt;ILayoutPanelElement&gt;](LayoutPositionableGroup),  
   , [[ILayoutPanelElement]], [[ILayoutOrientableGroup]]
 
 - [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
@@ -13,15 +13,15 @@ See also [[LayoutPanelControl]].
 | --- | --- |
 | Children | Gets the child elements. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutPanelElement>) |
 | ChildrenCount | Gets the number of child elements. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutPanelElement>) |
-| DockHeight | Gets or sets the initial height of the dock. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| DockMinHeight | Gets or sets the minimum dock height. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| DockMinWidth | Gets or sets the minimum dock width. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| DockWidth | Gets or sets the initial width of the dock. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| FloatingHeight | Gets or sets the initial height of floating windows. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| FloatingLeft | Gets the initial position of the left side of a floating window. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| FloatingTop | Gets the initial position of the topside of a floating window. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| FloatingWidth | Gets or sets the initial width of floating windows. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
-| IsMaximized | Gets whether the element is maximized. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| DockHeight | Gets or sets the initial height of the dock. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| DockMinHeight | Gets or sets the minimum dock height. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| DockMinWidth | Gets or sets the minimum dock width. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| DockWidth | Gets or sets the initial width of the dock. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| FloatingHeight | Gets or sets the initial height of floating windows. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| FloatingLeft | Gets the initial position of the left side of a floating window. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| FloatingTop | Gets the initial position of the topside of a floating window. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| FloatingWidth | Gets or sets the initial width of floating windows. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
+| IsMaximized | Gets whether the element is maximized. (Inherited from [AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutPositionableGroup.cs)) |
 | IsVisible | Gets whether the layout group is visible. (Inherited from AvalonDock.Layout.LayoutGroup<ILayoutPanelElement>) |
 | Orientation | Gets or sets the orientation of the panes the panel contains. |
 | Parent | Gets or sets the parent container of the element. (Inherited from AvalonDock.Layout.LayoutElement) |

@@ -1,4 +1,4 @@
-- [ILayoutGroup (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutGroup.cs) : [[ILayoutContainer]]
+- [ILayoutGroup (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutGroup.cs) : [[ILayoutContainer]]
 - [ILayoutGroup (Interface Design)](ILayoutItem-(Interfaces))
 
 The **public** ILayoutGroup interface can be used to:
@@ -12,7 +12,7 @@ and provides additional methods to determine whether
 - and allows index based manipulation (insert, remove, replace) of the ``[[ILayoutElement]] Children`` collection.
 
 The ILayoutGroup interface is implemented directly or in-directly by:
-- [LayoutGroup](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)
+- [LayoutGroup](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)
 - [[LayoutDocumentPaneGroup]]
 - [[LayoutPanel]]
 - [[LayoutAnchorablePaneGroup]]

@@ -1,6 +1,6 @@
-* <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs">LayoutAnchorableFloatingWindowControl (Class Definition)</a> : [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
+* <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAnchorableFloatingWindowControl.cs">LayoutAnchorableFloatingWindowControl (Class Definition)</a> : [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 * [LayoutAnchorableFloatingWindowControl (Class Diagram)](Window-Class-Diagram)
-* <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml">LayoutAnchorableFloatingWindowControl (Visual Definition)</a>
+* <a href="https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml">LayoutAnchorableFloatingWindowControl (Visual Definition)</a>
 
 The `LayoutAnchorableFloatingWindowControl` class visualizes **floating** [[LayoutAnchorable]]s (toolwindows) in AvalonDock.
 

@@ -1,4 +1,4 @@
-- [ILayoutPanelElement (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutPanelElement.cs) : [[ILayoutElement]]
+- [ILayoutPanelElement (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutPanelElement.cs) : [[ILayoutElement]]
 - [ILayoutPanelElement (Interface Design)](ILayoutItem-(Interfaces))
 
 The ILayoutElement interface can be used to manipulate:

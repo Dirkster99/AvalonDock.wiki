@@ -1,13 +1,13 @@
 
-- [LayoutDocumentTabItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentTabItem.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control)
-- [LayoutDocumentTabItem (Style)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L851)
+- [LayoutDocumentTabItem (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentTabItem.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control)
+- [LayoutDocumentTabItem (Style)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L851)
 
 This control defines the Tab area of a [[LayoutDocumentControl]]. It is used to show the title of a document (eg: &quot;Noname*&quot; below) with a configurabe close button (and other elements) to let users interact via click or drag & drop with the [[LayoutDocument]].
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Document.png)
 
 This control is used via Style Defintion in other controls:
-- [[LayoutDocumentPaneControl]].ItemTemplate [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L199)
+- [[LayoutDocumentPaneControl]].ItemTemplate [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L199)
 
 See also [[AnchorablePaneTitle]]
 

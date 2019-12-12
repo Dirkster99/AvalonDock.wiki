@@ -1,2 +1,2 @@
 * [IOverlayWindowArea (Class Diagram)](https://github.com/Dirkster99/AvalonDock/wiki/OverlayArea-Class-Diagram)
-* [IOverlayWindowArea (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/IOverlayWindowArea.cs)
+* [IOverlayWindowArea (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/IOverlayWindowArea.cs)

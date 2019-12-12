@@ -1,4 +1,4 @@
-- [ILayoutAnchorablePane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/ILayoutAnchorablePane.cs) : [[ILayoutPanelElement]], [[ILayoutPane]]
+- [ILayoutAnchorablePane (Interface Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/ILayoutAnchorablePane.cs) : [[ILayoutPanelElement]], [[ILayoutPane]]
 - [ILayoutAnchorablePane (Interface Design)](ILayoutItem-(Interfaces))
 
 The **public** interface ILayoutAnchorablePane is derived from:

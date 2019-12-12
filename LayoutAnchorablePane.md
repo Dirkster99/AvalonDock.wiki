@@ -1,4 +1,4 @@
-- [LayoutPositionableGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutAnchorablePane.cs) : [LayoutPositionableGroup](LayoutPositionableGroup)&lt;[[LayoutAnchorable]]&gt;,  
+- [LayoutPositionableGroup (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutAnchorablePane.cs) : [LayoutPositionableGroup](LayoutPositionableGroup)&lt;[[LayoutAnchorable]]&gt;,  
   [[ILayoutAnchorablePane]], [[ILayoutPositionableElement]], [[ILayoutContentSelector]], [[ILayoutPaneSerializable]]
 
 - [LayoutElement (Class Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
@@ -21,23 +21,23 @@ One or more `LayoutAnchorablePane`s can be contained in a [[LayoutAnchorablePane
 | --- | --- |
 | CanClose | Gets whether the pane can be closed. |
 | CanHide | Gets whether the pane can be hidden. |
-| Children | Gets the child elements. (Inherited from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| ChildrenCount | Gets the number of child elements. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| DockHeight | Gets or sets the initial height of the dock. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| DockMinHeight | Gets or sets the minimum dock height. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| DockMinWidth | Gets or sets the minimum dock width. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| DockWidth | Gets or sets the initial width of the dock. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| FloatingHeight | Gets or sets the initial height of floating windows. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| FloatingLeft | Gets the initial position of the left side of a floating window. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| FloatingTop | Gets the initial position of the topside of a floating window. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| FloatingWidth | Gets or sets the initial width of floating windows. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
+| Children | Gets the child elements. (Inherited from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| ChildrenCount | Gets the number of child elements. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| DockHeight | Gets or sets the initial height of the dock. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| DockMinHeight | Gets or sets the minimum dock height. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| DockMinWidth | Gets or sets the minimum dock width. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| DockWidth | Gets or sets the initial width of the dock. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| FloatingHeight | Gets or sets the initial height of floating windows. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| FloatingLeft | Gets the initial position of the left side of a floating window. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| FloatingTop | Gets the initial position of the topside of a floating window. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| FloatingWidth | Gets or sets the initial width of floating windows. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
 | IsDirectlyHostedInFloatingWindow | Gets whether the pane is hosted directly in a floating window (not in a LayoutAnchorablePaneGroup). |
 | IsHostedInFloatingWindow | Gets whether the pane is hosted in a floating window. |
-| IsMaximized | Gets whether the element is maximized. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
-| IsVisible | Gets whether the layout group is visible. (Inherited from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutGroup.cs)) |
+| IsMaximized | Gets whether the element is maximized. [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
+| IsVisible | Gets whether the layout group is visible. (Inherited from [AvalonDock.Layout.LayoutGroup<LayoutAnchorable>](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutGroup.cs)) |
 | Name | Gets the name of the pane. |
-| Parent | Gets or sets the parent container of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
-| Root | Gets or sets the root of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutElement.cs)) |
+| Parent | Gets or sets the parent container of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutElement.cs)) |
+| Root | Gets or sets the root of the element. (Inherited from [AvalonDock.Layout.LayoutElement](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutElement.cs)) |
 | SelectedContent | Gets the selected content in the pane. |
 | SelectedContentIndex | Gets or sets the index of the selected content in the pane. |
 

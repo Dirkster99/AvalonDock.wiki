@@ -1,5 +1,5 @@
-* [DockingManager (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [IOverlayWindowHost](IOverlayWindowHost)
-* [DockingManager (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml#L742)
+* [DockingManager (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/DockingManager.cs) : [Control](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.control), [IOverlayWindowHost](IOverlayWindowHost)
+* [DockingManager (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L742)
 
 The DockingManager is the [root of the visual tree](DockingManager#Visual-Root-Properties) and is the core control of [AvalonDock](Home). It contains core dependency properties, events, and methods to customize many aspects of the docking framework.
 
@@ -140,36 +140,36 @@ The [[LayoutRoot]] `Layout` implements the root of the [Layout Tree](LayoutRoot#
 
 Executes when the user starts to drag a Document or LayoutAnchorable by dragging its title.
 
-internal void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2172)( LayoutContent contentModel, bool startDrag = true )
+internal void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/DockingManager.cs#L2172)( LayoutContent contentModel, bool startDrag = true )
 
 Called by:
 
 **Document**
 - Controls.[LayoutDocumentTabItem](LayoutDocumentTabItem#OnMouseMove)
-  - protected override void [OnMouseMove](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentTabItem.cs#L157)(System.Windows.Input.MouseEventArgs e)
-    - private void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/LayoutDocumentTabItem.cs#L255)()
+  - protected override void [OnMouseMove](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentTabItem.cs#L157)(System.Windows.Input.MouseEventArgs e)
+    - private void [StartDraggingFloatingWindowForContent](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentTabItem.cs#L255)()
 
 - Controls.DocumentPaneTabPanel
   - **Commented out in line 108**
-    - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/DocumentPaneTabPanel.cs#L108)( System.Windows.Input.MouseEventArgs e )
+    - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/DocumentPaneTabPanel.cs#L108)( System.Windows.Input.MouseEventArgs e )
 
 **Anchorable**
 - Controls.[AnchorablePaneTitle](AnchorablePaneTitle#OnMouseLeave)
-  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTitle.cs#L169)( System.Windows.Input.MouseEventArgs e )
+  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTitle.cs#L169)( System.Windows.Input.MouseEventArgs e )
 
 - Controls.AnchorablePaneTabPanel
-  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTabPanel.cs#L95)( System.Windows.Input.MouseEventArgs e)
+  - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTabPanel.cs#L95)( System.Windows.Input.MouseEventArgs e)
 
 - Layout.[[LayoutContent]]
-  - public void [Float](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Layout/LayoutContent.cs#L747)()
+  - public void [Float](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutContent.cs#L747)()
     - [[LayoutContent]] is the base class of the [[LayoutAnchorable]] and [[LayoutDocument]] classes.
 
 #### StartDraggingFloatingWindowForPane
 
 Executes when the user starts to drag a LayoutAnchorable by dragging its pane. The pane is not the same as the title since a layoutanchorable can have a horizontal bar on top (the pane) and a TabItem (Title) at the bottom, and both elements are dragable.
 
-internal void [StartDraggingFloatingWindowForPane](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/DockingManager.cs#L2186)( LayoutAnchorablePane paneModel )
+internal void [StartDraggingFloatingWindowForPane](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/DockingManager.cs#L2186)( LayoutAnchorablePane paneModel )
 
 Called by:
 - Controls.[AnchorablePaneTitle](AnchorablePaneTitle#OnMouseLeave)
-   - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/Xceed.Wpf.AvalonDock/Controls/AnchorablePaneTitle.cs#L156)( System.Windows.Input.MouseEventArgs e )
+   - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTitle.cs#L156)( System.Windows.Input.MouseEventArgs e )
