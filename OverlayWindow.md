@@ -34,25 +34,25 @@ The definition of the OverlayWindow control includes the bitmap images listed fu
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_1_Visual.png)
 ![ToolWindow Dock Button Visual](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/TW_DockButtons_2_Visual.png)
 
-Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/">source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/</a>
+Project Source folder: <a href="https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/AvalonDock/Themes/Generic/Images/">source/Components/AvalonDock/Themes/Generic/Images/</a>
 
 |Name                        |Image                               |
 |----------------------------|------------------------------------|
-| DockPane.PNG               |![DockPane.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPane.PNG)                               |
-| DockPaneEmpty.png          |![DockPaneEmpty.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockPaneEmpty.png)                     |
-| DockBottom.PNG             |![DockBottom.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockBottom.PNG)                           |
-| DockLeft.PNG               |![DockLeft.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockLeft.PNG)                               |
-| DockRight.PNG              |![DockRight.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockRight.PNG)                             |
-| DockTop.PNG                |![DockTop.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/DockTop.PNG)                                 |
-| InnerDockDocPaneBottom.png |![InnerDockDocPaneBottom.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneBottom.png)   |
-| InnerDockDocPaneLeft.png   |![InnerDockDocPaneLeft.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneLeft.png)       |
-| InnerDockDocPaneRight.png  |![InnerDockDocPaneRight.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneRight.png)     |
-| InnerDockDocPaneTop.png    |![InnerDockDocPaneTop.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockDocPaneTop.png)         |
-| InnerDockPaneBottom.png    |![InnerDockPaneBottom.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneBottom.png)         |
-| InnerDockPaneInside.png    |![InnerDockPaneInside.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneInside.png)         |
-| InnerDockPaneLeft.png      |![InnerDockPaneLeft.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneLeft.png)             |
-| InnerDockPaneRight.png     |![InnerDockPaneRight.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneRight.png)           |
-| InnerDockPaneTop.png       |![InnerDockPaneTop.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/Xceed.Wpf.AvalonDock/Themes/Generic/Images/InnerDockPaneTop.png)               |
+| DockPane.PNG               |![DockPane.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockPane.PNG)                               |
+| DockPaneEmpty.png          |![DockPaneEmpty.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockPaneEmpty.png)                     |
+| DockBottom.PNG             |![DockBottom.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockBottom.PNG)                           |
+| DockLeft.PNG               |![DockLeft.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockLeft.PNG)                               |
+| DockRight.PNG              |![DockRight.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockRight.PNG)                             |
+| DockTop.PNG                |![DockTop.PNG](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/DockTop.PNG)                                 |
+| InnerDockDocPaneBottom.png |![InnerDockDocPaneBottom.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockDocPaneBottom.png)   |
+| InnerDockDocPaneLeft.png   |![InnerDockDocPaneLeft.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockDocPaneLeft.png)       |
+| InnerDockDocPaneRight.png  |![InnerDockDocPaneRight.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockDocPaneRight.png)     |
+| InnerDockDocPaneTop.png    |![InnerDockDocPaneTop.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockDocPaneTop.png)         |
+| InnerDockPaneBottom.png    |![InnerDockPaneBottom.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockPaneBottom.png)         |
+| InnerDockPaneInside.png    |![InnerDockPaneInside.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockPaneInside.png)         |
+| InnerDockPaneLeft.png      |![InnerDockPaneLeft.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockPaneLeft.png)             |
+| InnerDockPaneRight.png     |![InnerDockPaneRight.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockPaneRight.png)           |
+| InnerDockPaneTop.png       |![InnerDockPaneTop.png](https://raw.githubusercontent.com/Dirkster99/AvalonDock/master/source/Components/AvalonDock/Themes/Generic/Images/InnerDockPaneTop.png)               |
 
 # Visual Parts
 
