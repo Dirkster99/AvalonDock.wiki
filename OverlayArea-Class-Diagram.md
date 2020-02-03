@@ -1,1 +1,0 @@
-![OverlayWindow Class Diagram](https://github.com/Dirkster99/Docu/blob/master/AvalonDock/Classes/IOverlayWindowArea.png)
