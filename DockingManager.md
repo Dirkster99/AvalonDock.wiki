@@ -157,7 +157,7 @@ Called by:
 - Controls.[AnchorablePaneTitle](AnchorablePaneTitle#OnMouseLeave)
   - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTitle.cs#L169)( System.Windows.Input.MouseEventArgs e )
 
-- Controls.AnchorablePaneTabPanel
+- Controls.[[AnchorablePaneTabPanel]]
   - protected override void [OnMouseLeave](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/AnchorablePaneTabPanel.cs#L95)( System.Windows.Input.MouseEventArgs e)
 
 - Layout.[[LayoutContent]]
