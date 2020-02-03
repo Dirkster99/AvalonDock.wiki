@@ -85,7 +85,6 @@
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
 - [LayoutItem (Class Design)](LayoutItem-Class-Design)
 - [ILayoutItem (Interface Design)](ILayoutItem-(Interfaces))
-- [OverlayArea](OverlayArea-Class-Diagram)
 - [Window](Window-Class-Diagram)
 
 # Bugs
