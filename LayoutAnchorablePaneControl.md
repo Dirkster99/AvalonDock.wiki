@@ -8,6 +8,5 @@
 
 ## Screenshot
 
-The **File Stats** tool window below shows a layout that can typically be realized with a **LayoutAnchorablePaneControl** that references 5 [[LayoutAnchorable]]s.
-
-<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchoreables/00_InitialConfig.png" width="600"/>
+The screenshot below shows this control with a red highlighting border with the Generic theme.
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorablePaneControl.png)
