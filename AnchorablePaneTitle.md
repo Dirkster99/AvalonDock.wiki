@@ -5,6 +5,7 @@
 This control defines the Title area of a [[LayoutAnchorableControl]]. It is used to show a title bar
 with docking window buttons to let users interact via click or drag & drop with the [[LayoutAnchorable]].
 
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/AnchorablePaneTitle.png)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Anchorable.png)
 
 This control is used via Style Defintion in other controls:
