@@ -78,7 +78,7 @@ AvalonDock air space contains additional document(s) and tool windows (s).
 <h2><a name="PART_AnchorablePaneDropTargets">PART_AnchorablePaneDropTargets</h2>
 
 Is displayed as center cross with a max of 5 buttons when a toolwindow is
-dragged over another tool window
+dragged over another tool window. See also [AnchorablePaneDropTarget](https://github.com/Dirkster99/AvalonDock/wiki/AnchorablePaneDropTarget) control.
 
 ![PART_AnchorablePaneDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_AnchorablePaneDropTargets.png)
 
