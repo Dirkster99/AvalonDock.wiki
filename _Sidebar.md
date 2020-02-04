@@ -15,6 +15,7 @@
 - [DockingManager](DockingManager)
 - [[DockingManagerDropTarget]]
 - [DragService](DragService)
+- [[DropDownButton]]
 - [DropTarget&lt;T&gt;](DropTarget<T>)
 - [[LayoutAnchorableControl]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
