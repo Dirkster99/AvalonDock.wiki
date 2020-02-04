@@ -9,7 +9,7 @@ with docking window buttons to let users interact via click or drag & drop with 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Anchorable.png)
 
 This control is used via Style Defintion in other controls:
-- [[LayoutAnchorableControl]] [Style](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml#L954)
+- [[LayoutAnchorablePaneControl]], [[LayoutAnchorableControl]]
 
 See also [[LayoutDocumentTabItem]]
 
