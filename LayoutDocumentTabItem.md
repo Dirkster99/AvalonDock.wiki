@@ -4,6 +4,7 @@
 
 This control defines the Tab area of a [[LayoutDocumentControl]]. It is used to show the title of a document (eg: &quot;Noname*&quot; below) with a configurabe close button (and other elements) to let users interact via click or drag & drop with the [[LayoutDocument]].
 
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorablePaneControl.png)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Document.png)
 
 This control is used via Style Defintion in other controls:
