@@ -6,6 +6,11 @@
 | :---                                | :---                                  |
 | [[LayoutAnchorSide]]                | LayoutAnchorSideControl               |
 
+Implements a side panel dependency property in the [[DockingManager]] control.
+See also [[DockingManagerDropTarget]].
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorSideControl.png)
+
 # Visual Tree
 
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/LiveVisualTree/LayoutAnchorSideControl.png" width="200"/>
