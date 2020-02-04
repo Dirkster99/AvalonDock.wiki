@@ -3,3 +3,7 @@
 | Model                               | Control                             |
 | :---                                | :---                                |
 | [[LayoutAnchorable]]                | LayoutAnchorableControl             |
+
+Implements the inner part of tool window.
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorableControl.png)
