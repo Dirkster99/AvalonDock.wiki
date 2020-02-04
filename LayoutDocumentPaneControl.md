@@ -5,3 +5,13 @@
 | Model                               | Control                               |
 | :---                                | :---                                  |
 | [[LayoutDocumentPane]]              | LayoutDocumentPaneControl             |
+
+# Screenshot
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentPaneControl.png)
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentPaneControl_1.png)
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentPaneControl_2.png)
+
+## See also:
+[[DocumentPaneTabPanel]]
