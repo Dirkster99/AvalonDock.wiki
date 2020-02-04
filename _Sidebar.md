@@ -10,6 +10,7 @@
 - [[AnchorablePaneDropTarget]]
 - [[AnchorablePaneTabPanel]]
 - [[LayoutAutoHideWindowControl]]
+- [[DocumentPaneDropTarget]]
 - [[DocumentPaneTabPanel]]
 - [DockingManager](DockingManager)
 - [[DockingManagerDropTarget]]
