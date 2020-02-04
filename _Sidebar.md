@@ -9,7 +9,7 @@
 # Controls
 - [[AnchorablePaneDropTarget]]
 - [[AnchorablePaneTabPanel]]
-- [[LayoutAutoHideWindowControl]]
+- [[ContextMenuEx]]
 - [[DocumentPaneDropTarget]]
 - [[DocumentPaneTabPanel]]
 - [DockingManager](DockingManager)
@@ -21,6 +21,7 @@
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
 - [[LayoutAnchorablePaneGroupControl]]
+- [[LayoutAutoHideWindowControl]]
 - [[AnchorablePaneTitle]]
 - [[LayoutAnchorSideControl]]
 - [[LayoutDocumentControl]]
