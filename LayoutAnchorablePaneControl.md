@@ -11,4 +11,4 @@
 The screenshot below shows this control with a red highlighting border with the Generic theme.
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorablePaneControl.png)
 
-See also: [[AnchorablePaneTabPanel]]
+See also: [[AnchorablePaneTitle]], [[AnchorablePaneTabPanel]]
