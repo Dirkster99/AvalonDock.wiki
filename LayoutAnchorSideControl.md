@@ -7,7 +7,7 @@
 | [[LayoutAnchorSide]]                | LayoutAnchorSideControl               |
 
 Implements a side panel dependency property in the [[DockingManager]] control.
-See also [[DockingManagerDropTarget]].
+See also [[LayoutAnchorGroupControl]], [[DockingManagerDropTarget]].
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorSideControl.png)
 
