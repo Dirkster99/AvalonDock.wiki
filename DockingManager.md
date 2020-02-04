@@ -53,6 +53,8 @@ and [Events](#Events) and [Methods](#Methods)
 | TopSidePanel | Gets or sets the top side panel control. |
 | BottomSidePanel | Gets or sets the bottom side panel control. |
 
+See also: [[DockingManagerDropTarget]]
+
 # Document Properties
 
 | Property | Description |
