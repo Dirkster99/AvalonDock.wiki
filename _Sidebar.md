@@ -40,6 +40,7 @@
 - [[LayoutAnchorableItem]]
 - [[LayoutDocumentItem]]
 - [[LayoutPanelControl]]
+- [[MenuItemEx]]
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
 
