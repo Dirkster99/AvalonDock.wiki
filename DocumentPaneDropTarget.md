@@ -1,0 +1,5 @@
+- [DocumentPaneDropTarget (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/DocumentPaneDropTarget.cs) : [DropTarget&lt;LayoutAnchorablePaneControl&gt;](DropTarget<T>)
+
+Implements a drop target that is displayed when the user drags a [[FloatingWindowControl]] (containing documents and/or tool windows) over the [[DocumentPaneControl]].
+
+See also [PART_AnchorablePaneDropTargets in OverlayWindow](https://github.com/Dirkster99/AvalonDock/wiki/OverlayWindow#PART_AnchorablePaneDropTargets)
