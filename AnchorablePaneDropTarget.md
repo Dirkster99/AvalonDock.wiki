@@ -19,3 +19,5 @@ override Geometry GetPreviewPath(OverlayWindow overlayWindow,
 override void Drop( LayoutAnchorableFloatingWindow floatingWindow )
 ```
 The drop method is executed when a [[LayoutAnchorableFloatingWindow]] is dropped on an instance that represents this drop area. The execution is realized via derived class/method in [DropTarget&lt;T&gt;.Drop()](DropTarget<T>#Drop).
+
+See also [PART_AnchorablePaneDropTargets in OverlayWindow](https://github.com/Dirkster99/AvalonDock/wiki/OverlayWindow#PART_AnchorablePaneDropTargets)
