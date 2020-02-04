@@ -23,6 +23,7 @@
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
 - [[LayoutAnchorablePaneGroupControl]]
+- [[LayoutAnchorableTabItem]]
 - [[LayoutAutoHideWindowControl]]
 - [[AnchorablePaneTitle]]
 - [[LayoutAnchorSideControl]]
