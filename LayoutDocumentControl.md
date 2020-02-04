@@ -5,3 +5,8 @@
 | Model                               | Control                               |
 | :---                                | :---                                  |
 | [[LayoutDocument]]                  | LayoutDocumentControl                 |
+
+Implements the content part of the document control.
+It hosts a [[LayoutDocument]] as its `Model`.
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentControl.png)
