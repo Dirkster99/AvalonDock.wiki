@@ -6,6 +6,10 @@
 | :---                                | :---                                  |
 | [[LayoutDocumentPane]]              | LayoutDocumentPaneControl             |
 
+Implements the document container control with the
+TabItem Header ([[LayoutDocumentTabItem]]) that contains the document titles
+inside the [[DocumentPaneTabPanel]].
+
 # Screenshot
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentPaneControl.png)
 
