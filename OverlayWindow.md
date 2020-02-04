@@ -86,6 +86,7 @@ dragged over another tool window. See also [AnchorablePaneDropTarget](https://gi
 <h2><a name="PART_DocumentPaneDropTargets">PART_DocumentPaneDropTargets</h2>
 
 Is displayed as center cross (see red buttons in screenshot) when documents are dragged over the document container.
+See also [[DocumentPaneDropTarget]].
 
 ![PART_DocumentPaneDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DocumentPaneDropTargets.png)
 
