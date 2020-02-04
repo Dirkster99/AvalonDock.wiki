@@ -20,6 +20,7 @@
 - [DropTarget&lt;T&gt;](DropTarget<T>)
 - [[LayoutAnchorableControl]]
 - [LayoutAnchorableFloatingWindowControl](LayoutAnchorableFloatingWindowControl)
+- [[LayoutAnchorControl]]
 - [[LayoutAnchorGroupControl]]
 - [[LayoutAnchorablePaneControl]]     
 - [[LayoutAnchorablePaneGroupControl]]
