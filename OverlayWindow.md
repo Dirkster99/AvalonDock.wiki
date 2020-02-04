@@ -70,6 +70,7 @@ Is the drop target rectangle that is displayed before a document or tool window 
 Outmost outter 4 overlay buttons that are displayed at border of MainWindow
 when user drags tool window over another tool window or document and the
 AvalonDock air space contains additional document(s) and tool windows (s).
+See also [[DockingManagerDropTarget]] control.
 
 ![PART_DockingManagerDropTargets](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/AD_MLib/Light/PART_DockingManagerDropTargets_1.png)
 
