@@ -12,6 +12,7 @@
 - [[LayoutAutoHideWindowControl]]
 - [[DocumentPaneTabPanel]]
 - [DockingManager](DockingManager)
+- [[DockingManagerDropTarget]]
 - [DragService](DragService)
 - [DropTarget&lt;T&gt;](DropTarget<T>)
 - [[LayoutAnchorableControl]]
