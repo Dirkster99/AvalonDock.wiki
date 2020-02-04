@@ -35,6 +35,7 @@
 - [[LayoutDocumentTabItem]]
 - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
 - [LayoutGridControl&lt;T&gt;](LayoutGridControls)
+- [[LayoutGridResizerControl]]
 - [[LayoutItem]]
 - [[LayoutAnchorableItem]]
 - [[LayoutDocumentItem]]
