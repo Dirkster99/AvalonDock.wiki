@@ -3,6 +3,6 @@
 The DockingManagerDropTarget implments the 4 drop target buttons (Side Panels) of the [[DockingManager]] control.
 
 ## See also
-- [DockingManagerDropTarget in OverlayWindow](https://github.com/Dirkster99/AvalonDock/wiki/OverlayWindow#PART_DockingManagerDropTargets)
+- Visual of [DockingManagerDropTarget in OverlayWindow](https://github.com/Dirkster99/AvalonDock/wiki/OverlayWindow#PART_DockingManagerDropTargets)
 
 - [Side Panel Properties](https://github.com/Dirkster99/AvalonDock/wiki/DockingManager#Side-Panel-Properties)
