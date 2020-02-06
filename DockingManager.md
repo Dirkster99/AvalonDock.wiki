@@ -88,6 +88,7 @@ See also: [[DockingManagerDropTarget]]
 | ActiveContent | Gets or sets the currently active content. |
 | AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
 | AutoHideWindow | Gets the currently shown autohide window. |
+| AutoHideDelay | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
 | FloatingWindows | Gets the floating windows. |
 | GridSplitterHeight | Gets or sets the height of grid splitters. |
 | GridSplitterWidth | Gets or sets the width of grid splitters. |
