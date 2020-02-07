@@ -29,7 +29,7 @@ Review the [XAML in each MainWindow](https://github.com/Dirkster99/AvalonDock/bl
 
 The view is represented by the classes contained in the [AvalonDock.Controls](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Controls) namespace; these classes are a set of stylizable controls that show the user controls. The names of the view controls typically end with **Control** and correspond to a layout model class (for example, LayoutAnchorableControl is the view control that corresponds to LayoutAnchorable, which is the model element).
 
-The DockingManager, which is contained in the AvalonDock namespace, uses various classes (such as the [[Layout Item]] and its derived classes) to perform the role of the ViewModel, preparing the model to be consumed by the view.
+The DockingManager, which is contained in the AvalonDock namespace, uses various classes (such as the [[LayoutItem]] and its derived classes) to perform the role of the ViewModel, preparing the model to be consumed by the view.
 
 | Model                               | Control                                   |
 | :---                                | :---                                      |
