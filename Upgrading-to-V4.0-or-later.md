@@ -3,7 +3,7 @@
 The release of **AvalonDock Version 4.0** introduces a **small breaking change**, which is that we are going back
 to using the namespace names and library names as they were used in AvalonDock Version 2.0 and earlier releases.
 
-This breaking change is small because its easy to adjust in a client application. Nethertheless, its relevant for anyone:
+This breaking change is small because its easy to adjust in a client application. Nevertheless, its relevant for anyone:
 
 - changing from the Xceed project to this project
 - upgrading to version 4.0 or later from version 2.1 - version 3.6.2 (of [this project](https://github.com/Dirkster99/AvalonDock))
