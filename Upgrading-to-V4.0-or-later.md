@@ -21,6 +21,8 @@ for this breaking change:
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Version4/Edi_References.png)
 
+I took a note of the above NuGet references, uninstalled them, installed the same references for version 4.0, and implemented the search and replace dialogs as shown below.
+
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Version4/FindReplace.png)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Version4/FindReplace1.png)
 
