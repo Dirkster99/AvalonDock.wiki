@@ -26,6 +26,8 @@ I took a note of the above NuGet references, uninstalled them, installed the sam
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Version4/FindReplace.png)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Version4/FindReplace1.png)
 
+Here is the actual [commit necessary to implement this upgrade in Edi](https://github.com/Dirkster99/Edi/commit/42a7178ee34de3fba217329a349bc37089120cfa).
+
 ## Reference
 
 Here is a reference to the commit that introduced this breaking change:
