@@ -3,7 +3,9 @@ The `CanMove` property can be set to `false` on a [[LayoutDocument]] in order to
 On way to do this is a custom implementation of the LayoutInitializer class using the BeforeInsertDocument method to setup this property:
 
 ```C#
-public bool BeforeInsertDocument(LayoutRoot layout, LayoutDocument documentToShow, ILayoutContainer destinationContainer)
+public bool BeforeInsertDocument(LayoutRoot layout,
+                                 LayoutDocument documentToShow,
+                                 ILayoutContainer destinationContainer)
 {
   documentToShow.CanMove = false;
 
