@@ -16,7 +16,7 @@ Represents a document in the layout model.
 | --- | --- |
 | CanClose | Gets/sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from [[LayoutContent]]) |
 | CanFloat | Gets/sets whether the content can be moved to a floating window. (Inherited from [[LayoutContent]]) |
-| CanMove  | Gets/sets whether the document can be dragged and dropped into an alternative location or not.|
+| [CanMove](CanMove-Property)  | Gets/sets whether the document can be dragged and dropped into an alternative location or not.|
 | Content | Gets/sets the content of the LayoutContent instance. (Inherited from [[LayoutContent]]) |
 | ContentId | Gets/sets the ID of the content, which is used to identify the content during serialization/deserialization. (Inherited from [[LayoutContent]]) |
 | Description | Gets/sets the document's description. |
