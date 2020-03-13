@@ -19,7 +19,7 @@ Represents a document in the layout model.
 | [CanMove](CanMove-Property)  | Gets/sets whether the document can be dragged and dropped into an alternative location or not.|
 | Content | Gets/sets the content of the LayoutContent instance. (Inherited from [[LayoutContent]]) |
 | ContentId | Gets/sets the ID of the content, which is used to identify the content during serialization/deserialization. (Inherited from [[LayoutContent]]) |
-| Description | Gets/sets the document's description. |
+| Description | Gets/sets the document's description. Indicates the description to display (in the [[NavigatorWindow]]) for the document item. |
 | FloatingHeight | Gets/sets the height that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from [[LayoutContent]]) |
 | FloatingLeft | Gets/sets the left edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
 | FloatingTop | Gets/sets the top edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
