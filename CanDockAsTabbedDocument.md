@@ -6,7 +6,7 @@ The boolean **CanDockAsTabbedDocument** property can be used to determine whethe
 The Docked as Tabbed Document docking menu item is dissabled:
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/CanDockAsTabbedDocument/Untitled.png)
 
-The DockingManager overs only docking buttons for the side dockings (left, top, right, bottom) if a [[LayoutAnchorable]] is dragged into the documents area (DocumentPane):
+The DockingManager offers only docking buttons for the side dockings (left, top, right, bottom) if a [[LayoutAnchorable]] is dragged into the documents area (DocumentPane):
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/CanDockAsTabbedDocument/Untitled1.png)
 
 The DockingManager overs only docking buttons for the side dockings (left, top, right, bottom) or another LayoutAnchorable (tool window) if a [[LayoutAnchorable]] is dragged over another tool window (LayoutAnchorable):
