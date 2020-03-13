@@ -14,28 +14,29 @@ Represents a document in the layout model.
 ### Properties
 | Property | Description |
 | --- | --- |
-| CanClose | Gets or sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from [[LayoutContent]]) |
-| CanFloat | Gets whether the content can be moved to a floating window. (Inherited from [[LayoutContent]]) |
-| Content | Gets or sets the content of the LayoutContent instance. (Inherited from [[LayoutContent]]) |
-| ContentId | Gets or sets the ID of the content, which is used to identify the content during serialization/deserialization. (Inherited from [[LayoutContent]]) |
-| Description | Gets or sets the document's description. |
-| FloatingHeight | Gets or sets the height that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from [[LayoutContent]]) |
-| FloatingLeft | Gets or sets the left edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
-| FloatingTop | Gets or sets the top edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
-| FloatingWidth | Gets or sets the width that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from [[LayoutContent]]) |
+| CanClose | Gets/sets whether the content can be closed definitively (removed from the layout and not just hidden). (Inherited from [[LayoutContent]]) |
+| CanFloat | Gets/sets whether the content can be moved to a floating window. (Inherited from [[LayoutContent]]) |
+| CanMove  | Gets/sets whether the document can be dragged and dropped into an alternative location or not.|
+| Content | Gets/sets the content of the LayoutContent instance. (Inherited from [[LayoutContent]]) |
+| ContentId | Gets/sets the ID of the content, which is used to identify the content during serialization/deserialization. (Inherited from [[LayoutContent]]) |
+| Description | Gets/sets the document's description. |
+| FloatingHeight | Gets/sets the height that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from [[LayoutContent]]) |
+| FloatingLeft | Gets/sets the left edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
+| FloatingTop | Gets/sets the top edge of a floating window that will contain this content. (Inherited from [[LayoutContent]]) |
+| FloatingWidth | Gets/sets the width that will be initially used when the content is dragged and then displayed in a floating window. (Inherited from [[LayoutContent]]) |
 | IconSource | Gets the icon source of the content (displayed next on the tab). (Inherited from [[LayoutContent]]) |
 | IsActive | Gets whether the content is active. (Inherited from [[LayoutContent]]) |
-| IsFloating | Gets or sets whether the content is in a floating window. (Inherited from [[LayoutContent]]) |
+| IsFloating | Gets/sets whether the content is in a floating window. (Inherited from [[LayoutContent]]) |
 | IsLastFocusedDocument | Gets whether the content is the last focused document. (Inherited from [[LayoutContent]]) |
-| IsMaximized | Gets or sets whether a content element is maximized. (Inherited from [[LayoutContent]]) |
-| IsSelected | Gets or sets whether a content element is selected. (Inherited from [[LayoutContent]]) |
-| IsVisible | Gets or sets whether the document is visible. |
-| LastActivationTimeStamp | Gets or sets the date and time of the last activation of the content. (Inherited from [[LayoutContent]]) |
-| Parent | Gets or sets the parent container of the element. (Inherited from [[LayoutElement]]) |
+| IsMaximized | Gets/sets whether a content element is maximized. (Inherited from [[LayoutContent]]) |
+| IsSelected | Gets/sets whether a content element is selected. (Inherited from [[LayoutContent]]) |
+| IsVisible | Gets/sets whether the document is visible. |
+| LastActivationTimeStamp | Gets/sets the date and time of the last activation of the content. (Inherited from [[LayoutContent]]) |
+| Parent | Gets/sets the parent container of the element. (Inherited from [[LayoutElement]]) |
 | PreviousContainerIndex | Gets or sets the index of the previous container. (Inherited from [[LayoutContent]]) |
-| Root | Gets or sets the root of the element. (Inherited from [[LayoutElement]]) |
-| Title | Gets or sets the title of the content. (Inherited from [[LayoutContent]]) |
-| ToolTip | Gets or sets the tooltip of the content. (Inherited from [[LayoutContent]]) |
+| Root | Gets/sets the root of the element. (Inherited from [[LayoutElement]]) |
+| Title | Gets/sets the title of the content. (Inherited from [[LayoutContent]]) |
+| ToolTip | Gets/sets the tooltip of the content. (Inherited from [[LayoutContent]]) |
 
 ### Events
 | Event | Description |
