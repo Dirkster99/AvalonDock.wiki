@@ -7,7 +7,7 @@ Represents a layout element that contains a collection of [[LayoutDocument]] obj
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
-| [[LayoutDocumentPane]]              | LayoutDocumentPaneControl             |
+| [[LayoutDocumentPane]]              | [[LayoutDocumentPaneControl]]         |
 
 ### Properties
 | Property | Description |
