@@ -86,7 +86,7 @@ A document ([[LayoutDocument]] class) can be hosted only in a [[LayoutDocumentPa
 |Floating            | [[LayoutAnchorableFloatingWindow]]                 | [[LayoutDocumentFloatingWindow]] |
 |Drag to another Pane| Yes                                                | No                               |
 |Drag to Border      | Yes                                                | No                               |
-|Auto Hide           | Yes                                                | No
+|[Auto Hide](https://github.com/Dirkster99/AvalonDock/wiki/LayoutAnchorControl) | Yes | No |
 
 A [[LayoutAnchorableFloatingWindow]] or a [[LayoutDocumentFloatingWindow]] is created automatically when the end-user drags an anchorable over the DockingManager. Floating windows can also be created programmatically using the Float method).
 
