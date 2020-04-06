@@ -13,7 +13,7 @@ This class inherits from the **abstract** class [LayoutFloatingWindowControl](La
 ![https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Classes/LayoutAnchorableFloatingWindowControl_Visual.png)
 
 # Visual Parts
-This section shows some essential parts of the LayoutAnchorableFloatingWindowControl with highlighting colors to visualize each item declared in the [Generics](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml) style of AvalonDock.
+This section shows essential parts of the `LayoutAnchorableFloatingWindowControl` by highlighting colors to visualize each item declared in the [Generics](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Themes/generic.xaml) style of AvalonDock.
 
 <table border="0">
 <tr>
