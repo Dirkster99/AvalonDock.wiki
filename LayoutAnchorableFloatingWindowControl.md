@@ -39,7 +39,7 @@ This section shows essential parts of the `LayoutAnchorableFloatingWindowControl
 
 ## Maximized
 
-<img width="300" src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorableFloatingWindowControl/Untitled1.png">
+<img width="300" src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorableFloatingWindowControl/Maximized.png">
 
 The **ORANGE** Border highlights the **Restore** button, which is shown instead of the **Maximize** button when the LayoutAnchorableFloatingWindowControl is maximized.
 
