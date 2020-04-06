@@ -4,3 +4,5 @@ This class provides a panel that contains the TabItem Headers of the [[LayoutDoc
 
 # Screenshot
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/DocumentPaneTabPanel.png)
+
+See also [[LayoutDocumentControl]]
