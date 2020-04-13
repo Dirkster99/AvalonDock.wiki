@@ -8,10 +8,10 @@ with docking window buttons to let users interact via click or drag & drop with 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/AnchorablePaneTitle.png)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/VS2013/Anchorable.png)
 
-This control is used via Style Defintion in other controls:
-- [[LayoutAnchorablePaneControl]], [[LayoutAnchorableControl]]
-
-See also [[LayoutDocumentTabItem]], [[LayoutAnchorableControl]]
+- See also [[LayoutDocumentTabItem]]  
+    
+  This control is used via Style Defintion in other controls:  
+  - [[LayoutAnchorablePaneControl]], [[LayoutAnchorableControl]]
 
 # Properties
 ## Public Properties
