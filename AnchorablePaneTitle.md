@@ -11,7 +11,7 @@ with docking window buttons to let users interact via click or drag & drop with 
 This control is used via Style Defintion in other controls:
 - [[LayoutAnchorablePaneControl]], [[LayoutAnchorableControl]]
 
-See also [[LayoutDocumentTabItem]]
+See also [[LayoutDocumentTabItem]], [[LayoutAnchorableControl]]
 
 # Properties
 ## Public Properties
