@@ -7,3 +7,5 @@
 Implements the inner part of a tool window.
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutAnchorableControl.png)
+
+See also [[AnchorablePaneTitle]]
