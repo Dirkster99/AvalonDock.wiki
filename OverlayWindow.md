@@ -1,6 +1,6 @@
 - [OverlayWindow (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/OverlayWindow.cs) : [System.Windows.Window](https://docs.microsoft.com/en-us/dotnet/api/system.windows.window), [IOverlayWindow](IOverlayWindow)
 - [OverlayWindow (Visual Definition)](https://github.com/Dirkster99/AvalonDock/blob/b567265c48b54a3abe6352d4f29b8ca6289c3e54/source/Components/Xceed.Wpf.AvalonDock/Themes/generic.xaml)
-* [OverlayWindow (Class Diagram)](Window-Class-Diagram)
+- [OverlayWindow (Class Diagram)](Window-Class-Diagram)
 
 The `OverlayWindow` class implements [IOverlayWindow](IOverlayWindow) and is used to visualize **floating** docking buttons in AvalonDock.
 
