@@ -100,4 +100,9 @@ Is displayed as center cross (see red buttons in screenshot) when ToolWindows ar
 ## Public Methods
 
 ### DragDrop
+The **DragDrop** method is invoked by the [[DragService]] of a [[LayoutFloatingWindowControl]],
+if a drag & drop operation is completed to display the [[LayoutFloatingWindowControl]] in a
+new docking position.
+```C#
 void IOverlayWindow.DragDrop( IDropTarget target )
+```
