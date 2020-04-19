@@ -17,5 +17,11 @@ inside the [[DocumentPaneTabPanel]].
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/LayoutDocumentPaneControl_2.png)
 
+# Properties
+
+| Name                               | Desription                                        |
+| :---                               | :---                                              |
+| IsVirtualizing                     | Gets whether tabbed items are virtualized or not. |
+
 ## See also:
 [[DocumentPaneTabPanel]]
