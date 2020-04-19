@@ -23,5 +23,4 @@ inside the [[DocumentPaneTabPanel]].
 | :---                               | :---                                              |
 | IsVirtualizing                     | Gets whether tabbed items are virtualized or not. |
 
-## See also:
-[[DocumentPaneTabPanel]]
+**See also** [[DocumentPaneTabPanel]]
