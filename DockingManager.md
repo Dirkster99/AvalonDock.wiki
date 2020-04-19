@@ -94,6 +94,8 @@ See also: [[DockingManagerDropTarget]]
 | GridSplitterWidth | Gets or sets the width of grid splitters. |
 | IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
 | IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
+| IsVirtualizingAnchorable | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
+| IsVirtualizingDocument | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
 | ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
 | Theme | Gets or sets the theme to use for AvalonDock controls. |
 
