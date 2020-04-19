@@ -18,8 +18,9 @@ inside the [[DocumentPaneTabPanel]].
 
 # Properties
 
-| Name                               | Desription                                        |
-| :---                               | :---                                              |
-| IsVirtualizing                     | Gets whether tabbed items are virtualized or not. |
+| Name           | Desription                                           |
+| :---           | :---                                                 |
+| IsVirtualizing | Gets whether tabbed items are virtualized or not.    |
+| Model          | Gets the model of this item as an [[ILayoutElement]] |
 
 **See also** [[DocumentPaneTabPanel]]
