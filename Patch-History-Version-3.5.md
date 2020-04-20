@@ -1,3 +1,5 @@
+See [[Patch-History]] page for list of other versions.
+
 ## Patch History for AvalonDock Version 3.5
 
 ## Fixes in Version 3.5.13
