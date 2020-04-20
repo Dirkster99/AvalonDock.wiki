@@ -1,5 +1,8 @@
 The patch history shown here contains a history of previously released versions and their patches that are still available in the commit history of this project. The information listed here is no longer relevant for this project but is kept on record just in case someone needs it.
 
+- [Patch History Version 3.6](Patch-History-Version-3.6)
+- [Patch History Version 3.5](Patch-History-Version-3.5)
+
 ## Patch History for AvalonDock Version 3.5
 
 ## Fixes in Version 3.5.13
