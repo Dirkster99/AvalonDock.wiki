@@ -97,7 +97,7 @@
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
 - [LayoutItem (Class Design)](LayoutItem-Class-Design)
-- [TabContolEx (Class Design)](TabContolEx-Class-Design)
+- [TabContolEx (Class Design)](TabContolEx-Class-Diagram)
 - [Window](Window-Class-Diagram)
 
 # Bugs
