@@ -1,4 +1,4 @@
-- [LayoutDocumentPaneControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentPaneControl.cs) : [System.Windows.Controls.TabControl](https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.tabcontrol)
+- [LayoutDocumentPaneControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentPaneControl.cs) : [[TabControlEx]]
 - [LayoutDocumentPaneControl (Class Diagram)](LayoutGridControl-Class-Diagram)
 
 | Model                               | Control                               |
