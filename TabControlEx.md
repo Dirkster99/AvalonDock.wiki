@@ -5,5 +5,12 @@ A not so well known fact about the WPF [TabControl](https://docs.microsoft.com/e
 
 This implementation can be a problem for controls that are composed of many sub-controls or have to do a lot of data processing to initialize a view. The extended TabControlEx implementation works around this issue by implementing a constructor option that enables/disables virtualization for tabbed document containers.
 
-**See Also**
+
+### Properties
+| Property | Description |
+| --- | --- |
+| IsVirtualiting | Gets whether the control and its inheriting classes are virtualiing their items or not. |
+ 
+
+## See Also
 - [[LayoutDocumentPaneControl]], [[LayoutAnchorablePaneControl]]
