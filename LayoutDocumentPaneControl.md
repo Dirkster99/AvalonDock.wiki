@@ -1,5 +1,5 @@
 - [LayoutDocumentPaneControl (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentPaneControl.cs) : [[TabControlEx]]
-- [LayoutDocumentPaneControl (Class Diagram)](LayoutGridControl-Class-Diagram)
+- [TabContolEx (Class Diagram)](TabContolEx-Class-Diagram)
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
