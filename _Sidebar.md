@@ -44,6 +44,7 @@
 - [[MenuItemEx]]
 - [NavigatorWindow](NavigatorWindow)
 - [OverlayWindow](OverlayWindow)
+- [[TabControlEx]]
 
 # Layout Models
 - [LayoutAnchorable](LayoutAnchorable)
