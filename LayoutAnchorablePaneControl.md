@@ -1,6 +1,5 @@
 - [LayoutAnchorablePaneControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutAnchorablePaneControl.cs) : [[TabControlEx]], [[ILayoutControl]]
-
-- [LayoutDocumentPaneGroupControl (Class Diagram)](LayoutGridControl-Class-Diagram)
+- [TabContolEx (Class Diagram)](TabContolEx-Class-Diagram)
 
 | Model                               | Control                               |
 | :---                                | :---                                  |
