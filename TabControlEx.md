@@ -8,7 +8,7 @@ This implementation can be a problem for controls that are composed of many sub-
 
 ### Properties
 | Property | Description |
-| --- | --- |
+| :-- | :-- |
 | IsVirtualiting | Gets whether the control and its inheriting classes are virtualiing their items or not. |
  
 
