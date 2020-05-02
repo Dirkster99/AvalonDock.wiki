@@ -93,10 +93,11 @@
 
 # Class Designs
 - [DropTarget](Drop-Target-Class-Diagram)
+- [ILayoutItem (Interface Design)](ILayoutItem-(Interfaces))
 - [LayoutElement](LayoutElement-Class-Diagram)
 - [LayoutGridControl](LayoutGridControl-Class-Diagram)
 - [LayoutItem (Class Design)](LayoutItem-Class-Design)
-- [ILayoutItem (Interface Design)](ILayoutItem-(Interfaces))
+- [TabContolEx (Class Design)](TabContolEx-Class-Design)
 - [Window](Window-Class-Diagram)
 
 # Bugs
