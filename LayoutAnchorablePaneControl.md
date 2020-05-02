@@ -13,10 +13,10 @@ The screenshot below shows this control with a red highlighting border with the 
 
 # Properties
 
-| Name           | Desription                                           |
-| :---           | :---                                                 |
-| IsVirtualizing | Gets whether tabbed items are virtualized or not.    |
-| Model          | Gets the model of this item as an [[ILayoutElement]] |
+| Name           | Desription                                                                          |
+| :---           | :---                                                                                |
+| IsVirtualizing | Gets whether tabbed items are virtualized or not (inherited from [[TabControlEx]]). |
+| Model          | Gets the model of this item as an [[ILayoutElement]]                                |
 
 
 See also: [[AnchorablePaneTitle]], [[AnchorablePaneTabPanel]]
