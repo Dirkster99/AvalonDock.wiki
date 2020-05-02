@@ -13,4 +13,4 @@ This implementation can be a problem for controls that are composed of many sub-
  
 
 ## See Also
-- [[LayoutDocumentPaneControl]], [[LayoutAnchorablePaneControl]]
+- [[LayoutAnchorablePaneControl]], [[LayoutDocumentPaneControl]]
