@@ -4,5 +4,5 @@
 The [[LayoutContent]]-derived elements in the layout contained in the [Layout](DockingManager#Properties) property of class DockingManager are associated with the corresponding [[LayoutItem]]-derived objects when the layout changes.
 
 See:
-- DockingManager.CreateDocumentLayoutItem(LayoutDocument contentToAttach)
+- DockingManager.CreateAnchorableLayoutItem(LayoutAnchorable contentToAttach)
 - [DockingManager.GetLayoutItemFromModel](DockingManager#GetLayoutItemFromModel)
