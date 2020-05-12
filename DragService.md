@@ -1,4 +1,7 @@
+
 - [DragService (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/DragService.cs)
+
+# Overview
 
 The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) manages the drag & drop behavior when the user drags a document ([LayoutDocument](LayoutDocument)) or toolwindow ([LayoutAnchoreable](LayoutAnchoreable)) and drops it in an alternative position. This behavior is implemented via the [LayoutFloatingWindowControl](LayoutFloatingWindowControl) which can in turn contain other elements, such as:
 
@@ -11,10 +14,18 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
   - [[LayoutDocumentPane]]
   - [LayoutDocument](LayoutDocument)
 
-- See also
-  - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
-  - [IOverlayWindowHost](IOverlayWindowHost)
-  - [IOverlayWindow](IOverlayWindow)
+# Initiating Drag & Drop
+
+A drag & drop action for Anchoreables or Documents is usually initiated through one of the methods listed below:
+
+Anchorable
+- AnchorablePaneTitle.OnMouseLeftButtonDown()
+  LayoutAnchorableTabItem.OnMouseLeftButtonDown()
+
+Document
+- LayoutDocumentControl.OnMouseLeftButtonDown()
+  LayoutDocumentPaneControl.OnMouseLeftButtonDown()
+  LayoutDocumentTabItem.OnMouseLeftButtonDown()
 
 # Methods
 ## Public Methods
@@ -54,3 +65,8 @@ of the OverlayWindow as parameter.
 `internal void Abort()`
 
 **TBD**
+
+# See also
+  - [LayoutFloatingWindowControl](LayoutFloatingWindowControl)
+  - [IOverlayWindowHost](IOverlayWindowHost)
+  - [IOverlayWindow](IOverlayWindow)
