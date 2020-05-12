@@ -19,13 +19,13 @@ The `DragService` class in the [LayoutFloatingWindowControl](LayoutFloatingWindo
 A drag & drop action for Anchoreables or Documents is usually initiated through one of the methods listed below:
 
 Anchorable
-- AnchorablePaneTitle.OnMouseLeftButtonDown()
-  LayoutAnchorableTabItem.OnMouseLeftButtonDown()
+- [[AnchorablePaneTitle]].OnMouseLeftButtonDown()
+  [[LayoutAnchorableTabItem]].OnMouseLeftButtonDown()
 
 Document
-- LayoutDocumentControl.OnMouseLeftButtonDown()
-  LayoutDocumentPaneControl.OnMouseLeftButtonDown()
-  LayoutDocumentTabItem.OnMouseLeftButtonDown()
+- [[LayoutDocumentControl]].OnMouseLeftButtonDown()
+  [[LayoutDocumentPaneControl]].OnMouseLeftButtonDown()
+  [[LayoutDocumentTabItem]].OnMouseLeftButtonDown()
 
 # Methods
 ## Public Methods
