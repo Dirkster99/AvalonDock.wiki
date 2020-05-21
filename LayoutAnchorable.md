@@ -1,9 +1,9 @@
 - [LayoutAnchorable (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutAnchorable.cs) : [[LayoutContent]]
 - [LayoutElement (Diagram)](LayoutElement-Class-Diagram#LayoutContent)
 
-| Model                               | Control                             |
-| :---                                | :---                                |
-| LayoutAnchorable                    | [[LayoutAnchorableControl]]         |
+| Model                               | Control                             | Wrapper
+| :---                                | :---                                | :---
+| LayoutAnchorable                    | [[LayoutAnchorableControl]]         | [[LayoutAnchorableItem]]
 
 Represents an anchorable object in the layout model.
 
