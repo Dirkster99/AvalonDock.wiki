@@ -2,9 +2,9 @@
 - [LayoutDocumentControl (Class Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Controls/LayoutDocumentControl.cs)
 
 
-| Model                               | Control                               |
-| :---                                | :---                                  |
-| [[LayoutDocument]]                  | LayoutDocumentControl                 |
+| Model                               | Control                               | Wrapper
+| :---                                | :---                                  | :---
+| [[LayoutDocument]]                  | LayoutDocumentControl                 | [[LayoutDocumentItem]]
 
 Implements the content part of the document control.
 It hosts a [[LayoutDocument]] as its `Model`.
