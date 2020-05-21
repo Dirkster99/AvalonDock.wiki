@@ -10,3 +10,4 @@ The [[LayoutContent]]-derived elements in the layout contained in the [Layout](D
 See:
 - DockingManager.CreateAnchorableLayoutItem(LayoutAnchorable contentToAttach)
 - [DockingManager.GetLayoutItemFromModel](DockingManager#GetLayoutItemFromModel)
+- [[LayoutDocumentItem]]
