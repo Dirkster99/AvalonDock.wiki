@@ -8,7 +8,7 @@ Additional feedback on corrections, additions, suggestions are always welcome ðŸ
 
 AvalonDock provides a system that allow developers to create customizable layouts using a window docking system similar to what is found in many popular integrated development environments (IDEs).
 
-AvalonDock adheres to an MVVM design. The Model is represented by the classes contained in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace.
+AvalonDock adheres to an MVVM design. The Model is represented by the classes contained in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/AvalonDock/Layout) namespace.
 
 * [DockingManager class](#the-dockingmanager-class)
 * [Layout model classes](#layout-model-classes)
@@ -21,13 +21,13 @@ The main layout classes are:
 |[[LayoutAnchorablePane]]     |[[LayoutDocumentPane]]      |
 |[[LayoutAnchorablePaneGroup]]|[[LayoutDocumentPaneGroup]] |
 
-The [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout)  namespace contains layout elements from a layout model that is used directly in XAML (within the DockingManager) to describe how the layout is composed.
+The [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/AvalonDock/Layout)  namespace contains layout elements from a layout model that is used directly in XAML (within the DockingManager) to describe how the layout is composed.
 
 [[https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/TestApp_Layout.png]]
 
 Review the [XAML in each MainWindow](https://github.com/Dirkster99/AvalonDock/blob/master/source/MLibTest/MLibTest/MainWindow.xaml) of a demo applications folder and read [Visual Tree Root versus Layout Tree Root](#Visual-Tree-Root-versus-Layout-Tree-Root) to get a feel for how these views can be defined.
 
-The view is represented by the classes contained in the [AvalonDock.Controls](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Controls) namespace; these classes are a set of stylizable controls that show the user controls. The names of the view controls typically end with **Control** and correspond to a layout model class (for example, LayoutAnchorableControl is the view control that corresponds to LayoutAnchorable, which is the model element).
+The view is represented by the classes contained in the [AvalonDock.Controls](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/AvalonDock/Controls) namespace; these classes are a set of stylizable controls that show the user controls. The names of the view controls typically end with **Control** and correspond to a layout model class (for example, LayoutAnchorableControl is the view control that corresponds to LayoutAnchorable, which is the model element).
 
 The DockingManager, which is contained in the AvalonDock namespace, uses various classes (such as the [[LayoutItem]] and its derived classes) to perform the role of the ViewModel, preparing the model to be consumed by the view.
 
@@ -53,7 +53,7 @@ The result of this concept is a [[Layout Model Control Graph]] that has to be ma
 
 ### The DockingManager class
 
-The [[DockingManager]] class is the core control of AvalonDock. Its [Layout](DockingManager#Layout-Properties) property contains the layout composition that is represented by the classes in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/Xceed.Wpf.AvalonDock/Layout) namespace. The class arranges the panes it contains and also handles auto-hide windows and floating windows (panes in turn contain, directly or indirectly, the two types of "content" elements, namely, LayoutAnchorable and LayoutDocument elements). The DockingManager class also handles saving and restoring layouts.
+The [[DockingManager]] class is the core control of AvalonDock. Its [Layout](DockingManager#Layout-Properties) property contains the layout composition that is represented by the classes in the [AvalonDock.Layout](https://github.com/Dirkster99/AvalonDock/tree/master/source/Components/AvalonDock/Layout) namespace. The class arranges the panes it contains and also handles auto-hide windows and floating windows (panes in turn contain, directly or indirectly, the two types of "content" elements, namely, LayoutAnchorable and LayoutDocument elements). The DockingManager class also handles saving and restoring layouts.
 
 Among other properties, the [[DockingManager]] class provides several `Template` properties, for example:
 
