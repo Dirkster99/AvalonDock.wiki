@@ -1,5 +1,11 @@
 # Version 4.0 - Back to the Roots
 
+The release of **AvalonDock Version 4.0** introduces 2 breaking changes:
+- a change in the [namespaces used](#Namespace-Change) and
+- a change on the [serialization/deserialization of floating document windows](#Serializing-Floating-Document-Windows).
+
+## Namespace Change
+
 The release of **AvalonDock Version 4.0** introduces a **small breaking change**, which is that we are going back
 to using the namespace names and library names as they were used in AvalonDock Version 2.0 and earlier releases.
 
@@ -32,3 +38,7 @@ Here is the actual [commit necessary to implement this upgrade in Edi](https://g
 
 Here is a reference to the commit that introduced this breaking change:
 - **Breaking Change** [Changed namespaces to AvalonDock (as authored originally in version 2.0 and earlier)](https://github.com/Dirkster99/AvalonDock/pull/102) See also [Issue #108](https://github.com/Dirkster99/AvalonDock/issues/108)
+
+# Serializing Floating Document Windows
+
+AvalonDock version 4.0 introduced a breaking change in which previously serialized layouts **containing a floating document window** cannot be deserialized in version 4.0. See this issue entry [for more details](https://github.com/Dirkster99/AvalonDock/issues/167#issuecomment-646737299).
