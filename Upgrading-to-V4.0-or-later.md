@@ -41,4 +41,4 @@ Here is a reference to the commit that introduced this breaking change:
 
 # Serializing Floating Document Windows
 
-AvalonDock version 4.0 introduced a breaking change in which previously serialized layouts **containing a floating document window** cannot be deserialized in version 4.0. See this issue entry [for more details](https://github.com/Dirkster99/AvalonDock/issues/167#issuecomment-646737299).
+AvalonDock version 4.0 introduced a breaking change in which previously serialized layouts **containing a floating document window** cannot be deserialized in version 4.0. See this issue entry [for more details](https://github.com/Dirkster99/AvalonDock/issues/167#issuecomment-646737299) and a an [upgrade solution](https://github.com/Dirkster99/AvalonDock/issues/167#issuecomment-649309711).
