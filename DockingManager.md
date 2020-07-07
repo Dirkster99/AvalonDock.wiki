@@ -27,7 +27,7 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| AnchorableContextMenu            | Gets/sets the context menu to display for anchorables. |
+| AnchorableContextMenu            | Gets/sets the `ContextMenu` to show on an anchorable. |
 | AnchorableHeaderTemplate         | Gets/sets the `DataTemplate` to use for a header of an anchorable. |
 | AnchorableHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` to use for selecting the `DataTemplate` for the header of an anchorable. |
 | AnchorablePaneControlStyle       | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
@@ -59,16 +59,16 @@ See also: [[DockingManagerDropTarget]]
 
 | Property | Description |
 | --- | --- |
-| DocumentContextMenu | Gets/sets the `ContextMenu` to show for a document. |
-| DocumentHeaderTemplate | Gets/sets the `DataTemplate` to use for document headers. |
-| DocumentHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` that can be used for selecting a `DataTemplates` for a document header. |
-| DocumentPaneControlStyle | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
-| DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
+| DocumentContextMenu                        | Gets/sets the `ContextMenu` to show for a document. |
+| DocumentHeaderTemplate                     | Gets/sets the `DataTemplate` to use for document headers. |
+| DocumentHeaderTemplateSelector             | Gets/sets the `DataTemplateSelector` that can be used for selecting a `DataTemplates` for a document header. |
+| DocumentPaneControlStyle                   | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
+| DocumentPaneMenuItemHeaderTemplate         | Gets/sets the `DataTemplate` for the header to display menu dropdown items on a document pane. |
 | DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplate` selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
-| DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
-| DocumentsSource | Gets/sets the source collection of [[LayoutDocument]] objects. |
-| DocumentTitleTemplate | Gets/sets the `DataTemplate` to use for displaying the title of a document. |
-| DocumentTitleTemplateSelector | Gets/sets the `DataTemplateSelector` to use for displaying the `DataTemplate` of a document's title. |
+| DocumentPaneTemplate                       | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
+| DocumentsSource                            | Gets/sets the source collection of [[LayoutDocument]] objects. |
+| DocumentTitleTemplate                      | Gets/sets the `DataTemplate` to use for displaying the title of a document. |
+| DocumentTitleTemplateSelector              | Gets/sets the `DataTemplateSelector` to use for displaying the `DataTemplate` of a document's title. |
 
 # Layout Properties
 
@@ -85,20 +85,20 @@ See also: [[DockingManagerDropTarget]]
 # Other Properties
 | Property | Description |
 | --- | --- |
-| ActiveContent | Gets/sets the content that is currently active (document,anchoreable, or null). |
-| AllowMixedOrientation | Gets/sets whether the docking manager should allow mixed orientation for document panes. |
-| AutoHideWindow | Gets the [[LayoutAutoHideWindowControl]] that is currently shown as autohide window. |
-| AutoHideDelay | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
-| AutoWindowSizeWhenOpened|Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
-| FloatingWindows | Gets the floating windows. |
-| GridSplitterHeight | Gets/sets the height of grid splitters. |
-| GridSplitterWidth | Gets/sets the width of grid splitters. |
-| IconContentTemplate | Gets/sets the `DataTemplate` to use on the icon extracted from the layout model. |
+| ActiveContent               | Gets/sets the content that is currently active (document,anchoreable, or null). |
+| AllowMixedOrientation       | Gets/sets whether the docking manager should allow mixed orientation for document panes. |
+| AutoHideWindow              | Gets the [[LayoutAutoHideWindowControl]] that is currently shown as autohide window. |
+| AutoHideDelay               | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
+| AutoWindowSizeWhenOpened    | Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
+| FloatingWindows             | Enumerates all [[LayoutFloatingWindowControls]] managed by this framework. |
+| GridSplitterHeight          | Gets/sets the height of a grid splitter. |
+| GridSplitterWidth           | Gets/sets the width of grid splitters. |
+| IconContentTemplate         | Gets/sets the `DataTemplate` to use on the icon extracted from the layout model. |
 | IconContentTemplateSelector | Gets/sets the `DataTemplate` selector to use when selecting the `DataTemplate` for content icons. |
-| IsVirtualizingAnchorable | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
-| IsVirtualizingDocument | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
-| ShowSystemMenu | Gets/sets whether floating windows should show the system menu when a custom context menu is not defined. |
-| Theme | Gets/sets the theme to use for AvalonDock controls. |
+| IsVirtualizingAnchorable    | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
+| IsVirtualizingDocument      | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
+| ShowSystemMenu              | Gets/sets whether floating windows should show the system menu when a custom context menu is not defined. |
+| Theme                       | Gets/sets the Theme to be used for the controls in this framework. |
 
 # Visual Root Properties
 
