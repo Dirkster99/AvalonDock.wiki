@@ -48,10 +48,10 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| LeftSidePanel | Gets/sets the left side panel control. |
-| RightSidePanel | Gets/sets the right side panel control. |
-| TopSidePanel | Gets/sets the top side panel control. |
-| BottomSidePanel | Gets/sets the bottom side panel control. |
+| LeftSidePanel   | Gets/sets the [[LayoutAnchorSideControl]] that is displayed as left side panel control. |
+| RightSidePanel  | Gets/sets the [[LayoutAnchorSideControl]] that is displayed as right side panel control. |
+| TopSidePanel    | Gets/sets the [[LayoutAnchorSideControl]] that is displayed as top side panel control. |
+| BottomSidePanel | Gets/sets the [[LayoutAnchorSideControl]] that is displayed as bottpm side panel control. |
 
 See also: [[DockingManagerDropTarget]]
 
