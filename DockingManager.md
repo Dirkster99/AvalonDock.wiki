@@ -40,9 +40,9 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| AnchorGroupTemplate | Gets or sets the ControlTemplate used to render the LayoutAnchorGroupControl. |
-| AnchorSideTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorSideControl. |
-| AnchorTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorControl. |
+| AnchorGroupTemplate | Gets or sets the `ControlTemplate` used to render the [[LayoutAnchorGroupControl]]. |
+| AnchorSideTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorSideControl]]. |
+| AnchorTemplate | Gets or sets the `ControlTemplate` used to render [[LayoutAnchorControl]]. |
 
 # Side Panel Properties
 
