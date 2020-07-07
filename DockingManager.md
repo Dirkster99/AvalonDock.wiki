@@ -65,7 +65,7 @@ See also: [[DockingManagerDropTarget]]
 | DocumentPaneControlStyle | Gets or sets the style of LayoutDocumentPaneControl. |
 | DocumentPaneMenuItemHeaderTemplate | Gets or sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
 | DocumentPaneMenuItemHeaderTemplateSelector | Gets or sets the data template selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
-| DocumentPaneTemplate | Gets or sets the ControlTemplate used to render LayoutDocumentPaneControl. |
+| DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
 | DocumentsSource | Gets or sets the source collection of LayoutDocument objects. |
 | DocumentTitleTemplate | Gets or sets the data template to use for document titles. |
 | DocumentTitleTemplateSelector | Gets or sets the data template selector to use when creating the data template for the title. |
