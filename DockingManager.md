@@ -64,7 +64,7 @@ See also: [[DockingManagerDropTarget]]
 | DocumentHeaderTemplateSelector             | Gets/sets the `DataTemplateSelector` that can be used for selecting a `DataTemplates` for a document header. |
 | DocumentPaneControlStyle                   | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
 | DocumentPaneMenuItemHeaderTemplate         | Gets/sets the `DataTemplate` for the header to display menu dropdown items on a document pane. |
-| DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplate` selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
+| DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` to select a `DataTemplate` for the menu items shown when user selects the [[LayoutDocumentPaneControl]] context menu switch. |
 | DocumentPaneTemplate                       | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
 | DocumentsSource                            | Gets/sets the source collection of [[LayoutDocument]] objects. |
 | DocumentTitleTemplate                      | Gets/sets the `DataTemplate` to use for displaying the title of a document. |
@@ -74,19 +74,19 @@ See also: [[DockingManagerDropTarget]]
 
 | Property | Description |
 | --- | --- |
-| [[LayoutRoot]] Layout | Gets/sets the root of the layout tree. |
-| LayoutItemContainerStyle | Gets/sets the `Style` to apply to LayoutDocumentItem objects. |
-| LayoutItemContainerStyleSelector | Gets/sets the `Style` selector of LayoutDocumentItemStyle. |
-| LayoutItemTemplate | Gets/sets the `DataTemplate` used to render anchorable and document content. |
-| LayoutItemTemplateSelector | Gets/sets the `DataTemplateSelector` to select a `DataTemplate` of an anchorable. |
-| LayoutRootPanel | Gets/sets the layout [[LayoutPanelControl]] which is attached to the Layout.Root property |
-| LayoutUpdateStrategy | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
+| [[LayoutRoot]] Layout            | Gets/sets the root of the layout tree. |
+| LayoutItemContainerStyle         | Gets/sets the `Style` to apply to a [[LayoutDocumentItem]] object. |
+| LayoutItemContainerStyleSelector | Gets/sets the `StyleSelector` to select the `Style` for a [[LayoutDocumentItem]]. |
+| LayoutItemTemplate               | Gets/sets the `DataTemplate` used to render anchorable and document content. |
+| LayoutItemTemplateSelector       | Gets/sets the `DataTemplateSelector` to select a `DataTemplate` of an anchorable. |
+| LayoutRootPanel                  | Gets/sets the layout [[LayoutPanelControl]] which is attached to the Layout.Root property |
+| LayoutUpdateStrategy             | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
 # Other Properties
 | Property | Description |
 | --- | --- |
 | ActiveContent               | Gets/sets the content that is currently active (document,anchoreable, or null). |
-| AllowMixedOrientation       | Gets/sets whether the docking manager should allow mixed orientation for document panes. |
+| AllowMixedOrientation       | Gets/sets whether the DockingManager should allow mixed orientation for document panes. |
 | AutoHideWindow              | Gets the [[LayoutAutoHideWindowControl]] that is currently shown as autohide window. |
 | AutoHideDelay               | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
 | AutoWindowSizeWhenOpened    | Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
@@ -94,7 +94,7 @@ See also: [[DockingManagerDropTarget]]
 | GridSplitterHeight          | Gets/sets the height of a grid splitter. |
 | GridSplitterWidth           | Gets/sets the width of grid splitters. |
 | IconContentTemplate         | Gets/sets the `DataTemplate` to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets/sets the `DataTemplate` selector to use when selecting the `DataTemplate` for content icons. |
+| IconContentTemplateSelector | Gets/sets the `DataTemplateSelector` to select a `DataTemplate` for a content icon. |
 | IsVirtualizingAnchorable    | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
 | IsVirtualizingDocument      | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
 | ShowSystemMenu              | Gets/sets whether floating windows should show the system menu when a custom context menu is not defined. |
