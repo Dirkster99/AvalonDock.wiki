@@ -28,8 +28,8 @@ and [Events](#Events) and [Methods](#Methods)
 | Property | Description |
 | --- | --- |
 | AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
-| AnchorableHeaderTemplate | Gets/sets the `DataTemplate` to use for the headers of anchorables. |
-| AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the `DataTemplate` for the headers of anchorables. |
+| AnchorableHeaderTemplate | Gets/sets the `DataTemplate` to use for a header of an anchorable. |
+| AnchorableHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` to use for selecting the `DataTemplate` for the header of an anchorable. |
 | AnchorablePaneControlStyle | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
@@ -79,7 +79,7 @@ See also: [[DockingManagerDropTarget]]
 | LayoutItemContainerStyleSelector | Gets/sets the `Style` selector of LayoutDocumentItemStyle. |
 | LayoutItemTemplate | Gets/sets the template used to render anchorable and document content. |
 | LayoutItemTemplateSelector | Gets/sets the `DataTemplateSelector` to use for anchorable and document templates. |
-| LayoutRootPanel | Gets/sets the layout panel control which is attached to the Layout.Root property. |
+| LayoutRootPanel | Gets/sets the layout [[LayoutPanelControl]] which is attached to the Layout.Root property |
 | LayoutUpdateStrategy | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
 # Other Properties
