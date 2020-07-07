@@ -30,7 +30,7 @@ and [Events](#Events) and [Methods](#Methods)
 | AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
 | AnchorableHeaderTemplate | Gets/sets the data template to use for the headers of anchorables. |
 | AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the data template for the headers of anchorables. |
-| AnchorablePaneControlStyle | Gets/sets the style to apply to LayoutAnchorablePaneControl. |
+| AnchorablePaneControlStyle | Gets/sets the style to apply to [[LayoutAnchorablePaneControl]]. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
 | AnchorableTitleTemplate | Gets/sets the data template to use for anchorable titles. |
