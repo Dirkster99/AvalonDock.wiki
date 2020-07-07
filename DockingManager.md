@@ -30,7 +30,7 @@ and [Events](#Events) and [Methods](#Methods)
 | AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
 | AnchorableHeaderTemplate | Gets/sets the data template to use for the headers of anchorables. |
 | AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the data template for the headers of anchorables. |
-| AnchorablePaneControlStyle | Gets/sets the style to apply to [[LayoutAnchorablePaneControl]]. |
+| AnchorablePaneControlStyle | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
 | AnchorableTitleTemplate | Gets/sets the data template to use for anchorable titles. |
@@ -62,7 +62,7 @@ See also: [[DockingManagerDropTarget]]
 | DocumentContextMenu | Gets/sets the context menu to show for documents. |
 | DocumentHeaderTemplate | Gets/sets the data template to use for document headers. |
 | DocumentHeaderTemplateSelector | Gets/sets the template selector that is used when selecting the data template for document headers. |
-| DocumentPaneControlStyle | Gets/sets the style of [[LayoutDocumentPaneControl]]. |
+| DocumentPaneControlStyle | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
 | DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
 | DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the data template selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
 | DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
@@ -75,8 +75,8 @@ See also: [[DockingManagerDropTarget]]
 | Property | Description |
 | --- | --- |
 | [[LayoutRoot]] Layout | Gets/sets the root of the layout tree. |
-| LayoutItemContainerStyle | Gets/sets the style to apply to LayoutDocumentItem objects. |
-| LayoutItemContainerStyleSelector | Gets/sets the style selector of LayoutDocumentItemStyle. |
+| LayoutItemContainerStyle | Gets/sets the `Style` to apply to LayoutDocumentItem objects. |
+| LayoutItemContainerStyleSelector | Gets/sets the `Style` selector of LayoutDocumentItemStyle. |
 | LayoutItemTemplate | Gets/sets the template used to render anchorable and document content. |
 | LayoutItemTemplateSelector | Gets/sets the template selector to use for anchorable and document templates. |
 | LayoutRootPanel | Gets/sets the layout panel control which is attached to the Layout.Root property. |
