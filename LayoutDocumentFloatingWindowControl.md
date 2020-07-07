@@ -22,6 +22,6 @@ The Screenshot on this page shows a colored representation of a LayoutDocumentFl
 | ContentMinHeight                    | The MinHeight of the content of the window, will be 0 until the window has been rendered, or if the MinHeight is unset for the content. |
 | ContentMinWidth                     | The MinWidth of the content of the window, will be 0 until the window has been rendered, or if the MinWidth is unset for the content. |
 | TotalMargin                         | The total margin (including window chrome and title bar). The margin is queried from the visual tree the first time it is rendered, zero until the first call of FilterMessage(WM_ACTIVATE).  |
-| SetWindowSizeWhenOpened             | If true the MinHeight and MinWidth of the content will be used together with the margins to determine the initial size of the floating window. |
+| DockingManager.AutoWindowSizeWhenOpened | See [DockingManager.AutoWindowSizeWhenOpened](DockingManager#Other-Properties) dependency property |
 
 See also: [OverlayWindow control](OverlayWindow)
