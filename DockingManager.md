@@ -28,13 +28,13 @@ and [Events](#Events) and [Methods](#Methods)
 | Property | Description |
 | --- | --- |
 | AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
-| AnchorableHeaderTemplate | Gets/sets the data template to use for the headers of anchorables. |
-| AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the data template for the headers of anchorables. |
+| AnchorableHeaderTemplate | Gets/sets the `DataTemplate` to use for the headers of anchorables. |
+| AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the `DataTemplate` for the headers of anchorables. |
 | AnchorablePaneControlStyle | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
-| AnchorableTitleTemplate | Gets/sets the data template to use for anchorable titles. |
-| AnchorableTitleTemplateSelector | Gets/sets the selector to use when selecting the data template for anchorable titles. |
+| AnchorableTitleTemplate | Gets/sets the `DataTemplate` to use for anchorable titles. |
+| AnchorableTitleTemplateSelector | Gets/sets the selector to use when selecting the `DataTemplate` for anchorable titles. |
 
 # Anchor Properties
 
@@ -60,15 +60,15 @@ See also: [[DockingManagerDropTarget]]
 | Property | Description |
 | --- | --- |
 | DocumentContextMenu | Gets/sets the context menu to show for documents. |
-| DocumentHeaderTemplate | Gets/sets the data template to use for document headers. |
-| DocumentHeaderTemplateSelector | Gets/sets the template selector that is used when selecting the data template for document headers. |
+| DocumentHeaderTemplate | Gets/sets the `DataTemplate` to use for document headers. |
+| DocumentHeaderTemplateSelector | Gets/sets the template selector that is used when selecting the `DataTemplate` for document headers. |
 | DocumentPaneControlStyle | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
 | DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
-| DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the data template selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
+| DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplate` selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
 | DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
 | DocumentsSource | Gets/sets the source collection of LayoutDocument objects. |
-| DocumentTitleTemplate | Gets/sets the data template to use for document titles. |
-| DocumentTitleTemplateSelector | Gets/sets the data template selector to use when creating the data template for the title. |
+| DocumentTitleTemplate | Gets/sets the `DataTemplate` to use for document titles. |
+| DocumentTitleTemplateSelector | Gets/sets the `DataTemplate` selector to use when creating the `DataTemplate` for the title. |
 
 # Layout Properties
 
@@ -93,8 +93,8 @@ See also: [[DockingManagerDropTarget]]
 | FloatingWindows | Gets the floating windows. |
 | GridSplitterHeight | Gets/sets the height of grid splitters. |
 | GridSplitterWidth | Gets/sets the width of grid splitters. |
-| IconContentTemplate | Gets/sets the data template to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets/sets the data template selector to use when selecting the data template for content icons. |
+| IconContentTemplate | Gets/sets the `DataTemplate` to use on the icon extracted from the layout model. |
+| IconContentTemplateSelector | Gets/sets the `DataTemplate` selector to use when selecting the `DataTemplate` for content icons. |
 | IsVirtualizingAnchorable | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
 | IsVirtualizingDocument | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
 | ShowSystemMenu | Gets/sets whether floating windows should show the system menu when a custom context menu is not defined. |
