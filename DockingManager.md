@@ -31,7 +31,7 @@ and [Events](#Events) and [Methods](#Methods)
 | AnchorableHeaderTemplate | Gets or sets the data template to use for the headers of anchorables. |
 | AnchorableHeaderTemplateSelector | Gets or sets the selector to use when selecting the data template for the headers of anchorables. |
 | AnchorablePaneControlStyle | Gets or sets the style to apply to LayoutAnchorablePaneControl. |
-| AnchorablePaneTemplate | Gets or sets the ControlTemplate used to render LayoutAnchorablePaneControl. |
+| AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets or sets the source collection of LayoutAnchorable objects. |
 | AnchorableTitleTemplate | Gets or sets the data template to use for anchorable titles. |
 | AnchorableTitleTemplateSelector | Gets or sets the selector to use when selecting the data template for anchorable titles. |
