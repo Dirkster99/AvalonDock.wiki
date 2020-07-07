@@ -17,24 +17,24 @@ and [Events](#Events) and [Methods](#Methods)
 # Events
 | Event | Description |
 | --- | --- |
-| ActiveContentChanged | Raised when ActiveContent changes. |
-| DocumentClosed | Raised after a document is closed. |
-| DocumentClosing | Raised when a document is about to be closed. |
-| LayoutChanged | Raised when Layout changes. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
-| LayoutChanging | Raised when Layout is about to be changed. |
+| ActiveContentChanged | Raised when the ActiveContent property has changed. |
+| DocumentClosed       | Raised after a document is closed. |
+| DocumentClosing      | Raised when a document is about to be closed. |
+| LayoutChanged        | Raised when Layout changes. See also [OnLayoutChanged](DockingManager#OnLayoutChanged). |
+| LayoutChanging       | Raised when Layout is about to be changed. |
 
 # Anchorable Properties
 
 | Property | Description |
 | --- | --- |
-| AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
-| AnchorableHeaderTemplate | Gets/sets the `DataTemplate` to use for a header of an anchorable. |
+| AnchorableContextMenu            | Gets/sets the context menu to display for anchorables. |
+| AnchorableHeaderTemplate         | Gets/sets the `DataTemplate` to use for a header of an anchorable. |
 | AnchorableHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` to use for selecting the `DataTemplate` for the header of an anchorable. |
-| AnchorablePaneControlStyle | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
-| AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
-| AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
-| AnchorableTitleTemplate | Gets/sets the `DataTemplate` to use for the title of an anchorable. |
-| AnchorableTitleTemplateSelector | Gets/sets the `DataTemplateSelector` to use when selecting a `DataTemplate` for the title of an anchorable. |
+| AnchorablePaneControlStyle       | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
+| AnchorablePaneTemplate           | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
+| AnchorablesSource                | Gets/sets the source collection for all [[LayoutAnchorable]] objects managed in this framework. |
+| AnchorableTitleTemplate          | Gets/sets the `DataTemplate` to use for the title of an anchorable. |
+| AnchorableTitleTemplateSelector  | Gets/sets the `DataTemplateSelector` to use when selecting a `DataTemplate` for the title of an anchorable. |
 
 # Anchor Properties
 
@@ -59,14 +59,14 @@ See also: [[DockingManagerDropTarget]]
 
 | Property | Description |
 | --- | --- |
-| DocumentContextMenu | Gets/sets the context menu to show for documents. |
+| DocumentContextMenu | Gets/sets the `ContextMenu` to show for a document. |
 | DocumentHeaderTemplate | Gets/sets the `DataTemplate` to use for document headers. |
 | DocumentHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` that can be used for selecting a `DataTemplates` for a document header. |
 | DocumentPaneControlStyle | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
 | DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
 | DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplate` selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
 | DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
-| DocumentsSource | Gets/sets the source collection of LayoutDocument objects. |
+| DocumentsSource | Gets/sets the source collection of [[LayoutDocument]] objects. |
 | DocumentTitleTemplate | Gets/sets the `DataTemplate` to use for displaying the title of a document. |
 | DocumentTitleTemplateSelector | Gets/sets the `DataTemplateSelector` to use for displaying the `DataTemplate` of a document's title. |
 
@@ -77,19 +77,19 @@ See also: [[DockingManagerDropTarget]]
 | [[LayoutRoot]] Layout | Gets/sets the root of the layout tree. |
 | LayoutItemContainerStyle | Gets/sets the `Style` to apply to LayoutDocumentItem objects. |
 | LayoutItemContainerStyleSelector | Gets/sets the `Style` selector of LayoutDocumentItemStyle. |
-| LayoutItemTemplate | Gets/sets the template used to render anchorable and document content. |
-| LayoutItemTemplateSelector | Gets/sets the `DataTemplateSelector` to use for anchorable and document templates. |
+| LayoutItemTemplate | Gets/sets the `DataTemplate` used to render anchorable and document content. |
+| LayoutItemTemplateSelector | Gets/sets the `DataTemplateSelector` to select a `DataTemplate` of an anchorable. |
 | LayoutRootPanel | Gets/sets the layout [[LayoutPanelControl]] which is attached to the Layout.Root property |
 | LayoutUpdateStrategy | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
 # Other Properties
 | Property | Description |
 | --- | --- |
-| ActiveContent | Gets/sets the currently active content. |
+| ActiveContent | Gets/sets the content that is currently active (document,anchoreable, or null). |
 | AllowMixedOrientation | Gets/sets whether the docking manager should allow mixed orientation for document panes. |
-| AutoHideWindow | Gets the currently shown autohide window. |
+| AutoHideWindow | Gets the [[LayoutAutoHideWindowControl]] that is currently shown as autohide window. |
 | AutoHideDelay | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
-|AutoWindowSizeWhenOpened|Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
+| AutoWindowSizeWhenOpened|Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
 | FloatingWindows | Gets the floating windows. |
 | GridSplitterHeight | Gets/sets the height of grid splitters. |
 | GridSplitterWidth | Gets/sets the width of grid splitters. |
