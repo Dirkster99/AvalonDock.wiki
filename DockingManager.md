@@ -33,8 +33,8 @@ and [Events](#Events) and [Methods](#Methods)
 | AnchorablePaneControlStyle | Gets/sets the `Style` to apply to [[LayoutAnchorablePaneControl]]. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
 | AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
-| AnchorableTitleTemplate | Gets/sets the `DataTemplate` to use for anchorable titles. |
-| AnchorableTitleTemplateSelector | Gets/sets the selector to use when selecting the `DataTemplate` for anchorable titles. |
+| AnchorableTitleTemplate | Gets/sets the `DataTemplate` to use for the title of an anchorable. |
+| AnchorableTitleTemplateSelector | Gets/sets the `DataTemplateSelector` to use when selecting a `DataTemplate` for the title of an anchorable. |
 
 # Anchor Properties
 
@@ -61,14 +61,14 @@ See also: [[DockingManagerDropTarget]]
 | --- | --- |
 | DocumentContextMenu | Gets/sets the context menu to show for documents. |
 | DocumentHeaderTemplate | Gets/sets the `DataTemplate` to use for document headers. |
-| DocumentHeaderTemplateSelector | Gets/sets the template selector that is used when selecting the `DataTemplate` for document headers. |
+| DocumentHeaderTemplateSelector | Gets/sets the `DataTemplateSelector` that can be used for selecting a `DataTemplates` for a document header. |
 | DocumentPaneControlStyle | Gets/sets the `Style` of [[LayoutDocumentPaneControl]]. |
 | DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
 | DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the `DataTemplate` selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
 | DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
 | DocumentsSource | Gets/sets the source collection of LayoutDocument objects. |
-| DocumentTitleTemplate | Gets/sets the `DataTemplate` to use for document titles. |
-| DocumentTitleTemplateSelector | Gets/sets the `DataTemplate` selector to use when creating the `DataTemplate` for the title. |
+| DocumentTitleTemplate | Gets/sets the `DataTemplate` to use for displaying the title of a document. |
+| DocumentTitleTemplateSelector | Gets/sets the `DataTemplateSelector` to use for displaying the `DataTemplate` of a document's title. |
 
 # Layout Properties
 
@@ -78,7 +78,7 @@ See also: [[DockingManagerDropTarget]]
 | LayoutItemContainerStyle | Gets/sets the `Style` to apply to LayoutDocumentItem objects. |
 | LayoutItemContainerStyleSelector | Gets/sets the `Style` selector of LayoutDocumentItemStyle. |
 | LayoutItemTemplate | Gets/sets the template used to render anchorable and document content. |
-| LayoutItemTemplateSelector | Gets/sets the template selector to use for anchorable and document templates. |
+| LayoutItemTemplateSelector | Gets/sets the `DataTemplateSelector` to use for anchorable and document templates. |
 | LayoutRootPanel | Gets/sets the layout panel control which is attached to the Layout.Root property. |
 | LayoutUpdateStrategy | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
