@@ -27,14 +27,14 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| AnchorableContextMenu | Gets or sets the context menu to display for anchorables. |
-| AnchorableHeaderTemplate | Gets or sets the data template to use for the headers of anchorables. |
-| AnchorableHeaderTemplateSelector | Gets or sets the selector to use when selecting the data template for the headers of anchorables. |
-| AnchorablePaneControlStyle | Gets or sets the style to apply to LayoutAnchorablePaneControl. |
+| AnchorableContextMenu | Gets/sets the context menu to display for anchorables. |
+| AnchorableHeaderTemplate | Gets/sets the data template to use for the headers of anchorables. |
+| AnchorableHeaderTemplateSelector | Gets/sets the selector to use when selecting the data template for the headers of anchorables. |
+| AnchorablePaneControlStyle | Gets/sets the style to apply to LayoutAnchorablePaneControl. |
 | AnchorablePaneTemplate | Gets/sets the `ControlTemplate` used to render [[LayoutAnchorablePaneControl]]. |
-| AnchorablesSource | Gets or sets the source collection of LayoutAnchorable objects. |
-| AnchorableTitleTemplate | Gets or sets the data template to use for anchorable titles. |
-| AnchorableTitleTemplateSelector | Gets or sets the selector to use when selecting the data template for anchorable titles. |
+| AnchorablesSource | Gets/sets the source collection of LayoutAnchorable objects. |
+| AnchorableTitleTemplate | Gets/sets the data template to use for anchorable titles. |
+| AnchorableTitleTemplateSelector | Gets/sets the selector to use when selecting the data template for anchorable titles. |
 
 # Anchor Properties
 
@@ -48,10 +48,10 @@ and [Events](#Events) and [Methods](#Methods)
 
 | Property | Description |
 | --- | --- |
-| LeftSidePanel | Gets or sets the left side panel control. |
-| RightSidePanel | Gets or sets the right side panel control. |
-| TopSidePanel | Gets or sets the top side panel control. |
-| BottomSidePanel | Gets or sets the bottom side panel control. |
+| LeftSidePanel | Gets/sets the left side panel control. |
+| RightSidePanel | Gets/sets the right side panel control. |
+| TopSidePanel | Gets/sets the top side panel control. |
+| BottomSidePanel | Gets/sets the bottom side panel control. |
 
 See also: [[DockingManagerDropTarget]]
 
@@ -59,56 +59,56 @@ See also: [[DockingManagerDropTarget]]
 
 | Property | Description |
 | --- | --- |
-| DocumentContextMenu | Gets or sets the context menu to show for documents. |
-| DocumentHeaderTemplate | Gets or sets the data template to use for document headers. |
-| DocumentHeaderTemplateSelector | Gets or sets the template selector that is used when selecting the data template for document headers. |
-| DocumentPaneControlStyle | Gets or sets the style of LayoutDocumentPaneControl. |
-| DocumentPaneMenuItemHeaderTemplate | Gets or sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
-| DocumentPaneMenuItemHeaderTemplateSelector | Gets or sets the data template selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
+| DocumentContextMenu | Gets/sets the context menu to show for documents. |
+| DocumentHeaderTemplate | Gets/sets the data template to use for document headers. |
+| DocumentHeaderTemplateSelector | Gets/sets the template selector that is used when selecting the data template for document headers. |
+| DocumentPaneControlStyle | Gets/sets the style of [[LayoutDocumentPaneControl]]. |
+| DocumentPaneMenuItemHeaderTemplate | Gets/sets the DataTemplate to use when creating menu items in dropdowns on document panes. |
+| DocumentPaneMenuItemHeaderTemplateSelector | Gets/sets the data template selector to use for the menu items shown when the user selects the LayoutDocumentPaneControl's document switch context menu. |
 | DocumentPaneTemplate | Gets/sets the `ControlTemplate` that can be used to render the [[LayoutDocumentPaneControl]]. |
-| DocumentsSource | Gets or sets the source collection of LayoutDocument objects. |
-| DocumentTitleTemplate | Gets or sets the data template to use for document titles. |
-| DocumentTitleTemplateSelector | Gets or sets the data template selector to use when creating the data template for the title. |
+| DocumentsSource | Gets/sets the source collection of LayoutDocument objects. |
+| DocumentTitleTemplate | Gets/sets the data template to use for document titles. |
+| DocumentTitleTemplateSelector | Gets/sets the data template selector to use when creating the data template for the title. |
 
 # Layout Properties
 
 | Property | Description |
 | --- | --- |
-| [[LayoutRoot]] Layout | Gets or sets the root of the layout tree. |
-| LayoutItemContainerStyle | Gets or sets the style to apply to LayoutDocumentItem objects. |
-| LayoutItemContainerStyleSelector | Gets or sets the style selector of LayoutDocumentItemStyle. |
-| LayoutItemTemplate | Gets or sets the template used to render anchorable and document content. |
-| LayoutItemTemplateSelector | Gets or sets the template selector to use for anchorable and document templates. |
-| LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
-| LayoutUpdateStrategy | Gets or sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
+| [[LayoutRoot]] Layout | Gets/sets the root of the layout tree. |
+| LayoutItemContainerStyle | Gets/sets the style to apply to LayoutDocumentItem objects. |
+| LayoutItemContainerStyleSelector | Gets/sets the style selector of LayoutDocumentItemStyle. |
+| LayoutItemTemplate | Gets/sets the template used to render anchorable and document content. |
+| LayoutItemTemplateSelector | Gets/sets the template selector to use for anchorable and document templates. |
+| LayoutRootPanel | Gets/sets the layout panel control which is attached to the Layout.Root property. |
+| LayoutUpdateStrategy | Gets/sets the strategy class to call when AvalonDock needs to position an anchorable inside an existing layout model. |
 
 # Other Properties
 | Property | Description |
 | --- | --- |
-| ActiveContent | Gets or sets the currently active content. |
-| AllowMixedOrientation | Gets or sets whether the docking manager should allow mixed orientation for document panes. |
+| ActiveContent | Gets/sets the currently active content. |
+| AllowMixedOrientation | Gets/sets whether the docking manager should allow mixed orientation for document panes. |
 | AutoHideWindow | Gets the currently shown autohide window. |
 | AutoHideDelay | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
 |AutoWindowSizeWhenOpened|Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
 | FloatingWindows | Gets the floating windows. |
-| GridSplitterHeight | Gets or sets the height of grid splitters. |
-| GridSplitterWidth | Gets or sets the width of grid splitters. |
-| IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
+| GridSplitterHeight | Gets/sets the height of grid splitters. |
+| GridSplitterWidth | Gets/sets the width of grid splitters. |
+| IconContentTemplate | Gets/sets the data template to use on the icon extracted from the layout model. |
+| IconContentTemplateSelector | Gets/sets the data template selector to use when selecting the data template for content icons. |
 | IsVirtualizingAnchorable | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutAnchorablePaneControl]] is virtualizing its tabbed item child controls or not. |
 | IsVirtualizingDocument | Gets/sets (a simple non-dependency property) to determine whether the [[LayoutDocumentPaneControl]] is virtualizing its tabbed item child controls or not. |
-| ShowSystemMenu | Gets or sets whether floating windows should show the system menu when a custom context menu is not defined. |
-| Theme | Gets or sets the theme to use for AvalonDock controls. |
+| ShowSystemMenu | Gets/sets whether floating windows should show the system menu when a custom context menu is not defined. |
+| Theme | Gets/sets the theme to use for AvalonDock controls. |
 
 # Visual Root Properties
 
 | Property | Description |
 | --- | --- |
-| [[LayoutPanelControl]] LayoutRootPanel | Gets or sets the layout panel control which is attached to the Layout.Root property. |
-| [[LayoutAnchorSideControl]] `LeftSidePanel` | Gets or sets the left side panel control. |
-| [[LayoutAnchorSideControl]] `RightSidePanel` | Gets or sets the right side panel control. |
-| [[LayoutAnchorSideControl]] `TopSidePanel` | Gets or sets the top side panel control. |
-| [[LayoutAnchorSideControl]] `BottomSidePanel` | Gets or sets the bottom side panel control. |
+| [[LayoutPanelControl]] LayoutRootPanel | Gets/sets the layout panel control which is attached to the Layout.Root property. |
+| [[LayoutAnchorSideControl]] `LeftSidePanel` | Gets/sets the left side panel control. |
+| [[LayoutAnchorSideControl]] `RightSidePanel` | Gets/sets the right side panel control. |
+| [[LayoutAnchorSideControl]] `TopSidePanel` | Gets/sets the top side panel control. |
+| [[LayoutAnchorSideControl]] `BottomSidePanel` | Gets/sets the bottom side panel control. |
 | [[LayoutAutoHideWindowControl]] `AutoHideWindow` | Gets the currently shown autohide window. |
 
 <img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/LiveVisualTree/DockingManager.png" width="400"/>
