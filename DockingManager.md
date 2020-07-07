@@ -90,7 +90,7 @@ See also: [[DockingManagerDropTarget]]
 | AutoHideWindow              | Gets the [[LayoutAutoHideWindowControl]] that is currently shown as autohide window. |
 | AutoHideDelay               | Gets/sets the wait time in milliseconds that is applicable when the is about to hide the autohide window back into its anchor representation into one of the side panels (top, bottom, left, or right). Recommended configuration value range should be between 0 and 1500 milliseconds. |
 | AutoWindowSizeWhenOpened    | Gets/sets whether the floating window size of a [[LayoutFloatingWindowControl]] is auto sized when it is dragged out.|
-| FloatingWindows             | Enumerates all [[LayoutFloatingWindowControls]] managed by this framework. |
+| FloatingWindows             | Enumerates all [[LayoutFloatingWindowControl]]s managed by this framework. |
 | GridSplitterHeight          | Gets/sets the height of a grid splitter. |
 | GridSplitterWidth           | Gets/sets the width of grid splitters. |
 | IconContentTemplate         | Gets/sets the `DataTemplate` to use on the icon extracted from the layout model. |
