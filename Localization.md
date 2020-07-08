@@ -20,10 +20,10 @@ The AvalonDock library version 3.5.8 supports the following languages:
 
 Please [translate the strings in one file](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Properties/Resources.resx) and [send a pull request](https://github.com/Dirkster99/AvalonDock/pull/26) or attach the **resx** file to an issue if you want additional language support.
 
-<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_DocumentContextMenu.png" width="500"/>
-
-<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_ToolWindowMenu.png" width="500"/>
-
 ## References
 - [A List of Locale Codes](https://www.science.co.il/language/Locale-codes.php)
 - [Terminology Search](https://www.microsoft.com/de-de/language)
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_DocumentContextMenu.png" width="500"/>
+
+<img src="https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/Localization/Korean_ToolWindowMenu.png" width="500"/>
