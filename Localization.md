@@ -26,3 +26,4 @@ Please [translate the strings in one file](https://github.com/Dirkster99/AvalonD
 
 ## References
 - [A List of Locale Codes](https://www.science.co.il/language/Locale-codes.php)
+- [Terminology Search](https://www.microsoft.com/de-de/language)
