@@ -5,6 +5,8 @@ when the user clicks on it
 (see templates for [[LayoutAnchorableFloatingWindowControl]],
 <see [[AnchorablePaneTitle]], and [[LayoutDocumentPaneControl]]).
 
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/DropDownButton.png)
+
 # Properties
 
 | Property                                | Description                               |
@@ -13,6 +15,5 @@ when the user clicks on it
 | `object` DropDownContextMenuDataContext | Gets/sets the DataContext to set for the DropDownContext menu property.            |
 
 
-See also [[ContextMenuEx]].
-
-![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/DropDownButton.png)
+# See also
+- [[ContextMenuEx]]
