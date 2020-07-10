@@ -19,7 +19,7 @@ with docking window buttons to let users interact via click or drag & drop with 
 | Property                            | Description                               |
 | :---                                | :---                                      |
 | [[LayoutAnchorable]] Model          | Gets/sets the Model property.  This dependency property indicates model attached to this view. |
-| [[LayoutItem]] LayoutItem           | Gets the [[LayoutItem]] property. This dependency property indicates the LayoutItem attached to this tag item. |
+| [[LayoutItem]] LayoutItem           | Gets the [[LayoutItem]] attached to this object. |
 
 # Methods
 
