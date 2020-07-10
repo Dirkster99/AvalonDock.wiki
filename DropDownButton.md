@@ -5,6 +5,14 @@ when the user clicks on it
 (see templates for [[LayoutAnchorableFloatingWindowControl]],
 <see [[AnchorablePaneTitle]], and [[LayoutDocumentPaneControl]]).
 
-![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/DropDownButton.png)
+# Properties
+
+| Property                                | Description                               |
+| :---                                    | :---                                      |
+| `ContextMenu` DropDownContextMenu       | Gets/sets the drop down menu to show up when user click on an anchorable menu pin. |
+| `object` DropDownContextMenuDataContext | Gets/sets the DataContext to set for the DropDownContext menu property.            |
+
 
 See also [[ContextMenuEx]].
+
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/AvalonDock/Wiki/DropDownButton.png)
