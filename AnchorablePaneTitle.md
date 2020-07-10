@@ -18,8 +18,8 @@ with docking window buttons to let users interact via click or drag & drop with 
 
 | Property                            | Description                               |
 | :---                                | :---                                      |
-| [[LayoutAnchorable]] Model          | Gets/sets the Model property.  This dependency property indicates model attached to this view. |
-| [[LayoutItem]] LayoutItem           | Gets the [[LayoutItem]] ([[LayoutAnchorableItem]], [[LayoutDocumentItem]]) attached to this object. |
+| [[LayoutAnchorable]] Model          | Gets/sets the [[LayoutAnchorable]] model attached of this view.                                   |
+| [[LayoutItem]] LayoutItem           | Gets the [[LayoutItem]] ([[LayoutAnchorableItem]], [[LayoutDocumentItem]]) attached to this view. |
 
 
 
