@@ -1,5 +1,5 @@
 - [LayoutDocument (Definition)](https://github.com/Dirkster99/AvalonDock/blob/master/source/Components/AvalonDock/Layout/LayoutDocument.cs) : [[LayoutContent]]
-- [LayoutElement (Diagram)](LayoutElement-Class-Diagram#LayoutGroupBase)
+- [LayoutContent (Diagram)](LayoutElement-Class-Diagram#layoutcontent)
 
 | Model                               | Control                               | Wrapper
 | :---                                | :---                                  | :---
